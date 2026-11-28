@@ -2102,10 +2102,17 @@ const DEALS = [
     listed: "2026-11-28",
     asking: 75,
     checked: "2026-11-28",
-    status: "Passed",
-    passedBy: "auto",
-    estimate: { low: 55, high: 90 },
+    status: "Considering",
+    statusChanged: "2026-11-28",
+    estimate: { low: 60, high: 130 },
     photos: [{ src: "01-lot.jpg", caption: "Basket and tote" }, { src: "02-basket.jpg", caption: "Basket: mostly Friends in bags" }, { src: "03-tote.jpg", caption: "Tote with a City box and manuals" }, { src: "04-tote-open.jpg", caption: "Tote: City vehicles, plates and bags" }],
-    passReason: "Asking is about 103% of the estimated value. About 12–18 lb of mixed bulk: the basket is mostly Friends in bags (pink, lime, purple pool and house pieces) and the tote is broken-up City vehicles, gray plates, a purple/green bag that may be a Batman Movie or Ninjago set, a City box and a few manuals. No complete sets or notable minifigs visible, and the seller says completeness is unverified. Worth about $55–90 with the Friends discount, so $75 is fair, not a deal. Would need to be about $40–45."
+    summary: "About 12–18 lb of mixed bulk the seller won in a storage unit auction. The basket is mostly Friends in bags (pink, lime, purple pool and house pieces); the tote is broken-up City vehicles, gray plates, a City box, a few manuals and a bag with orange roller coaster track that looks like 60501 Lava Land (2026, 1,131 pieces; about $60–70 used, $100 new). Without Lava Land it's worth about $55–90; if Lava Land is mostly there, about $100–130, which makes $75 a reasonable buy.",
+    verdict: "Unsure",
+    verdictNote: "Depends on Lava Land. Alex asked the seller on Nov 28 whether the orange coaster set is Lava Land and how complete it is; he'll check on Monday (Nov 30). He won the lot in a storage unit auction, so he doesn't know what's in it either.",
+    checklist: [
+      "Is the orange roller coaster set 60501 Lava Land, and is most of it there (gray volcano, coaster cars, minifigs)?",
+      "What set is the City box on top of the tote?",
+      "Offer about $45 if Lava Land is mostly missing; $75 is fine if it's mostly complete."
+    ]
   }
 ];
