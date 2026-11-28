@@ -2092,5 +2092,20 @@ const DEALS = [
     estimate: { low: 180, high: 280 },
     photos: [{ src: "01-lot.jpg", caption: "The lot" }],
     passReason: "Mostly common City and Jurassic World sets, partly taken apart: 60196 Arctic Supply Plane, 60228 Deep Space Rocket, 75928 Blue's Helicopter Pursuit, 60182 Pickup & Caravan and 10757 Raptor Rescue Truck (about $210 if complete), plus 30–40 common minifigs and some dinos. Several bags were Mega Construx and other brands. Worth about $180–280, so $200 is fair, not a deal. Would need to be about $120."
+  },
+  {
+    id: "fb-1706211831126705",
+    title: "Large Bulk LEGO Lot – City Pieces, Vehicles, Bricks & Partial Builds",
+    url: "https://www.facebook.com/marketplace/item/1706211831126705/",
+    source: "Facebook Marketplace",
+    location: "Danbury, CT", miles: 10,
+    listed: "2026-11-28",
+    asking: 75,
+    checked: "2026-11-28",
+    status: "Passed",
+    passedBy: "auto",
+    estimate: { low: 55, high: 90 },
+    photos: [{ src: "01-lot.jpg", caption: "Basket and tote" }, { src: "02-basket.jpg", caption: "Basket: mostly Friends in bags" }, { src: "03-tote.jpg", caption: "Tote with a City box and manuals" }, { src: "04-tote-open.jpg", caption: "Tote: City vehicles, plates and bags" }],
+    passReason: "Asking is about 103% of the estimated value. About 12–18 lb of mixed bulk: the basket is mostly Friends in bags (pink, lime, purple pool and house pieces) and the tote is broken-up City vehicles, gray plates, a purple/green bag that may be a Batman Movie or Ninjago set, a City box and a few manuals. No complete sets or notable minifigs visible, and the seller says completeness is unverified. Worth about $55–90 with the Friends discount, so $75 is fair, not a deal. Would need to be about $40–45."
   }
 ];
