@@ -2967,6 +2967,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .sf-status { display: inline-block; margin-top: 4px; font-size: 10px; font-weight: 600; padding: 1px 7px; border-radius: 20px; }
 .sf-gone { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
 .sf-parts { background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; cursor: help; }
+.sf-have { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; margin-left: 2px; }
 .sf-note { font-size: 11px; color: var(--text-muted); margin: 6px 0 0; }
 
 /* ===== Eras: when we bought our sets ===== */

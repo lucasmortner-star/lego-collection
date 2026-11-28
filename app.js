@@ -1631,6 +1631,11 @@
         : parts.length
           ? `<span class="sf-status sf-parts" title="${parts.map(m => `${m.qty || 1}x ${m.name} (${m.color || ''})`).join(', ').replace(/"/g, '&quot;')}">Missing parts</span>`
           : '';
+      // figsHave: { id: n } on the set when we have more copies than the set came with
+      const have = (item.figsHave || {})[id];
+      const extra = have && have > qty
+        ? `<span class="sf-status sf-have" title="The set comes with ${qty}; we have ${have}">We have ${have}</span>`
+        : '';
       const [title, detail] = name.split(/ - (.+)/);
       const val = valueOf(id);
       return `<div class="sf-card${whole.length ? ' sf-card-gone' : ''}">
@@ -1639,7 +1644,7 @@
         <div class="sf-name">${title}</div>
         ${detail ? `<div class="sf-detail">${detail}</div>` : ''}
         <div class="sf-meta"><a href="https://www.bricklink.com/v2/catalog/catalogitem.page?M=${encodeURIComponent(id)}" target="_blank" rel="noopener">${id}</a>${val ? ` &middot; ${fmtFull(val)}` : ''}</div>
-        ${status}
+        ${status}${extra}
       </div>`;
     }).join('');
     return `<div class="sf-wrap">
