@@ -2335,6 +2335,28 @@ const DEALS = [
     ]
   },
   {
+    id: "fb-1916936262808841",
+    title: "Large LEGO Bulk Lot",
+    url: "https://www.facebook.com/marketplace/item/1916936262808841/",
+    source: "Facebook Marketplace",
+    location: "West Hartford, CT", miles: 45,
+    listed: "2026-11-29",
+    asking: 250,
+    checked: "2026-11-29",
+    status: "Considering",
+    statusChanged: "2026-11-29",
+    estimate: { low: 330, high: 520 },
+    photos: [{ src: "01.jpg", caption: "Three fabric bins" }, { src: "02.jpg", caption: "Middle bin: the red 'DESTINY'S BOUNTY' plaque piece from 71797" }, { src: "03.jpg", caption: "Left bin: Ninjago sail and gray plates" }, { src: "04.jpg", caption: "Right bin: City camper van and two gray baseplates" }, { src: "05.jpg", caption: "Organizer with heads, hair and accessories" }, { src: "06.jpg", caption: "Bag of minifigures" }, { src: "07.jpg", caption: "Minifig close-up (top)" }, { src: "08.jpg", caption: "Minifig close-up (bottom)" }],
+    summary: "Three full fabric cube bins (about 25–35 lb), a bag of roughly 40–60 minifigs, a parts organizer with heads, hair and accessories, and two gray 48x48 baseplates. The best clue is the red curved 8x2 slope printed 'DESTINY'S BOUNTY' (42918pb14L), which only comes in 71797 Destiny's Bounty – Race Against Time (2023, Ninjago Dragons Rising; about $110–150 used if mostly complete). There's lots of other Ninjago-looking parts too (dark red sail with gold script, red and gold pieces), plus a broken-up 60283 Holiday Camper Van (about $11) and some Technic bits. Not Friends-heavy. The minifig photos are too small to pick out exact figures: Ninjago figures (a green ninja, gold weapons), a lab coat figure with glasses, a few Minecraft blocks, City and pirate-style figures. At $2–4 a fig, the bag is worth about $100–180. Bulk at $7–9/lb is about $180–280, so about $330–520 total. $250 is about 60% of the midpoint.",
+    verdict: "Deal",
+    verdictNote: "Good price if the minifig bag is as full as it looks and a lot of Destiny's Bounty is there. It has to be picked up today, and West Hartford is about 45 minutes away.",
+    checklist: [
+      "Ask for a photo of the minifigs spread out flat, so we can pick out any good ones.",
+      "Ask if they have the Destiny's Bounty (71797) instructions or know how much of the ship is there (the sand blue baby dragon, the arcade screen tiles and the 6 minifigs: Arin, Kai, Lloyd, Rapton, Sora, Wu).",
+      "Try $200 since it has to go today; $250 is still fine."
+    ]
+  },
+  {
     id: "fb-2026-11-25",
     title: "November 25th Facebook Marketplace purchase",
     url: "",
