@@ -232,6 +232,10 @@ const SET_MINIFIG_LISTS = {
 // Values for minifigs from wishlist sets that we don't own (owned figs get their value from the
 // Minifigs tab data). BrickLink 6-month sold average, new and used combined, Nov 14, 2026.
 const SET_MINIFIG_VALUES = {
+  // 7418 Scorpion Palace (BrickLink used, last 6 months, Nov 29 2026)
+  "adv030": 9.22, "adv031": 7.53, "adv035": 3.81, "adv024": 4.09, "adv025": 3.98,
+  // 6090 Royal Knight's Castle (used; cas060 and cas063 had only 1 used sale, so these are rounded between new and used)
+  "cas060": 50, "cas063": 14, "cas239": 10.25, "cas066": 5.97, "cas067": 6.81, "cas153": 4.44, "gen001": 3.07,
   "sw1316": 51.23,
   "sw1315": 8.1,
   "sw1044": 43.87,
