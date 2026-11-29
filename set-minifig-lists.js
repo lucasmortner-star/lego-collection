@@ -203,6 +203,7 @@ const SET_MINIFIG_LISTS = {
   "6060": [["cas175", 1, "Breastplate - Black, Black Legs with Red Hips, Black Grille Helmet, Red Plume, Red Plastic Cape"], ["cas188", 1, "Breastplate - Blue with Black Arms, Blue Legs with Black Hips, Black Neck-Protector"], ["cas195", 1, "Breastplate - Red with Blue Arms, Black Legs, Dark Gray Grille Helmet, Yellow Plume, Blue Plastic Cape"], ["cas110", 1, "Crusader Axe - Red Legs with Black Hips, Dark Gray Chin-Guard"], ["cas120", 1, "Crusader Lion - Red Legs with Black Hips, Black Neck-Protector"], ["cas216", 1, "Maiden with Necklace - White Legs, Red Cone Hat"], ["cas220", 1, "Peasant - Red Legs with Black Hips, Brown Female Hair"], ["cas141", 1, "Scale Mail - Blue, Blue Legs with Black Hips, Black Chin-Guard"]],
   "8781": [["cas256", 1, "Shadow Knight Vladek"], ["cas257", 1, "Shadow Knight"], ["cas258", 1, "King Mathias"], ["cas259", 1, "Santis"], ["cas260", 1, "Jayko - Plain Torso Armor"], ["cas261", 1, "Rascus - With Armor, Plain Torso"], ["cas262", 1, "Danju"], ["gen001", 1, "Skeleton - Standard Skull, Floppy Arms"]],
   "7418": [["adv030", 1, "Maharaja Lallu"], ["adv031", 1, "Scorpion Palace Guard"], ["adv035", 1, "Dr. Kilroy"], ["adv024", 1, "Johnny Thunder - Orient Expedition"], ["adv025", 1, "Lord Sam Sinister - Orient Expedition"]],
+  "7016": [["vik002", 1, "Viking Warrior 3d"], ["vik003", 1, "Viking Warrior 4c"]],
   "6090": [["gen002", 1, "Ghost with 1 x 2 Plate and 1 x 2 Brick as Legs"], ["cas060", 1, "Royal Knights - King, with cape and blue legs"], ["cas063", 1, "Royal Knights - Knight 2 with Plume"], ["cas239", 2, "Royal Knights - Knight 1, Black Chin-Guard, with Quiver"], ["cas066", 2, "Royal Knights - Knight 4, Dark Gray Neck-Protector"], ["cas067", 1, "Scale Mail - Red with Black Arms, Blue Legs, Black Grille Helmet, White Plume"], ["cas153", 2, "Scale Mail - Red with Blue Arms, Blue Legs with Black Hips, Black Neck-Protector"], ["gen001", 1, "Skeleton - Standard Skull, Floppy Arms"]],
   "10123": [["sw0107", 1, "Boba Fett - Cloud City, Printed Arms & Legs"], ["sw0105", 1, "Lando Calrissian - Cloud City Outfit"], ["sw0103", 1, "Luke Skywalker - Cloud City, Tan Shirt"], ["sw0104", 1, "Princess Leia - Bespin Outfit"], ["sw0045", 1, "Han Solo - Black Vest, Tan Shirt"], ["sw0004", 1, "Darth Vader - Light Gray Head"], ["sw0036", 1, "Imperial Stormtrooper"]],
   "4704": [["hp005", 1, "Harry Potter - Gryffindor Shield Torso"], ["hp007", 1, "Ron Weasley - Gryffindor Shield Torso"], ["hp016", 1, "Chess Queen"]],
@@ -235,6 +236,7 @@ const SET_MINIFIG_VALUES = {
   // 7418 Scorpion Palace (BrickLink used, last 6 months, Nov 29 2026)
   "adv030": 9.22, "adv031": 7.53, "adv035": 3.81, "adv024": 4.09, "adv025": 3.98,
   // 6090 Royal Knight's Castle (used; cas060 and cas063 had only 1 used sale, so these are rounded between new and used)
+  "vik002": 6.5, "vik003": 6.41,
   "cas060": 50, "cas063": 14, "cas239": 10.25, "cas066": 5.97, "cas067": 6.81, "cas153": 4.44, "gen001": 3.07,
   "sw1316": 51.23,
   "sw1315": 8.1,
