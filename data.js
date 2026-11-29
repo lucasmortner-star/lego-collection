@@ -323,9 +323,10 @@ const LEGO_DATA = {
   ],
 
   // Bulk purchases (lots). Sets, possible builds and minifigs from a lot carry lot: "<id>"
-  // and show a stamp on their cards.
+  // and show a stamp on their cards. sold: [{ setNumber, name, on: "YYYY-MM-DD", price, where }] lists sets
+  // we sold from the lot; the lot's card on Possible Buys > Bought adds them up against what we paid.
   lots: {
-    "fb-2026-11-25": { label: "Nov 25 FB Marketplace", name: "November 25th Facebook Marketplace purchase", from: "Facebook Marketplace", bought: "2026-11-25", paid: 200, note: "A whole bunch of bins of used LEGO" }
+    "fb-2026-11-25": { label: "Nov 25 FB Marketplace", name: "November 25th Facebook Marketplace purchase", from: "Facebook Marketplace", bought: "2026-11-25", paid: 200, note: "A whole bunch of bins of used LEGO", sold: [] }
   },
   categories: [
     { key: "STAR WARS", label: "Star Wars", icon: "⭐", color: "#FFE81F" },

@@ -2114,5 +2114,19 @@ const DEALS = [
       "What set is the City box on top of the tote?",
       "Offer about $45 if Lava Land is mostly missing; $75 is fine if it's mostly complete."
     ]
+  },
+  {
+    id: "fb-2026-11-25",
+    title: "November 25th Facebook Marketplace purchase",
+    url: "",
+    source: "Facebook Marketplace",
+    location: "",
+    asking: 200,
+    checked: "2026-11-25",
+    status: "Bought",
+    boughtOn: "2026-11-25",
+    lot: "fb-2026-11-25",
+    photos: [],
+    summary: "A whole bunch of bins of used LEGO for $200. The listing is down now. The sets that came from it, their values and anything we sell are tracked on this card."
   }
 ];

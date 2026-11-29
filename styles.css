@@ -3245,3 +3245,21 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .dl-scan-town, .dl-scan-status { font-size: 12px; color: var(--text-secondary); }
 .dl-scan-skip { margin-top: 10px; font-size: 13px; }
 @media (max-width: 640px) { .dl-scan-row { grid-template-columns: 70px 1fr; } .dl-scan-town, .dl-scan-status { grid-column: 2; } }
+
+/* ===== Bought lots: sets from the lot, value and sales ===== */
+.dl-lot { border-left-color: #16a34a; }
+.dl-lot-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin: 10px 0 6px; }
+.dl-lot-stats div { background: var(--bg-tertiary); border-radius: 10px; padding: 8px 10px; }
+.dl-lot-stats span { display: block; font-size: 11px; color: var(--text-muted); }
+.dl-lot-stats b { font-size: 18px; }
+.dl-lot-up { color: #16a34a; }
+.dl-lot-down { color: #dc2626; }
+.dl-lot-note { font-size: 12px; color: var(--text-muted); margin: 4px 0 10px; }
+.dl-lot-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.dl-lot-table th { text-align: left; font-size: 11px; color: var(--text-muted); font-weight: 600; padding: 4px 6px; border-bottom: 1px solid var(--border); }
+.dl-lot-table td { padding: 6px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.dl-lot-table th:last-child, .dl-lot-val { text-align: right; white-space: nowrap; }
+.dl-lot-num { font-size: 11px; color: var(--text-muted); }
+.dl-lot-miss { font-size: 11px; color: #c2410c; }
+.dl-lot-clue td { font-size: 12px; color: var(--text-muted); font-style: italic; }
+.dl-lot-sold td { color: #16a34a; }

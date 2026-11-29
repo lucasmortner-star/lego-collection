@@ -2255,6 +2255,48 @@
         </div>
       </article>`;
     };
+    // A bought lot (LEGO_DATA.lots): every set that came from it, what it's worth, and what we've sold
+    const lotCard = d => {
+      const lot = (LEGO_DATA.lots || {})[d.lot] || {};
+      const paid = typeof lot.paid === 'number' ? lot.paid : d.asking;
+      const clues = LEGO_DATA.possibleClues || [];
+      const owned = sets.filter(s => s.lot === d.lot);
+      const maybe = possibleSets.filter(s => s.lot === d.lot && !s.clue);
+      const clueSets = possibleSets.filter(s => s.lot === d.lot && s.clue);
+      const sold = lot.sold || [];
+      const val = s => s.currentValue || s.valueUsed || 0;
+      const sum = (list, f) => list.reduce((t, s) => t + f(s), 0);
+      const haveV = sum(owned, val), maybeV = sum(maybe, val), soldV = sum(sold, x => x.price || 0);
+      const back = haveV + soldV - paid;
+      const row = (s, status) => {
+        const miss = (s.missing || []).reduce((t, m) => t + (m.qty || 1), 0);
+        return `<tr><td><b>${esc(s.name)}</b><br><span class="dl-lot-num">${s.setNumber} &middot; ${s.year}</span></td>
+          <td>${status}${miss ? `<br><span class="dl-lot-miss">${miss} missing</span>` : ''}</td><td class="dl-lot-val">${fmt(val(s))}</td></tr>`;
+      };
+      const statusOf = s => s.condition === 'Building' ? 'Building' : s.condition === 'Built/Displayed' ? 'Built' : s.condition === 'To Build' ? 'To build' : esc(s.condition || '');
+      const clueHtml = clues.map(c => ({ c, list: clueSets.filter(s => s.clue === c.id) })).filter(x => x.list.length).map(x =>
+        `<tr class="dl-lot-clue"><td colspan="3">${esc(x.c.title)}: probably one of ${x.list.map(s => `${esc(s.name)} (${fmt(val(s))})`).join(', ')}. Not counted yet.</td></tr>`).join('');
+      return `<article class="dl-new dl-lot">
+        <div class="dl-new-body">
+          <div class="dl-passed-head"><h3>${esc(lot.name || d.title)}</h3><div class="dl-price">${fmt(paid)}</div></div>
+          <div class="dl-source">${esc(lot.from || d.source || '')}${lot.bought ? ' &middot; bought ' + fmtDay(parseDay(lot.bought)) : ''}${lot.note ? ' &middot; ' + esc(lot.note) : ''}</div>
+          <div class="dl-lot-stats">
+            <div><span>Paid</span><b>${fmt(paid)}</b></div>
+            <div><span>Sets we have (${owned.length})</span><b>${fmt(haveV)}</b></div>
+            <div><span>Possible sets (${maybe.length})</span><b>${fmt(maybeV)}</b></div>
+            <div><span>Sold (${sold.length})</span><b>${fmt(soldV)}</b></div>
+            <div><span>Ahead by</span><b class="${back >= 0 ? 'dl-lot-up' : 'dl-lot-down'}">${back >= 0 ? '' : '−'}${fmt(Math.abs(back))}</b></div>
+          </div>
+          <p class="dl-lot-note">"Ahead by" is what the sets we have are worth plus what we've sold them for, minus what we paid. Possible sets count once we confirm them. Values are complete-set used prices, so sets with missing pieces are worth less until they're finished.</p>
+          <table class="dl-lot-table"><thead><tr><th>Set</th><th>Status</th><th>Value</th></tr></thead><tbody>
+            ${owned.sort((a, b) => val(b) - val(a)).map(s => row(s, statusOf(s))).join('')}
+            ${maybe.sort((a, b) => val(b) - val(a)).map(s => row(s, '<span class="dl-pill">Possible</span>')).join('')}
+            ${clueHtml}
+            ${sold.map(x => `<tr class="dl-lot-sold"><td><b>${esc(x.name || x.setNumber)}</b><br><span class="dl-lot-num">${esc(x.setNumber || '')}</span></td><td>Sold${x.on ? ' ' + fmtDay(parseDay(x.on)) : ''}${x.where ? ' &middot; ' + esc(x.where) : ''}</td><td class="dl-lot-val">${fmt(x.price || 0)}</td></tr>`).join('')}
+          </tbody></table>
+        </div>
+      </article>`;
+    };
     const fresh = deals.filter(d => d.status === 'New').sort((a, b) => {
       const rank = x => ({ Deal: 0, Fair: 1, Unsure: 2, Pass: 3 }[x.verdict] ?? 2);
       return b.checked.localeCompare(a.checked) || rank(a) - rank(b);
@@ -2300,7 +2342,7 @@
         : tab === 'active'
         ? (active.map(d => d.sets ? card(d) : newCard(d)).join('') || '<p class="dl-empty">Nothing we\'re considering right now.</p>')
         : tab === 'bought'
-        ? (boughtList.map(d => d.sets ? card(d) : newCard(d)).join('') || '<p class="dl-empty">Nothing bought from here yet.</p>')
+        ? (boughtList.map(d => d.lot ? lotCard(d) : d.sets ? card(d) : newCard(d)).join('') || '<p class="dl-empty">Nothing bought from here yet.</p>')
         : `<p class="dl-intro">Listings are passed automatically when the asking price is ${autoPassPct}% or more of the estimated value, when the daily check rates them a Pass, or when they're shipped instead of local pickup.</p>
           <div class="dl-subtabs">${[['all', 'All', passed.length], ['Alex', '👤 Passed by Alex', passed.filter(d => d.passedBy !== 'auto').length], ['auto', '🤖 Passed automatically', passed.filter(d => d.passedBy === 'auto').length]]
             .map(([k, l, n]) => `<button type="button" class="dl-subtab${passedFilter === k ? ' active' : ''}" data-pf="${k}">${l} (${n})</button>`).join('')}</div>` +
