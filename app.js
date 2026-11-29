@@ -922,10 +922,10 @@
     ].join('');
     const instr = instructionsUrl(s);
     return `<div class="tb-card ph-clickable" data-set="${s.setNumber}">
-      <div class="tb-img"><img src="https://images.brickset.com/sets/images/${setCatalogId(s.setNumber) || n + '-1'}.jpg" alt="" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+      <div class="tb-img"><img src="https://images.brickset.com/sets/images/${setCatalogId(s.setNumber) || n + '-1'}.jpg" alt="" loading="lazy" onerror="if(!this.dataset.bl){this.dataset.bl=1;this.src='https://img.bricklink.com/ItemImage/SN/0/${setCatalogId(s.setNumber) || n + '-1'}.png'}else{this.style.visibility='hidden'}"></div>
       <div class="tb-body">
         <div class="tb-name">${s.name}</div>
-        <div class="tb-meta">${s.setNumber} &middot; ${s.year} &middot; ${(s.pieces || 0).toLocaleString()} pcs</div>
+        <div class="tb-meta"><span class="tb-year">${s.year}</span> &middot; ${s.setNumber} &middot; ${(s.pieces || 0).toLocaleString()} pcs</div>
         ${(v => v ? `<div class="tb-value">~${fmt(v)}${s.possible ? ' used' : ''}</div>` : '')(tbValue(s))}
         <div class="tb-tags">${tags}</div>
         ${s.fit ? `<div class="tb-fit">&#129513; ${s.fit}${s.valueUsed && !s.possible ? ` &middot; ~${fmt(s.valueUsed)} used` : ''}</div>` : ''}
