@@ -1675,7 +1675,7 @@
     return `<div class="sf-wrap">
       <div class="sf-title">Minifigures (${total})</div>
       <div class="sf-grid">${cards}</div>
-      <p class="sf-note">From BrickLink's list for this set. Values are recent BrickLink sales (last 6 months).</p>
+      <p class="sf-note">From BrickLink's list for this set. Values are recent used sales on BrickLink (some from BrickEconomy).</p>
     </div>`;
   }
 
