@@ -236,7 +236,7 @@ const SET_MINIFIG_VALUES = {
   // 7418 Scorpion Palace (BrickLink used, last 6 months, Nov 29 2026)
   "adv030": 9.22, "adv031": 7.53, "adv035": 3.81, "adv024": 4.09, "adv025": 3.98,
   // 6090 Royal Knight's Castle (used; cas060 and cas063 had only 1 used sale, so these are rounded between new and used)
-  "vik002": 6.5, "vik003": 6.41,
+  "vik002": 6.25, "vik003": 7.20,
   "cas060": 50, "cas063": 14, "cas239": 10.25, "cas066": 5.97, "cas067": 6.81, "cas153": 4.44, "gen001": 3.07,
   "sw1316": 51.23,
   "sw1315": 8.1,
