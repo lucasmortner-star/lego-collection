@@ -24,7 +24,10 @@ const DEALS = [
     "listed": "Listed 22 hours ago",
     "asking": 30,
     "checked": "2026-11-29",
-    "status": "New",
+    "status": "Passed",
+    "passedBy": "Alex",
+    "statusChanged": "2026-11-29",
+    "passReason": "Alex passed. Cheap ($30) but mostly a kids' LEGO table, a small bin of City-style bulk with some DUPLO mixed in, and a few partly built cars. Nothing we're after.",
     "photos": [
       {
         "src": "01.jpg",
