@@ -2353,6 +2353,21 @@ const DEALS = [
 
   },
   {
+    id: "fb-2102530810453822",
+    title: "Large Bulk LEGO Collection with Baseplates",
+    url: "https://www.facebook.com/marketplace/item/2102530810453822/",
+    source: "Facebook Marketplace",
+    location: "West Babylon, NY", miles: 75,
+    listed: "2026-11-29",
+    asking: 120,
+    checked: "2026-11-29",
+    status: "Passed",
+    passedBy: "Alex",
+    estimate: { low: 250, high: 420 },
+    photos: [{ src: "01.jpg", caption: "Two bins and the baseplates" }, { src: "02.jpg", caption: "Clear bin of mixed bulk" }, { src: "03.jpg", caption: "Teal tote" }, { src: "04.jpg", caption: "About 10 baseplates on top" }],
+    passReason: "Already sold when we looked, about 2 hours after it was listed. It was a good deal: two big bins of mixed bulk (roughly 40–55 lb: lots of gray, black, white, brown roof pieces, windows and wheels, not Friends- or Ninjago-heavy) plus about 10 baseplates (gray 48x48s, green, blue and tan). Worth about $250–420, so $120 was about 35% of value. It was too far anyway: West Babylon on Long Island is about 75 miles and 1.5–2 hours each way."
+  },
+  {
     id: "fb-2026-11-25",
     title: "November 25th Facebook Marketplace purchase",
     url: "",
