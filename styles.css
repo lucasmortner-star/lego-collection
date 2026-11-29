@@ -2855,6 +2855,7 @@ footer.hogwarts-page a {
 .tb-link { margin-top: auto; font-size: 13px; color: var(--accent); text-decoration: none; font-weight: 500; }
 .tb-link:hover { text-decoration: underline; }
 .tb-empty { text-align: center; color: var(--text-muted); padding: 40px 16px; }
+.tb-value { font-size: 12px; font-weight: 600; color: var(--text-secondary); margin-top: 1px; }
 .tb-fit { font-size: 12px; color: var(--text-secondary); line-height: 1.35; }
 .tb-folders-title { font-size: 14px; font-weight: 600; color: var(--text-secondary); margin: 22px 0 10px; }
 .tb-folder { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 10px; }
