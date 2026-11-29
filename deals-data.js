@@ -15,6 +15,225 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1850163152866299",
+    "title": "Lego table and bin of legos",
+    "url": "https://www.facebook.com/marketplace/item/1850163152866299/",
+    "source": "Facebook Marketplace",
+    "location": "Waterbury, CT",
+    "miles": 20,
+    "listed": "Listed 22 hours ago",
+    "asking": 30,
+    "checked": "2026-11-29",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Folding wooden LEGO table with baseplates and partly built City / Speed Champions cars"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "The bin: mixed City-style pieces, wheels and a few DUPLO bricks"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 65
+    },
+    "verdict": "Deal",
+    "offer": 25,
+    "summary": "A foldable wooden LEGO table (baseplates on top) plus a medium bin of mixed pieces and a few partly built cars, probably Speed Champions and City. Not our usual theme, low resale: no Star Wars, Ninjago or Castle in sight, and some DUPLO is mixed in. Still, the table alone is worth $20–30, so $30 for everything is about half its value. Small, cheap pickup if you want a building table.",
+    "items": [
+      {
+        "what": "Folding wooden LEGO table with baseplates",
+        "value": [
+          20,
+          30
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "4–5 partly built cars (Speed Champions / City)",
+        "value": [
+          10,
+          20
+        ],
+        "note": "can't tell if complete"
+      },
+      {
+        "what": "Bin of mixed bulk, roughly 4–5 lb",
+        "value": [
+          10,
+          15
+        ],
+        "note": "some DUPLO mixed in"
+      }
+    ]
+  },
+  {
+    "id": "fb-2320351148786030",
+    "title": "Ninjago dragons rising legos (71854 Cole's Mission Mech, sealed)",
+    "url": "https://www.facebook.com/marketplace/item/2320351148786030/",
+    "source": "Facebook Marketplace",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 21 hours ago",
+    "asking": 30,
+    "checked": "2026-11-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 115% of the estimated value. One small sealed Ninjago set (retail $40); $30 is a normal store-sale price, not a deal, for a 25-mile drive.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "71854 Cole's Mission Mech, sealed"
+      }
+    ],
+    "estimate": {
+      "low": 22,
+      "high": 30
+    },
+    "verdict": "Pass",
+    "summary": "A single sealed 71854 Cole's Mission Mech (Ninjago Dragons Rising, 364 pieces, Cole, Zane dragon form and an Acid monster). Retail is $39.99; built and used it's worth about $22–30. $30 is about what it goes for on sale in stores, so there's no real saving.",
+    "items": [
+      {
+        "what": "71854 Cole's Mission Mech (sealed)",
+        "value": [
+          22,
+          30
+        ],
+        "note": "used value; about $30–35 sealed"
+      }
+    ]
+  },
+  {
+    "id": "fb-1151664724507716",
+    "title": "Bulk lego (9.7 lb, 2010s)",
+    "url": "https://www.facebook.com/marketplace/item/1151664724507716/",
+    "source": "Facebook Marketplace",
+    "location": "Litchfield, CT",
+    "miles": 27,
+    "listed": "Listed 14 hours ago",
+    "asking": 80,
+    "checked": "2026-11-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 200% of the estimated value. Just under 10 lb of ordinary mixed bulk with no sets or minifigs shown; worth about $30–50.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The 9.7 lb tub: mixed bricks, plates, wheels and Technic beams"
+      }
+    ],
+    "estimate": {
+      "low": 30,
+      "high": 50
+    },
+    "verdict": "Pass",
+    "summary": "9.7 pounds of mixed 2010s LEGO (the seller doesn't know the sets) in one tub plus a small bag. It's ordinary bulk: bricks, plates, wheels, some Technic beams and tracks, with no minifigs or recognizable builds. At $3–5/lb it's worth about $30–50, so $80 is far too much.",
+    "items": [
+      {
+        "what": "About 9.7 lb mixed bulk",
+        "value": [
+          30,
+          50
+        ],
+        "note": "$3–5/lb"
+      }
+    ]
+  },
+  {
+    "id": "fb-1504451161626066",
+    "title": "Massive lego lot (4 bins + sealed Fortnite sets)",
+    "url": "https://www.facebook.com/marketplace/item/1504451161626066/",
+    "source": "Facebook Marketplace",
+    "location": "Naugatuck, CT",
+    "miles": 17,
+    "listed": "Listed 18 hours ago",
+    "asking": 1000,
+    "checked": "2026-11-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 165% of the estimated value. Four bins of mostly broken-up sets plus three or four boxed sets add up to roughly $500–700, and the seller says 'no stupid offers'.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Four bins: broken-up Millennium Falcon, Y-wing, Stitch and Luxo builds, plus Jango Fett helmet and Luxo boxes"
+      }
+    ],
+    "estimate": {
+      "low": 490,
+      "high": 725
+    },
+    "verdict": "Pass",
+    "summary": "Four big bins of mostly broken-up sets (a Millennium Falcon, probably 75257, a Y-wing, a red Ninjago dragon, Disney Stitch and Luxo Jr.) plus boxed 77072 Peely Bone, 77073 Battle Bus and 75409 Jango Fett helmet, which look sealed. Some of it is Minecraft (not counted). Taken together it's worth about $500–700 used, so $1,000 is well over value. It would only make sense well under $500.",
+    "items": [
+      {
+        "what": "77072 Fortnite Peely Bone (box, looks sealed)",
+        "value": [
+          80,
+          100
+        ],
+        "note": "probably sealed"
+      },
+      {
+        "what": "77073 Fortnite Battle Bus (box, looks sealed)",
+        "value": [
+          80,
+          100
+        ],
+        "note": "probably sealed"
+      },
+      {
+        "what": "75409 Jango Fett helmet (box)",
+        "value": [
+          55,
+          70
+        ],
+        "note": "can't tell if sealed"
+      },
+      {
+        "what": "43263 Luxo Jr. (box + built lamp in bin)",
+        "value": [
+          20,
+          30
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "Millennium Falcon, probably 75257 (broken up)",
+        "value": [
+          50,
+          80
+        ],
+        "note": "completeness unknown"
+      },
+      {
+        "what": "Y-wing and other Star Wars ships (broken up)",
+        "value": [
+          30,
+          60
+        ],
+        "note": "can't tell"
+      },
+      {
+        "what": "43249 Stitch (built, in bin)",
+        "value": [
+          25,
+          35
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "Bulk, about 50–70 lb (minus Minecraft)",
+        "value": [
+          150,
+          250
+        ],
+        "note": "$3–4/lb"
+      }
+    ]
+  },
+  {
     "id": "eb-397014820327",
     "title": "Massive LEGO lot: built adult sets (Fender, Grogu, Razor Crest, BrickHeadz...)",
     "url": "https://www.ebay.com/itm/397014820327",
