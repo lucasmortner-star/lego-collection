@@ -907,6 +907,9 @@
     return `<span class="lot-stamp" title="${title.replace(/"/g, '&quot;')}">📦 ${lot.label}</span>`;
   }
 
+  // Value shown on To Build cards: our current value for sets we own, the used value for possible builds
+  function tbValue(s) { return s.possible ? (s.valueUsed || 0) : (s.currentValue || s.valueUsed || 0); }
+
   function toBuildCard(s) {
     const n = (String(s.setNumber).match(/^\d+/) || [''])[0];
     const missing = (s.missing || []).reduce((a, m) => a + (m.qty || 1), 0);
@@ -923,7 +926,7 @@
       <div class="tb-body">
         <div class="tb-name">${s.name}</div>
         <div class="tb-meta">${s.setNumber} &middot; ${s.year} &middot; ${(s.pieces || 0).toLocaleString()} pcs</div>
-        ${s.possible && s.valueUsed ? `<div class="tb-value">~${fmt(s.valueUsed)} used</div>` : ''}
+        ${(v => v ? `<div class="tb-value">~${fmt(v)}${s.possible ? ' used' : ''}</div>` : '')(tbValue(s))}
         <div class="tb-tags">${tags}</div>
         ${s.fit ? `<div class="tb-fit">&#129513; ${s.fit}${s.valueUsed && !s.possible ? ` &middot; ~${fmt(s.valueUsed)} used` : ''}</div>` : ''}
         ${instr ? `<a class="tb-link" href="${instr}" target="_blank" rel="noopener">${s.instructionsPdf ? 'Instructions + parts (PDF)' : 'Instructions'} &#8599;</a>` : ''}
@@ -983,7 +986,7 @@
     };
     document.getElementById('tbBoard').innerHTML = groups.filter(g => g.list.length).map(g => `
       <section class="tb-group">
-        <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${g.extra ? (v => v ? ` About ${fmt(v)} used if we have them all.` : '')(g.list.reduce((t, s) => t + (s.valueUsed || 0), 0)) : ''}</p></div>
+        <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${(v => v ? (g.extra ? ` About ${fmt(v)} used if we have them all.` : ` Worth about ${fmt(v)}.`) : '')(g.list.reduce((t, s) => t + tbValue(s), 0))}</p></div>
         ${groupBody(g)}
       </section>`).join('') || '<p class="tb-empty">Nothing to build right now.</p>';
   }
