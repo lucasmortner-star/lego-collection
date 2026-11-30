@@ -15,6 +15,210 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1129906913192964",
+    "title": "Bulk LEGO Bricks and Pieces (one big tub)",
+    "url": "https://www.facebook.com/marketplace/item/1129906913192964/",
+    "source": "Facebook Marketplace",
+    "location": "Sandy Hook, CT",
+    "miles": 3,
+    "listed": "Listed 19 hours ago",
+    "asking": 75,
+    "checked": "2026-11-30",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 110% of the estimated value. A half-full tub of mixed bulk (roughly 15–20 lb) with no sets, instructions or minifigs shown, so $75 is a little above the going bulk rate.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The tub: mixed bricks, tan and grey plates, a few vehicle parts and some Friends-colour pieces"
+      }
+    ],
+    "estimate": {
+      "low": 55,
+      "high": 80
+    },
+    "verdict": "Pass",
+    "summary": "One 24 x 17 x 12 inch clear tub about half full of loose LEGO: plates, bricks, wheels, a cockpit and what look like bits of a grey Star Wars-style speeder, plus a few Friends-colour pieces (light aqua, lavender, magenta). No built sets, instructions or minifigs in the two photos. At $3–5 a pound that is about $55–80, so $75 is full price for unsorted bulk. Very close by, but not a deal.",
+    "items": [
+      {
+        "what": "Loose mixed bulk, roughly 15–20 lb",
+        "value": [
+          55,
+          80
+        ],
+        "note": "weight guessed from the tub size; some Friends colours"
+      }
+    ]
+  },
+  {
+    "id": "fb-1462553872710315",
+    "title": "LEGO Harry Potter 76391 Hogwarts Icons Collectors' Edition (opened box, bags sealed)",
+    "url": "https://www.facebook.com/marketplace/item/1462553872710315/",
+    "source": "Facebook Marketplace",
+    "location": "Trumbull, CT",
+    "miles": 17,
+    "listed": "Listed 17 hours ago",
+    "asking": 190,
+    "checked": "2026-11-30",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 86% of the estimated value. A fair price for a Harry Potter set we'd like, but not a deal: BrickLink used sales average about $192 and this is $190.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "76391 box, opened but seller says nothing inside has been touched"
+      }
+    ],
+    "estimate": {
+      "low": 190,
+      "high": 250
+    },
+    "verdict": "Fair",
+    "summary": "Hogwarts Icons Collectors' Edition (3,010 pieces, Hedwig on a stack of books, with the gold 20th-anniversary minifigs). The seller says the box is opened but the bags are untouched. BrickLink last 6 months: used about $192, new about $295. Since the bags are sealed it is worth a bit more than a used copy, so $190 is a fair price, about 80–90% of value. Harry Potter is a good theme; worth watching in case the price drops to $150 or so.",
+    "items": [
+      {
+        "what": "76391 Hogwarts Icons Collectors' Edition (unbuilt, bags sealed per seller)",
+        "value": [
+          190,
+          250
+        ],
+        "note": "BrickLink used avg $192, new avg $295"
+      }
+    ]
+  },
+  {
+    "id": "fb-1150601007553612",
+    "title": "LEGO Ideas 21348 Dungeons & Dragons: Red Dragon's Tale + complete D&D minifig series (all sealed)",
+    "url": "https://www.facebook.com/marketplace/item/1150601007553612/",
+    "source": "Facebook Marketplace",
+    "location": "Newtown, CT",
+    "miles": 1,
+    "listed": "Listed 19 hours ago",
+    "asking": 625,
+    "checked": "2026-11-30",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 152% of the estimated value. Sealed 21348 sells for about $340 on BrickLink and the 12 D&D minifigures add about $60–80, so $625 is far above value.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed 21348 box and 12 sealed D&D minifigure packs"
+      }
+    ],
+    "estimate": {
+      "low": 390,
+      "high": 430
+    },
+    "verdict": "Pass",
+    "summary": "A sealed 21348 Dungeons & Dragons: Red Dragon's Tale plus all 12 sealed packs of the D&D Collectible Minifigures series, pickup in Newtown. BrickLink last 6 months: 21348 about $342 new and $340 used; the full minifig series about $60–80. Everything together is worth about $400–420, so $625 is roughly 1.5 times value.",
+    "items": [
+      {
+        "what": "21348 Dungeons & Dragons: Red Dragon's Tale (sealed)",
+        "value": [
+          330,
+          350
+        ],
+        "note": "BrickLink new avg $342"
+      },
+      {
+        "what": "71047 D&D Collectible Minifigures, complete set of 12 (sealed)",
+        "value": [
+          60,
+          80
+        ],
+        "note": "probably"
+      }
+    ]
+  },
+  {
+    "id": "eb-128223495445",
+    "title": "Vintage 1970s LEGO 190 Basic Building Set box with 800–875 mixed pieces",
+    "url": "https://www.ebay.com/itm/128223495445",
+    "source": "eBay (local pickup)",
+    "location": "Brewster, NY",
+    "miles": 22,
+    "listed": "Auction ends Wed Dec 9, 7:26 AM; opening bid $50, no bids yet",
+    "asking": 50,
+    "checked": "2026-11-30",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 91% of the estimated value. The opening bid is already about what the old basic bricks and tatty box are worth, and vintage basic bricks aren't one of our themes.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Box 190 open: three trays of 1970s basic bricks, a green baseplate and a few early figures"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 70
+    },
+    "verdict": "Pass",
+    "summary": "A 1970s LEGO 190 Basic Building Set box (taped and torn) holding about 800–875 mixed classic bricks, a green baseplate, windows, wheels and a couple of early figures, plus an accessory booklet and instructions for set 585. Nice nostalgia but mostly plain basic bricks, about 4–5 lb. Worth roughly $40–70 with the box and booklets, and the auction opens at $50.",
+    "items": [
+      {
+        "what": "About 850 vintage basic bricks, baseplate, a few early figures",
+        "value": [
+          30,
+          50
+        ],
+        "note": "weight guessed"
+      },
+      {
+        "what": "Set 190 box (worn, taped) and 585 instructions",
+        "value": [
+          10,
+          20
+        ],
+        "note": "probably"
+      }
+    ]
+  },
+  {
+    "id": "eb-276831891537",
+    "title": "LEGO Star Wars 75001 Republic Troopers vs. Sith Troopers + 30058 STAP polybag (both sealed)",
+    "url": "https://www.ebay.com/itm/276831891537",
+    "source": "eBay (local pickup)",
+    "location": "New Milford, CT",
+    "miles": 14,
+    "listed": "Buy It Now $70 (photos look about a year old; probably relisted)",
+    "asking": 70,
+    "checked": "2026-11-30",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 122% of the estimated value. Sealed 75001 sells for about $58 on BrickLink (used about $25), and the box is crushed.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed 75001 (box crushed at the corner) and the 30058 STAP polybag"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 70
+    },
+    "verdict": "Pass",
+    "summary": "A sealed 2013 Old Republic battle pack (75001: two Republic Troopers, two Sith Troopers and a speeder) with a crushed box, plus a sealed 30058 STAP polybag. BrickLink last 6 months: 75001 about $58 new and $25 used; the polybag about $8–12. Good Star Wars figures, but $70 is above what the pair sells for.",
+    "items": [
+      {
+        "what": "75001 Republic Troopers vs. Sith Troopers (sealed, crushed box)",
+        "value": [
+          40,
+          58
+        ],
+        "note": "BrickLink new avg $58, used $25"
+      },
+      {
+        "what": "30058 STAP polybag (sealed)",
+        "value": [
+          5,
+          12
+        ],
+        "note": "probably"
+      }
+    ]
+  },
+  {
     "id": "fb-1850163152866299",
     "title": "Lego table and bin of legos",
     "url": "https://www.facebook.com/marketplace/item/1850163152866299/",
