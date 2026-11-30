@@ -1661,6 +1661,10 @@
       const extra = have && have > qty
         ? `<span class="sf-status sf-have" title="The set comes with ${qty}; we have ${have}">We have ${have}</span>`
         : '';
+      // figsFound: [ids] on a possible build for figures we've found (fully or in part) in the bins
+      const found = (item.figsFound || []).includes(id) && !whole.length
+        ? `<span class="sf-status sf-have">Found</span>`
+        : '';
       const [title, detail] = name.split(/ - (.+)/);
       const val = valueOf(id);
       return `<div class="sf-card${whole.length ? ' sf-card-gone' : ''}">
@@ -1669,7 +1673,7 @@
         <div class="sf-name">${title}</div>
         ${detail ? `<div class="sf-detail">${detail}</div>` : ''}
         <div class="sf-meta"><a href="https://www.bricklink.com/v2/catalog/catalogitem.page?M=${encodeURIComponent(id)}" target="_blank" rel="noopener">${id}</a>${val ? ` &middot; ${fmtFull(val)}` : ''}</div>
-        ${status}${extra}
+        ${found}${status}${extra}
       </div>`;
     }).join('');
     return `<div class="sf-wrap">
