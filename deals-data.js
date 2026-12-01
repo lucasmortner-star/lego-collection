@@ -15,6 +15,381 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1488664043242934",
+    "title": "LEGO Star Wars lot (60 minifigures + builds)",
+    "url": "https://www.facebook.com/marketplace/item/1488664043242934/",
+    "source": "Facebook Marketplace",
+    "location": "Naugatuck, CT",
+    "miles": 20,
+    "listed": "Listed 10 hours ago",
+    "asking": 275,
+    "checked": "2026-12-01",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The whole lot: 60 Star Wars minifigures, five part-built ships and a tub of broken-up builds"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Minifigure close-up: clones (501st and Phase 2), stormtroopers, three C-3POs, two R2-D2s, BB-8, Chewbacca, Yoda, Han, Luke, Rey, Finn and more"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "The tub: a printed T-65 X-wing display plaque (from the UCS-style 75355 X-wing), long Technic beams and white/dark red ship parts"
+      }
+    ],
+    "estimate": {
+      "low": 290,
+      "high": 430
+    },
+    "verdict": "Fair",
+    "offer": 210,
+    "summary": "60 Star Wars minifigures, mostly modern and fairly common (clones, stormtroopers, C-3POs, R2-D2s, Rey, Finn, Han, Luke, Yoda, Chewbacca), plus incomplete builds: a red/white Republic ship, a white X-wing-style fighter, a Slave I-style ship, an A-wing microfighter and a small TIE. The tub holds the printed plaque from the 75355 UCS X-wing and lots of big-ship parts, so part of that set may be in there, but the seller says most builds are missing pieces. The figures carry most of the value; at $275 it's about 76% of value, so a fair price rather than a steal. Worth an offer around $210, and ask whether the UCS X-wing is mostly there.",
+    "items": [
+      {
+        "what": "60 Star Wars minifigures (mostly common modern)",
+        "value": [
+          200,
+          270
+        ],
+        "note": "About $3.50–4.50 each on average; no obvious rare figures"
+      },
+      {
+        "what": "Five incomplete builds (Republic ship, X-wing-style fighter, Slave I-style ship, A-wing and TIE microfighters)",
+        "value": [
+          40,
+          70
+        ],
+        "note": "Seller says most are missing pieces"
+      },
+      {
+        "what": "Tub of Star Wars parts, including the 75355 UCS X-wing plaque",
+        "value": [
+          50,
+          90
+        ],
+        "note": "Could be worth more if much of the UCS X-wing is there; can't tell from photos"
+      }
+    ]
+  },
+  {
+    "id": "fb-3662671487231812",
+    "title": "Legos (2 new sets: Creator Exotic Peacock + Disney 101 Dalmatians)",
+    "url": "https://www.facebook.com/marketplace/item/3662671487231812/",
+    "source": "Facebook Marketplace",
+    "location": "Monroe, CT",
+    "miles": 10,
+    "listed": "Listed recently",
+    "asking": 40,
+    "checked": "2026-12-01",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "31157 Exotic Peacock and 43271 Lucky & Penny 101 Dalmatians Puppies, both new in box"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 55
+    },
+    "verdict": "Fair",
+    "summary": "Two current sets, new in box: 31157 Creator 3-in-1 Exotic Peacock and 43271 Disney Lucky & Penny Puppies, about $60 together at retail. $40 is about 84% of what they'd fetch, and the seller says make an offer. Not our usual theme, low resale; only worth it as gifts.",
+    "items": [
+      {
+        "what": "31157 Exotic Peacock (new)",
+        "value": [
+          22,
+          30
+        ],
+        "note": "Current set"
+      },
+      {
+        "what": "43271 Lucky & Penny 101 Dalmatians Puppies (new)",
+        "value": [
+          18,
+          25
+        ],
+        "note": "Current set; Disney, low resale"
+      }
+    ]
+  },
+  {
+    "id": "fb-1174710121664285",
+    "title": "LEGO Minifigures (DC exclusives, priced individually)",
+    "url": "https://www.facebook.com/marketplace/item/1174710121664285/",
+    "source": "Facebook Marketplace",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 21 hours ago",
+    "asking": 1060,
+    "checked": "2026-12-01",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 113% of the estimated value. Seven figures priced one by one (the $123 headline isn't the real price): Nightwing $430, Superboy $210, John Stewart $135, Reverse Flash $100, hot tub stormtrooper $90, Lobo $70 and a cracked Two-Face $25, all at or above going rates.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Superboy, Nightwing, Reverse Flash, Lobo, Two-Face (cracked torso), John Stewart and the hot tub stormtrooper"
+      }
+    ],
+    "estimate": {
+      "low": 800,
+      "high": 1080
+    },
+    "verdict": "Pass",
+    "summary": "Collector DC exclusives (Comic-Con style Nightwing, Superboy and John Stewart, plus Reverse Flash and Lobo) and a hot tub stormtrooper, each priced separately at full collector prices adding up to about $1,060. Nothing here is below market.",
+    "items": [
+      {
+        "what": "Nightwing (exclusive)",
+        "value": [
+          330,
+          430
+        ],
+        "note": "probably the 2012 Comic-Con figure"
+      },
+      {
+        "what": "Superboy",
+        "value": [
+          150,
+          210
+        ]
+      },
+      {
+        "what": "John Stewart Green Lantern",
+        "value": [
+          100,
+          135
+        ]
+      },
+      {
+        "what": "Reverse Flash",
+        "value": [
+          70,
+          100
+        ]
+      },
+      {
+        "what": "Lobo",
+        "value": [
+          55,
+          75
+        ]
+      },
+      {
+        "what": "Hot tub stormtrooper",
+        "value": [
+          15,
+          30
+        ],
+        "note": "Asking $90 is well above"
+      },
+      {
+        "what": "Two-Face (bad torso crack)",
+        "value": [
+          5,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1178018444729094",
+    "title": "Legos - Assorted Building Blocks and Craft Supplies",
+    "url": "https://www.facebook.com/marketplace/item/1178018444729094/",
+    "source": "Facebook Marketplace",
+    "location": "Weston, CT",
+    "miles": 22,
+    "listed": "Listed 22 hours ago",
+    "asking": 150,
+    "checked": "2026-12-01",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 158% of the estimated value. Mixed bulk with lots of Friends-colour pieces and non-LEGO craft supplies mixed in, no sets or minifigs shown.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The bin: lots of Friends-colour pieces (lavender, light aqua, pink), a Friends car, plus markers and a toy calculator"
+      }
+    ],
+    "estimate": {
+      "low": 70,
+      "high": 120
+    },
+    "verdict": "Pass",
+    "summary": "A green bin and basket of mixed modern LEGO, maybe 15–25 lb, with lots of Friends-colour pieces, a bag of flower stems (probably from a Botanical set) and some sorted parts, mixed with non-LEGO craft supplies. Photos are small and blurry. At $150 it's well above bulk value for a Friends-heavy lot.",
+    "items": [
+      {
+        "what": "Mixed bulk, lots of Friends-colour pieces (~15–25 lb)",
+        "value": [
+          50,
+          85
+        ],
+        "note": "Low rate for Friends colours"
+      },
+      {
+        "what": "Bag of flower stems and blooms",
+        "value": [
+          15,
+          30
+        ],
+        "note": "probably from a Botanical set; incomplete?"
+      }
+    ]
+  },
+  {
+    "id": "fb-1462487775420939",
+    "title": "Lot of two LEGO Star Wars minifigures: Even Piell (sw0392)",
+    "url": "https://www.facebook.com/marketplace/item/1462487775420939/",
+    "source": "Facebook Marketplace",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed recently",
+    "asking": 50,
+    "checked": "2026-12-01",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 143% of the estimated value. Two copies of the same Clone Wars Jedi figure, which sell for about $15–20 each.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Two Even Piell minifigures with lightsabers"
+      }
+    ],
+    "estimate": {
+      "low": 30,
+      "high": 40
+    },
+    "verdict": "Pass",
+    "summary": "Two Even Piell minifigures (sw0392, from 7931 T-6 Jedi Shuttle). Nice figures, but $50 (marked down from $60) is above what two copies sell for.",
+    "items": [
+      {
+        "what": "Even Piell sw0392 x2",
+        "value": [
+          30,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1080155455081259",
+    "title": "LEGO Star Wars 75051 Jedi Scout Fighter, complete with box and instructions",
+    "url": "https://www.facebook.com/marketplace/item/1080155455081259/",
+    "source": "Facebook Marketplace",
+    "location": "Litchfield, CT",
+    "miles": 28,
+    "listed": "Listed 20 hours ago",
+    "asking": 125,
+    "checked": "2026-12-01",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 116% of the estimated value. BrickLink used sales average about $95 for 75051, and $125 is at the top of the range even with the box.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "75051 Jedi Scout Fighter built, with its four minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 90,
+      "high": 125
+    },
+    "verdict": "Pass",
+    "summary": "75051 Jedi Scout Fighter (2014, Yoda Chronicles), said to be 100% complete with all four minifigures, the instructions and a bent box. BrickLink used sales over the last 6 months average about $95, so $125 is full price.",
+    "items": [
+      {
+        "what": "75051 Jedi Scout Fighter (complete, with box and instructions)",
+        "value": [
+          90,
+          125
+        ],
+        "note": "BrickLink 6-month used average $95"
+      }
+    ]
+  },
+  {
+    "id": "fb-1843006977033383",
+    "title": "LEGO Collection (Harry Potter, Ninjago, Star Wars, Ideas sets) + $700 in LEGO gift cards",
+    "url": "https://www.facebook.com/marketplace/item/1843006977033383/",
+    "source": "Facebook Marketplace",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 13 hours ago",
+    "asking": 2000,
+    "checked": "2026-12-01",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 93% of the estimated value. Sealed sets plus $700 of LEGO gift cards at face value; a collector/reseller price, and the gift cards can't be checked in advance.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The sealed sets: Home Alone, The X-Files, Hogwarts Clock Tower, Apollo 11 Lunar Lander, Indoraptor Rampage, Ninjago dragons and smaller sets"
+      }
+    ],
+    "estimate": {
+      "low": 1900,
+      "high": 2400
+    },
+    "verdict": "Pass",
+    "summary": "All sealed: 21330 Home Alone, Ideas The X-Files, 10266 Apollo 11 Lunar Lander, 75930 Indoraptor Rampage, 75948 Hogwarts Clock Tower, 70679 Ultra Dragon, a Ninjago Land Bounty, the Darksaber and several small Harry Potter and Ninjago sets, plus $700 in LEGO gift cards (reduced from $2,300). Roughly $1,200–1,700 in sealed sets plus the cards, so the price is near full value, and you'd want the gift-card balances checked before paying.",
+    "items": [
+      {
+        "what": "Sealed sets (Home Alone, X-Files, Apollo Lander, Indoraptor, Clock Tower, Ninjago and small sets)",
+        "value": [
+          1200,
+          1700
+        ],
+        "note": "Rough sealed resale; not looked up one by one"
+      },
+      {
+        "what": "LEGO gift cards",
+        "value": [
+          700,
+          700
+        ],
+        "note": "Face value, as stated by the seller"
+      }
+    ]
+  },
+  {
+    "id": "fb-2405495080305274",
+    "title": "LEGO 10185 Green Grocer (previously built, complete, with box and instructions)",
+    "url": "https://www.facebook.com/marketplace/item/2405495080305274/",
+    "source": "Facebook Marketplace",
+    "location": "Woodbridge, CT",
+    "miles": 25,
+    "listed": "Listed 13 hours ago",
+    "asking": 900,
+    "checked": "2026-12-01",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 120% of the estimated value. BrickLink used sales average about $705 for 10185 over the last 6 months.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "10185 Green Grocer rebuilt by the seller to check it's complete"
+      }
+    ],
+    "estimate": {
+      "low": 650,
+      "high": 850
+    },
+    "verdict": "Pass",
+    "summary": "The 2008 Green Grocer modular, rebuilt by the seller to check it's complete, with all 4 minifigures, worn instructions and a folded box; now taken apart in 4 bags. BrickLink used sales average about $705 (range $525–1,075), so $900 is above going rate.",
+    "items": [
+      {
+        "what": "10185 Green Grocer (used, complete, box and instructions)",
+        "value": [
+          650,
+          850
+        ],
+        "note": "BrickLink 6-month used average $705"
+      }
+    ]
+  },
+  {
     "id": "fb-2144104293163700",
     "title": "LEGOs (26 gallon bin)",
     "url": "https://www.facebook.com/marketplace/item/2144104293163700/",
