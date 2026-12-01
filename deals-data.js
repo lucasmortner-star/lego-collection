@@ -404,15 +404,17 @@ const DEALS = [
       { "src": "01.jpg", "caption": "Top view: modern mixed bulk, a sand-blue gear ring, a Batman tile, Technic beams and sealed numbered set bags (bag 9)" },
       { "src": "02.jpg", "caption": "Closer look: big grey wedge plates, the ring assembly, red and blue vehicle parts and more sealed bags" },
       { "src": "03.jpg", "caption": "The whole bin from above" },
-      { "src": "04.jpg", "caption": "Side view: the bin is filled nearly to the rim" }
+      { "src": "04.jpg", "caption": "Side view: the bin is filled nearly to the rim" },
+      { "src": "05.jpg", "caption": "The seller's minifig photo: about 20 figures, mostly City workers and townspeople, a few Ninjago-style ones, plus a golden staff" }
     ],
-    "estimate": { "low": 170, "high": 260 },
-    "verdict": "Fair",
+    "estimate": { "low": 210, "high": 330 },
+    "verdict": "Deal",
     "offer": 110,
-    "summary": "A 26 gallon bin filled almost to the rim with modern mixed LEGO, roughly 45-60 lb. Some sealed numbered set bags (one is bag 9, in dark red, pink and olive), a Batman tile, a sand-blue gear ring from a larger build, yellow Technic beams, big grey wedge plates and a few Friends-colour bits. No minifigs, boxes or instructions shown. At typical bulk rates it's worth about $170-260, so $150 is fair but not a steal. It's been listed 6 weeks, so there's room to offer about $110-120.",
+    "summary": "A 26 gallon bin filled almost to the rim with modern mixed LEGO, roughly 45-60 lb. Some sealed numbered set bags (one is bag 9, in dark red, pink and olive), a Batman tile, a sand-blue gear ring from a larger build, yellow Technic beams, big grey wedge plates and a few Friends-colour bits. The seller also sent a photo of about 20 minifigures that come with it, mostly common City figures. With the figures it's worth about $210-330, so $150 is about 55% of value, which is a deal. It's been listed 6 weeks, so there's room to offer about $110-120.",
     "items": [
       { "what": "Mixed modern bulk, about 45-60 lb", "value": [150, 220], "note": "At about $3.50-4/lb, the same rate as the Sandy Hook tub" },
-      { "what": "Sealed numbered set bags", "value": [20, 40], "note": "Part of an unbuilt set; which set is unknown" }
+      { "what": "Sealed numbered set bags", "value": [20, 40], "note": "Part of an unbuilt set; which set is unknown" },
+      { "what": "About 20 minifigures (seller photo)", "value": [40, 70], "note": "Mostly common City figures (construction and hi-vis workers, explorers, townspeople) at $1.50-4 each, plus 2-3 Ninjago-style ones. Some are missing hair or have mixed parts" }
     ]
   },
   {
