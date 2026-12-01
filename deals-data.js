@@ -15,6 +15,32 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-2144104293163700",
+    "title": "LEGOs (26 gallon bin)",
+    "url": "https://www.facebook.com/marketplace/item/2144104293163700/",
+    "source": "Facebook Marketplace",
+    "location": "New Haven, CT",
+    "miles": 30,
+    "listed": "Listed 6 weeks ago",
+    "asking": 150,
+    "checked": "2026-12-01",
+    "status": "Considering",
+    "photos": [
+      { "src": "01.jpg", "caption": "Top view: modern mixed bulk, a sand-blue gear ring, a Batman tile, Technic beams and sealed numbered set bags (bag 9)" },
+      { "src": "02.jpg", "caption": "Closer look: big grey wedge plates, the ring assembly, red and blue vehicle parts and more sealed bags" },
+      { "src": "03.jpg", "caption": "The whole bin from above" },
+      { "src": "04.jpg", "caption": "Side view: the bin is filled nearly to the rim" }
+    ],
+    "estimate": { "low": 170, "high": 260 },
+    "verdict": "Fair",
+    "offer": 110,
+    "summary": "A 26 gallon bin filled almost to the rim with modern mixed LEGO, roughly 45-60 lb. Some sealed numbered set bags (one is bag 9, in dark red, pink and olive), a Batman tile, a sand-blue gear ring from a larger build, yellow Technic beams, big grey wedge plates and a few Friends-colour bits. No minifigs, boxes or instructions shown. At typical bulk rates it's worth about $170-260, so $150 is fair but not a steal. It's been listed 6 weeks, so there's room to offer about $110-120.",
+    "items": [
+      { "what": "Mixed modern bulk, about 45-60 lb", "value": [150, 220], "note": "At about $3.50-4/lb, the same rate as the Sandy Hook tub" },
+      { "what": "Sealed numbered set bags", "value": [20, 40], "note": "Part of an unbuilt set; which set is unknown" }
+    ]
+  },
+  {
     "id": "fb-1129906913192964",
     "title": "Bulk LEGO Bricks and Pieces (one big tub)",
     "url": "https://www.facebook.com/marketplace/item/1129906913192964/",
