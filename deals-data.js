@@ -15,6 +15,424 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1846537133344524",
+    "title": "LEGO Star Wars and Technic Collection (UCS X-wing, AT-TE, Republic Gunship and more)",
+    "url": "https://www.facebook.com/marketplace/item/1846537133344524/",
+    "source": "Facebook Marketplace",
+    "location": "Redding, CT",
+    "miles": 11,
+    "listed": "Listed 23 hours ago",
+    "asking": 750,
+    "checked": "2026-12-03",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The 75355 UCS T-65 X-wing (with its plaque) behind the Technic Porsche 911 RSR, plus Speed Champions and small City sets"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Older 7675 Clone Wars AT-TE with a squad of battle droids"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Clone Wars Y-wing and minifigures: Chewbacca, clone troopers, an ARC trooper, Watto and more"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "Republic Gunship, 76187 Venom head, Apollo Lunar Lander and Speed Champions cars"
+      }
+    ],
+    "estimate": {
+      "low": 850,
+      "high": 1200
+    },
+    "verdict": "Fair",
+    "offer": 600,
+    "summary": "A big, mostly assembled collection close to home: the 75355 UCS X-wing, a Clone Wars AT-TE (probably 7675) with battle droids, a Republic Gunship (probably 7676 or 75021), a Clone Wars Y-wing, 76187 Venom, the Apollo Lunar Lander, Tranquil Garden, plenty of City and Speed Champions, several tubs of loose and colour-sorted bulk, and most instructions. The Technic Porsche 911 RSR and Ford GT aren't counted. At $750 it's about 73% of my estimate, a fair price rather than a steal, but the seller says they want it to go to someone who'll enjoy it, so an offer around $600 is worth a try. Ask how complete the UCS X-wing and the AT-TE/gunship minifigures are.",
+    "items": [
+      {
+        "what": "75355 UCS T-65 X-wing (built, plaque present)",
+        "value": [
+          170,
+          220
+        ],
+        "note": "Seller calls it UCS; plaque visible in the photo"
+      },
+      {
+        "what": "AT-TE Walker with battle droids (probably 7675, 2008)",
+        "value": [
+          100,
+          150
+        ],
+        "note": "probably; red front cabin matches the Clone Wars version"
+      },
+      {
+        "what": "Republic Gunship (probably 7676 or 75021)",
+        "value": [
+          100,
+          150
+        ],
+        "note": "can't tell which version from the photo"
+      },
+      {
+        "what": "Clone Wars Y-wing plus ~10 Star Wars minifigures",
+        "value": [
+          70,
+          110
+        ],
+        "note": "Clone-Wars-era figures hold value"
+      },
+      {
+        "what": "76187 Venom, 10266 Apollo Lunar Lander, 10315 Tranquil Garden",
+        "value": [
+          160,
+          210
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "City, Creator and Speed Champions sets (Toys R Us truck, Supra, police, plane...)",
+        "value": [
+          120,
+          180
+        ],
+        "note": "small sets, completeness unknown"
+      },
+      {
+        "what": "Several tubs of loose and colour-sorted bulk, plus instructions",
+        "value": [
+          130,
+          180
+        ],
+        "note": "rough: about 30–40 lb"
+      },
+      {
+        "what": "Technic Porsche 911 RSR and Ford GT",
+        "value": [
+          0,
+          0
+        ],
+        "note": "not counted (Technic)"
+      }
+    ]
+  },
+  {
+    "id": "fb-3107399656259091",
+    "title": "Mixed Lego sets lot (Star Wars, Batman, Ideas, Friends, City)",
+    "url": "https://www.facebook.com/marketplace/item/3107399656259091/",
+    "source": "Facebook Marketplace",
+    "location": "New Canaan, CT",
+    "miles": 27,
+    "listed": "Listed a day ago",
+    "asking": 250,
+    "checked": "2026-12-03",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The only photo: two tubs, Republic ships (a Clone Turbo Tank and a red-and-white gunship-style ship) on top, part-built Ideas/Batman/City builds below"
+      }
+    ],
+    "estimate": {
+      "low": 220,
+      "high": 400
+    },
+    "verdict": "Unsure",
+    "offer": 180,
+    "summary": "One sideways photo of two tubs of part-built sets. The top tub looks like a Clone Turbo Tank and a red-and-white Republic ship (possibly the 75021 gunship); the bottom has Batman, Ideas and City builds that I can't identify. The seller says no minifigures, which cuts the Star Wars value a lot. Ask for a list of set numbers and more photos before driving; around $180 would be worth it if the Star Wars ships are mostly complete.",
+    "items": [
+      {
+        "what": "Clone Turbo Tank (no minifigs)",
+        "value": [
+          60,
+          110
+        ],
+        "note": "probably; version unclear"
+      },
+      {
+        "what": "Red-and-white Republic ship (possibly 75021 gunship, no minifigs)",
+        "value": [
+          60,
+          110
+        ],
+        "note": "can't tell"
+      },
+      {
+        "what": "Batman, Ideas, City and Friends builds (unidentified)",
+        "value": [
+          100,
+          180
+        ],
+        "note": "Friends: not our usual theme, low resale"
+      }
+    ]
+  },
+  {
+    "id": "fb-1490301543292414",
+    "title": "LEGO Star Wars Collection (15–20 modern sets, mostly built)",
+    "url": "https://www.facebook.com/marketplace/item/1490301543292414/",
+    "source": "Facebook Marketplace",
+    "location": "Danbury, CT",
+    "miles": 11,
+    "listed": "Listed 11 hours ago",
+    "asking": 1000,
+    "checked": "2026-12-03",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 121% of the estimated value. 15–20 modern Star Wars sets (AT-AT, Razor Crest, Kylo Ren's shuttle, K-2SO, Sith TIE, AT-STs, Jedi Interceptor, microfighters), said to be 99% complete with most figures and instructions; nice, but common recent sets worth about $700–950 used.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The whole collection on the counter"
+      }
+    ],
+    "estimate": {
+      "low": 700,
+      "high": 950
+    },
+    "verdict": "Pass",
+    "summary": "Modern Star Wars collection: AT-AT, Razor Crest, Kylo Ren's command shuttle, K-2SO, Sith TIE, TIE Silencer-style ship, two or three AT-STs, Jedi Interceptor and several microfighters, plus a display stand. All common recent sets; $1,000 is above their used value.",
+    "items": [
+      {
+        "what": "Big sets: AT-AT, Razor Crest, Kylo's shuttle, Sith TIE, TIE Silencer",
+        "value": [
+          400,
+          520
+        ],
+        "note": "probably 75288, 75292, 75256, 75272, 75179"
+      },
+      {
+        "what": "K-2SO, AT-STs, Jedi Interceptor and smaller sets",
+        "value": [
+          200,
+          300
+        ],
+        "note": ""
+      },
+      {
+        "what": "Extra minifigures and display stand",
+        "value": [
+          100,
+          130
+        ],
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "fb-1142235478557642",
+    "title": "Lego Blocks - 8 Vintage Sets (1973–76)",
+    "url": "https://www.facebook.com/marketplace/item/1142235478557642/",
+    "source": "Facebook Marketplace",
+    "location": "Hamden, CT",
+    "miles": 30,
+    "listed": "Listed 9 hours ago",
+    "asking": 250,
+    "checked": "2026-12-03",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 135% of the estimated value. Boxed 1970s sets (145 universal set, two 901 motor sets sold as-is, and five small vehicle boxes); nice nostalgia, but used they're worth about $140–230 and they're pre-minifigure era.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "145 universal set, two 901 motor sets and five small 1970s vehicle boxes"
+      }
+    ],
+    "estimate": {
+      "low": 140,
+      "high": 230
+    },
+    "verdict": "Pass",
+    "summary": "Eight 1970s boxed sets: 145 Universal Building Set (1974), two 901 Universal Motor sets (sold as-is), and small Tipper Truck, Biplane, Rescue Units, Police Units and Fork Lift boxes. Collectible boxes but modest used value; overpriced at $250.",
+    "items": [
+      {
+        "what": "145 Universal Building Set (1974, boxed)",
+        "value": [
+          50,
+          80
+        ],
+        "note": ""
+      },
+      {
+        "what": "2x 901 Universal Motor (1976, as-is)",
+        "value": [
+          30,
+          60
+        ],
+        "note": "motors untested"
+      },
+      {
+        "what": "5 small 1970s vehicle sets, boxed",
+        "value": [
+          60,
+          90
+        ],
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "fb-1482779373817524",
+    "title": "Large Lego bundle (Minecraft set + bins + mixed bricks)",
+    "url": "https://www.facebook.com/marketplace/item/1482779373817524/",
+    "source": "Facebook Marketplace",
+    "location": "Hamden, CT",
+    "miles": 30,
+    "listed": "Listed a day ago",
+    "asking": 75,
+    "checked": "2026-12-03",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 103% of the estimated value. Kids' City, Creator, Friends and Minecraft instructions with mixed loose bricks and two LEGO storage bricks; Minecraft not counted, so it's about worth the asking and a long drive.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Instructions and part-built vehicles: City, Creator 3-in-1, Friends, Minecraft and one small Star Wars set"
+      }
+    ],
+    "estimate": {
+      "low": 55,
+      "high": 90
+    },
+    "verdict": "Pass",
+    "summary": "A boxed Minecraft set (not counted), loose bricks from City, Creator, Friends and Star Wars sets, and two yellow LEGO storage bricks plus a bin. Not our usual themes, and some Friends-colour pieces; fair at best.",
+    "items": [
+      {
+        "what": "Mixed loose bricks (City, Creator, Friends), ~8 lb",
+        "value": [
+          25,
+          40
+        ],
+        "note": "rough"
+      },
+      {
+        "what": "Two LEGO 8-stud storage bricks",
+        "value": [
+          30,
+          50
+        ],
+        "note": ""
+      },
+      {
+        "what": "Minecraft set",
+        "value": [
+          0,
+          0
+        ],
+        "note": "not counted (Minecraft)"
+      }
+    ]
+  },
+  {
+    "id": "fb-1525317082427343",
+    "title": "Lego Star Wars clone troopers, 247 minifigures (new)",
+    "url": "https://www.facebook.com/marketplace/item/1525317082427343/",
+    "source": "Facebook Marketplace",
+    "location": "New Haven, CT",
+    "miles": 30,
+    "listed": "Listed a day ago",
+    "asking": 2100,
+    "checked": "2026-12-03",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 127% of the estimated value. 247 new modern clone troopers (187th, 212th, 501st, 332nd, Phase 1) at about $8.50 each; these common battle-pack clones sell for about $5–8 each.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Piles of 187th, 212th, 501st and 332nd clone troopers"
+      }
+    ],
+    "estimate": {
+      "low": 1400,
+      "high": 1900
+    },
+    "verdict": "Pass",
+    "summary": "247 new clone trooper minifigures from recent battle packs: 78 187th troopers, 44 187th commanders, 39 Phase 2, 25 501st, 24 Phase 1, 20 212th, 12 332nd and 5 jet troopers. Common army-builder figures; at $2,100 (about $8.50 each) it's above what they sell for.",
+    "items": [
+      {
+        "what": "247 modern clone troopers (sw1207, sw1206, sw1319, sw1094, sw1189, sw1235, sw1278, sw1093)",
+        "value": [
+          1400,
+          1900
+        ],
+        "note": "about $5–8 each"
+      }
+    ]
+  },
+  {
+    "id": "fb-5269868006572783",
+    "title": "LEGO Bionicle Bulk Lot Figures and Parts",
+    "url": "https://www.facebook.com/marketplace/item/5269868006572783/",
+    "source": "Facebook Marketplace",
+    "location": "Orange, CT",
+    "miles": 25,
+    "listed": "Listed a day ago",
+    "asking": 75,
+    "checked": "2026-12-03",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 136% of the estimated value. 8–10 part-built Bionicle and Hero Factory figures, all missing pieces; worth about $40–70.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Part-built Bionicle and Hero Factory figures"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 70
+    },
+    "verdict": "Pass",
+    "summary": "Eight to ten incomplete Bionicle and Hero Factory figures (a blue Gali-style Toa, several 2008-era Toa and Hero Factory heroes) plus loose parts. Not a theme we collect, and overpriced at $75.",
+    "items": [
+      {
+        "what": "8–10 incomplete Bionicle/Hero Factory figures and parts",
+        "value": [
+          40,
+          70
+        ],
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "fb-1128582923556660",
+    "title": "Lego Star Wars Darth Revan minifigure (2014 promo)",
+    "url": "https://www.facebook.com/marketplace/item/1128582923556660/",
+    "source": "Facebook Marketplace",
+    "location": "Litchfield, CT",
+    "miles": 29,
+    "listed": "Listed 2 hours ago",
+    "asking": 280,
+    "checked": "2026-12-03",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 181% of the estimated value. A single Darth Revan (sw0500, 2014 May the 4th promo); BrickLink used sales average about $150 over the last 6 months.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Darth Revan with cape and lightsaber"
+      }
+    ],
+    "estimate": {
+      "low": 130,
+      "high": 180
+    },
+    "verdict": "Pass",
+    "summary": "One Darth Revan minifigure (sw0500), looks genuine and in good shape. BrickLink used sales: 32 sold, average $149 (range $110–213). At $280 it's far above value.",
+    "items": [
+      {
+        "what": "sw0500 Darth Revan",
+        "value": [
+          130,
+          180
+        ],
+        "note": "BrickLink used avg $149"
+      }
+    ]
+  },
+  {
     "id": "fb-1488664043242934",
     "title": "LEGO Star Wars lot (60 minifigures + builds)",
     "url": "https://www.facebook.com/marketplace/item/1488664043242934/",
