@@ -15,6 +15,114 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1890420472096104",
+    "title": "LEGO Ideas 21310 Old Fishing Store (built, no box or manual)",
+    "url": "https://www.facebook.com/marketplace/item/1890420472096104/",
+    "source": "Facebook Marketplace",
+    "location": "Wolcott, CT",
+    "miles": 27,
+    "listed": "Listed a day ago",
+    "asking": 300,
+    "checked": "2026-12-04",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 115% of the estimated value. A built Old Fishing Store sells for about $280 used on BrickLink with everything; this one has no box or manual and the minifigures can't be confirmed, so $300 is above value.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built Old Fishing Store sitting in the seller's city layout"
+      }
+    ],
+    "estimate": {
+      "low": 230,
+      "high": 290
+    },
+    "verdict": "Pass",
+    "summary": "A built 21310 Old Fishing Store from the seller's display, with no box or instructions. BrickLink used sales average about $280 (range $175–380), so with missing paperwork and unconfirmed minifigures it's worth roughly $230–290. At $300 it's above that.",
+    "items": [
+      {
+        "what": "21310 Old Fishing Store (built, no box or manual)",
+        "value": [
+          230,
+          290
+        ],
+        "note": "BrickLink used avg $281 last 6 months; minifigs not confirmed"
+      }
+    ]
+  },
+  {
+    "id": "fb-1813636616353660",
+    "title": "LEGO 10254 Winter Holiday Train (partly built, with box and instructions)",
+    "url": "https://www.facebook.com/marketplace/item/1813636616353660/",
+    "source": "Facebook Marketplace",
+    "location": "Wolcott, CT",
+    "miles": 27,
+    "listed": "Listed a day ago",
+    "asking": 250,
+    "checked": "2026-12-04",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 155% of the estimated value. Used 10254 trains sell for about $140 on BrickLink; the box and unopened bags add a little, but $250 is far above value.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Box, instructions, the half-built engine and several still-sealed numbered bags"
+      }
+    ],
+    "estimate": {
+      "low": 140,
+      "high": 180
+    },
+    "verdict": "Pass",
+    "summary": "The 2016 Winter Holiday Train, half built: engine and tender assembled, several numbered bags still sealed, plus the box and instruction books. BrickLink used sales average about $142, so even with the box it's worth roughly $140–180. $250 (or best offer) is well over that.",
+    "items": [
+      {
+        "what": "10254 Winter Holiday Train (half built, box, instructions)",
+        "value": [
+          140,
+          180
+        ],
+        "note": "BrickLink used avg $142; completeness not stated ('as is')"
+      }
+    ]
+  },
+  {
+    "id": "fb-1809638786930225",
+    "title": "LEGO Harry Potter 76450 Hogwarts Express Book Nook (sealed)",
+    "url": "https://www.facebook.com/marketplace/item/1809638786930225/",
+    "source": "Facebook Marketplace",
+    "location": "Woodbridge, CT",
+    "miles": 24,
+    "listed": "Listed 2 days ago",
+    "asking": 75,
+    "checked": "2026-12-04",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 100% of the estimated value. New 76450 sets sell for about $76 on BrickLink, so $75 is just the going rate for a set still in stores.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The sealed 76450 box (looks like a store-shelf photo)"
+      }
+    ],
+    "estimate": {
+      "low": 65,
+      "high": 85
+    },
+    "verdict": "Pass",
+    "summary": "A sealed 76450 Hogwarts Express Book Nook (832 pieces, Harry and Ron minifigures). It's a current set and BrickLink new sales average about $76 (used about $55), so $75 is the market price, not a deal. The photo looks like a store shelf rather than the seller's own box.",
+    "items": [
+      {
+        "what": "76450 Book Nook: Hogwarts Express (sealed)",
+        "value": [
+          65,
+          85
+        ],
+        "note": "BrickLink new avg $76, used avg $55 last 6 months"
+      }
+    ]
+  },
+  {
     "id": "fb-1846537133344524",
     "title": "LEGO Star Wars and Technic Collection (UCS X-wing, AT-TE, Republic Gunship and more)",
     "url": "https://www.facebook.com/marketplace/item/1846537133344524/",
