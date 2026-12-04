@@ -915,7 +915,7 @@
     const missing = (s.missing || []).reduce((a, m) => a + (m.qty || 1), 0);
     const tags = [
       lotStamp(s),
-      s.possible ? '<span class="tb-tag tb-tag-maybe">Not sure we have it</span>' : s.review ? '<span class="tb-tag tb-tag-old">Needs review</span>' : s.needsParts ? '<span class="tb-tag tb-tag-missing">Needs parts</span>' : s.rebuild ? '<span class="tb-tag tb-tag-old">Rebuild</span>' : '',
+      s.unable ? '<span class="tb-tag tb-tag-missing">Unable to complete</span>' : s.possible ? '<span class="tb-tag tb-tag-maybe">Not sure we have it</span>' : s.review ? '<span class="tb-tag tb-tag-old">Needs review</span>' : s.needsParts ? '<span class="tb-tag tb-tag-missing">Needs parts</span>' : s.rebuild ? '<span class="tb-tag tb-tag-old">Rebuild</span>' : '',
       missing ? `<span class="tb-tag tb-tag-missing">${missing} missing</span>` : '',
       s.checked ? `<span class="tb-tag tb-tag-checked">${s.checkedFull ? '&#10003; ' : ''}${checkedLabel(s)}</span>` : '',
       s.builtBy && s.builtBy.length ? `<span class="tb-tag">${s.builtBy.join(' & ')}</span>` : ''
@@ -951,19 +951,22 @@
       { title: 'On the way', note: 'Ordered, ready to build when they arrive', list: sets.filter(s => s.condition === 'On the Way') },
       { title: 'Fully Reviewed - Waiting on Parts', note: 'Checked piece by piece and almost done. Buy the missing pieces (see the Missing page) and finish them.', list: sets.filter(s => s.needsParts && !s.review) },
       { title: 'Old sets to review', note: 'Older sets to go through piece by piece, so we know what is missing before rebuilding', list: sets.filter(s => s.review || (s.condition === 'To Build' && s.rebuild && !s.needsParts)) },
-      { title: 'Possible builds', note: 'Sets we might have the pieces for. Not counted in the collection until we know.', list: possibleSets, extra: true }
+      { title: 'Possible builds', note: 'Sets we might have the pieces for. Not counted in the collection until we know.', list: possibleSets.filter(s => !s.unable), extra: true },
+      // Only shown when a lot is picked (e.g. the Nov 25 purchase), never in the All sets view
+      { title: 'Unable to complete', note: 'Too many missing pieces to be worth building, either after trying or from going through the instructions.', list: possibleSets.filter(s => s.unable), extra: true, lotOnly: true }
     ];
     // Filter buttons: All, plus one per bought lot that has something on this page
-    const everything = allGroups.reduce((a, g) => a.concat(g.list), []);
+    const everything = allGroups.filter(g => !g.lotOnly).reduce((a, g) => a.concat(g.list), []);
+    const lotCount = id => allGroups.reduce((a, g) => a.concat(g.list), []).filter(s => s.lot === id).length;
     const lotBtns = Object.entries(LEGO_DATA.lots || {})
-      .map(([id, lot]) => ({ id, lot, n: everything.filter(s => s.lot === id).length }))
+      .map(([id, lot]) => ({ id, lot, n: lotCount(id) }))
       .filter(x => x.n);
     if (tbLot !== 'all' && !lotBtns.some(x => x.id === tbLot)) tbLot = 'all';
     document.getElementById('tbToolbar').innerHTML = lotBtns.length ? `<div class="mf-filter-group">
         <button class="mf-filter-btn${tbLot === 'all' ? ' active' : ''}" data-lot="all">All sets (${everything.length})</button>
         ${lotBtns.map(x => `<button class="mf-filter-btn${tbLot === x.id ? ' active' : ''}" data-lot="${x.id}">📦 ${x.lot.label} (${x.n})</button>`).join('')}
       </div>` : '';
-    const groups = allGroups.map(g => ({ ...g, list: g.list.filter(inLot) }));
+    const groups = allGroups.map(g => ({ ...g, list: g.lotOnly && tbLot === 'all' ? [] : g.list.filter(inLot) }));
     const all = groups.filter(g => !g.extra).reduce((a, g) => a.concat(g.list), []);
     // Pieces still to be built: only sets in progress, new sets to build and sets on the way
     const active = groups.slice(0, 3).reduce((a, g) => a.concat(g.list), []);
@@ -1007,7 +1010,7 @@
     };
     document.getElementById('tbBoard').innerHTML = groups.filter(g => g.list.length).map(g => `
       <section class="tb-group">
-        <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${(v => v ? (g.extra ? ` About ${fmt(v)} used if we have them all.` : ` Worth about ${fmt(v)}.`) : '')(g.list.reduce((t, s) => t + tbValue(s), 0))}</p></div>
+        <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${(v => v ? (g.lotOnly ? ` About ${fmt(v)} used if they were complete.` : g.extra ? ` About ${fmt(v)} used if we have them all.` : ` Worth about ${fmt(v)}.`) : '')(g.list.reduce((t, s) => t + tbValue(s), 0))}</p></div>
         ${groupBody(g)}
       </section>`).join('') || '<p class="tb-empty">Nothing to build right now.</p>';
   }
@@ -2286,7 +2289,8 @@
       const paid = typeof lot.paid === 'number' ? lot.paid : d.asking;
       const clues = LEGO_DATA.possibleClues || [];
       const owned = sets.filter(s => s.lot === d.lot);
-      const maybe = possibleSets.filter(s => s.lot === d.lot && !s.clue);
+      const maybe = possibleSets.filter(s => s.lot === d.lot && !s.clue && !s.unable);
+      const unable = possibleSets.filter(s => s.lot === d.lot && s.unable);
       const clueSets = possibleSets.filter(s => s.lot === d.lot && s.clue);
       const sold = lot.sold || [];
       const val = s => s.currentValue || s.valueUsed || 0;
@@ -2316,6 +2320,7 @@
           <table class="dl-lot-table"><thead><tr><th>Set</th><th>Status</th><th>Value</th></tr></thead><tbody>
             ${owned.sort((a, b) => val(b) - val(a)).map(s => row(s, statusOf(s))).join('')}
             ${maybe.sort((a, b) => val(b) - val(a)).map(s => row(s, '<span class="dl-pill">Possible</span>')).join('')}
+            ${unable.sort((a, b) => val(b) - val(a)).map(s => row(s, '<span class="dl-pill">Unable to complete</span>')).join('')}
             ${clueHtml}
             ${sold.map(x => `<tr class="dl-lot-sold"><td><b>${esc(x.name || x.setNumber)}</b><br><span class="dl-lot-num">${esc(x.setNumber || '')}</span></td><td>Sold${x.on ? ' ' + fmtDay(parseDay(x.on)) : ''}${x.where ? ' &middot; ' + esc(x.where) : ''}</td><td class="dl-lot-val">${fmt(x.price || 0)}</td></tr>`).join('')}
           </tbody></table>
