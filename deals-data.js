@@ -15,6 +15,302 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1869479600725048",
+    "url": "https://www.facebook.com/marketplace/item/1869479600725048/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-05",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "LEGO Ideas 21321 International Space Station (built, no instructions)",
+    "location": "Kent, CT",
+    "miles": 30,
+    "listed": "Listed 3 hours ago",
+    "asking": 65,
+    "passReason": "Asking is about 104% of the estimated value. BrickLink used sales average about $66 for this set, and this one has no instruction book, so $65 is full price.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built International Space Station on its stand"
+      }
+    ],
+    "estimate": {
+      "low": 55,
+      "high": 70
+    },
+    "verdict": "Pass",
+    "summary": "A built 21321 International Space Station that looks complete, with both astronaut micro-figures, the little shuttle and the cargo ships. It has no instruction book. BrickLink used sales average about $66 over the last 6 months (range $40–95), so $65 is full value, not a deal. The seller is a reseller who also offers shipping.",
+    "items": [
+      {
+        "what": "21321 International Space Station (built, no instructions)",
+        "value": [
+          55,
+          70
+        ],
+        "note": "BrickLink used avg $66 last 6 months; looks complete"
+      }
+    ]
+  },
+  {
+    "id": "fb-1898421667816336",
+    "url": "https://www.facebook.com/marketplace/item/1898421667816336/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-05",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "Ninjago minifigure lot (about 70 figures plus parts)",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 14 hours ago",
+    "asking": 450,
+    "passReason": "Asking is about 160% of the estimated value. About 70 mostly common 2015–2020 Ninjago figures are worth roughly $3–5 each used, and Ninjago isn't a theme we're after.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All the Ninjago figures laid out in rows"
+      }
+    ],
+    "estimate": {
+      "low": 230,
+      "high": 330
+    },
+    "verdict": "Pass",
+    "summary": "About 70 complete Ninjago minifigures (lots of Zane, Lloyd, Kai, Cole and Jay variants, Sky Pirates, Ghost warriors) plus spare torsos, legs, a snake and a bag of weapons. Most are common figures from 2015–2020 that sell for about $3–5 each used. At $450 it's well above value, and Ninjago is a resale-only theme for us.",
+    "items": [
+      {
+        "what": "About 70 complete Ninjago minifigures",
+        "value": [
+          210,
+          300
+        ],
+        "note": "mostly common figures, about $3–5 each"
+      },
+      {
+        "what": "Spare parts, weapons and a snake",
+        "value": [
+          20,
+          30
+        ],
+        "note": "probably"
+      }
+    ]
+  },
+  {
+    "id": "fb-1457079939747379",
+    "url": "https://www.facebook.com/marketplace/item/1457079939747379/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-05",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "Marvel and DC super hero minifigure lot (about 150 figures)",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 14 hours ago",
+    "asking": 850,
+    "passReason": "Asking is about 106% of the estimated value. About 150 super hero figures plus 3 big figures are worth roughly $650–950 together, so $850 is full price.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "About 150 Marvel and DC figures laid out in rows"
+      }
+    ],
+    "estimate": {
+      "low": 650,
+      "high": 950
+    },
+    "verdict": "Fair",
+    "summary": "A big lot of about 150 Marvel and DC minifigures (Captain America, many Spider-Man and Iron Man variants, Thor, Loki, Black Panther, Falcon, Captain Marvel, lots of Batman, Joker and Harley) plus 3 big figures (Thanos, Gorilla Grodd, Bane) and bags of accessories. Super hero figures average about $5–6 each used, so the lot is worth roughly $650–950. At $850 it's a fair price, not a deal. The seller will split it into groups.",
+    "items": [
+      {
+        "what": "About 150 Marvel and DC minifigures",
+        "value": [
+          600,
+          870
+        ],
+        "note": "about $4–6 each; a few may be incomplete"
+      },
+      {
+        "what": "3 big figures (Thanos, Gorilla Grodd, Bane)",
+        "value": [
+          30,
+          50
+        ]
+      },
+      {
+        "what": "Bags of accessories",
+        "value": [
+          20,
+          30
+        ],
+        "note": "probably"
+      }
+    ]
+  },
+  {
+    "id": "fb-4467778923475759",
+    "url": "https://www.facebook.com/marketplace/item/4467778923475759/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-05",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "Bucket of unsorted LEGO (two available)",
+    "location": "Newtown, CT",
+    "miles": 3,
+    "listed": "Listed a day ago",
+    "asking": 75,
+    "passReason": "Asking is about 115% of the estimated value. It's an unsorted bucket of mostly grey bricks and plates that looks like about $50–80 of bulk; the seller wants $70 each or $130 for both.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Top of the bucket: grey plates, wedges and some red and yellow bricks"
+      }
+    ],
+    "estimate": {
+      "low": 50,
+      "high": 80
+    },
+    "verdict": "Fair",
+    "summary": "Unsorted LEGO in a large plastic tub. You can only see the top layer: mostly grey plates and wedges (possibly parts of a Star Wars ship), some red and yellow bricks and wheels. The seller doesn't know how many minifigures there are. At about $4–5 per pound it's worth roughly $50–80 per bucket, so $70–75 is fair, not a deal. It's in Newtown, so it's easy to look at in person.",
+    "items": [
+      {
+        "what": "Bucket of unsorted bulk LEGO",
+        "value": [
+          50,
+          80
+        ],
+        "note": "can't see below the top layer"
+      }
+    ]
+  },
+  {
+    "id": "fb-1109608632119055",
+    "url": "https://www.facebook.com/marketplace/item/1109608632119055/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-05",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "Two LEGO storage-brick bins of mixed LEGO",
+    "location": "Wolcott, CT",
+    "miles": 27,
+    "listed": "Listed 22 hours ago",
+    "asking": 50,
+    "passReason": "Asking is about 87% of the estimated value. Two LEGO storage bricks of mixed pieces with a lot of Technic beams, worth about $45–70 together.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Both yellow storage bricks with the pieces inside"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 70
+    },
+    "verdict": "Fair",
+    "summary": "Two yellow LEGO 8-stud storage bricks filled with mixed pieces: lots of Technic beams and grey parts, some green and red bricks, wheels and at least one minifigure. Without the Technic it's maybe 5–8 lb of useful bricks, plus about $20–30 for the storage bricks themselves. At $50 it's near full value, and Wolcott is a 27-mile drive.",
+    "items": [
+      {
+        "what": "Mixed bulk LEGO (not counting Technic)",
+        "value": [
+          25,
+          40
+        ],
+        "note": "rough guess from the photos"
+      },
+      {
+        "what": "2 LEGO storage bricks (8-stud)",
+        "value": [
+          20,
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1804029654680072",
+    "url": "https://www.facebook.com/marketplace/item/1804029654680072/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-05",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "Spider-Man Across the Spider-Verse minifigure series in a display case",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 15 hours ago",
+    "asking": 130,
+    "passReason": "Asking is about 127% of the estimated value. Collectible Minifigures sell for about $5–8 each, so the series, 2 extra figures and the display case come to about $85–120.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The figures in a 16-space LEGO display case"
+      }
+    ],
+    "estimate": {
+      "low": 85,
+      "high": 120
+    },
+    "verdict": "Pass",
+    "summary": "The full Spider-Man Across the Spider-Verse Collectible Minifigures series, plus Zombie Hunter Spidey and Wanda from Marvel Studios series 1, in a 16-space LEGO display case. These are recent collectible figures that sell for about $5–8 each. The figures and case are worth roughly $85–120, so $130 is above value.",
+    "items": [
+      {
+        "what": "Spider-Verse Collectible Minifigures series (complete)",
+        "value": [
+          60,
+          85
+        ],
+        "note": "probably; all look present"
+      },
+      {
+        "what": "Zombie Hunter Spidey and Wanda (Marvel Studios series 1)",
+        "value": [
+          8,
+          15
+        ]
+      },
+      {
+        "what": "LEGO 16-space minifigure display case",
+        "value": [
+          15,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1173375331722649",
+    "url": "https://www.facebook.com/marketplace/item/1173375331722649/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-05",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "LEGO Island Xtreme Stunts 6740 Xtreme Tower (built, no instructions)",
+    "location": "Kent, CT",
+    "miles": 30,
+    "listed": "Listed 18 hours ago",
+    "asking": 100,
+    "passReason": "Asking is about 150% of the estimated value. BrickLink has no sales in the last 6 months, and used copies for sale average about $69; this one has no instructions and is missing a string.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The Xtreme Tower with helicopter, buggy and 6 minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 55,
+      "high": 80
+    },
+    "verdict": "Pass",
+    "summary": "A built 6740 Xtreme Tower from 2002 with the helicopter, the buggy and 6 minifigures. The seller says it's 99% complete but is missing one string and has no instruction book. There were no BrickLink sales in the last 6 months, and used copies for sale average about $69 ($27–110). At $100 it's above value. This is the same reseller as the Space Station listing.",
+    "items": [
+      {
+        "what": "6740 Xtreme Tower (built, 6 minifigs, no instructions)",
+        "value": [
+          55,
+          80
+        ],
+        "note": "BrickLink used listings avg $69; no recent sales"
+      }
+    ]
+  },
+  {
     "id": "fb-1890420472096104",
     "title": "LEGO Ideas 21310 Old Fishing Store (built, no box or manual)",
     "url": "https://www.facebook.com/marketplace/item/1890420472096104/",
