@@ -95,10 +95,11 @@ const DEALS = [
     "passedBy": "auto",
     "passReason": "Asking is about 105% of the estimated value. Mostly Friends pieces and mini-dolls (lots of Friends-colour pieces), so $60 is full price for what's there.",
     "photos": [
-      {
-        "src": "01.jpg",
-        "caption": "A bin of bagged pieces, a green tub of mixed pieces and a red organiser of minifigures and parts"
-      }
+      { "src": "01.jpg", "caption": "A bin of bagged pieces, a green tub of mixed pieces and a red organiser of minifigures and parts" },
+      { "src": "02.jpg", "caption": "Black bin: bags of mostly Friends-colour pieces, an opened LEGO Batman Movie box, light aqua and tan plates" },
+      { "src": "03.jpg", "caption": "Green tub: grey and green baseplates, a City police station wall, a red dome and Friends bits" },
+      { "src": "04.jpg", "caption": "Red organiser: about 15 Friends mini-dolls, a few minifigures and small parts" },
+      { "src": "05.jpg", "caption": "Clear tub: modern grey Technic-style pieces, trans-light-blue parts, wheels and a red Spider-Man-style bike" }
     ],
     "estimate": {
       "low": 45,
