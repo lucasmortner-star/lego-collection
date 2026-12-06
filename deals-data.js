@@ -15,6 +15,53 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1876431346890356",
+    "title": "Assorted legos (box of part-built sets and a tub of bulk)",
+    "url": "https://www.facebook.com/marketplace/item/1876431346890356/",
+    "source": "Facebook Marketplace",
+    "location": "Bridgeport, CT",
+    "miles": 25,
+    "listed": "Listed 6 hours ago",
+    "asking": 100,
+    "checked": "2026-12-06",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Box of part-built modern sets: a grey Star Wars starfighter with gold trim, a white/grey castle-style wall, a tan-and-light-blue building and a blue-legged structure"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "A big clear tub of mixed bulk: Minecraft-style green blocks, a large tyre, an orange plate and lots of loose bricks"
+      }
+    ],
+    "estimate": {
+      "low": 130,
+      "high": 190
+    },
+    "verdict": "Fair",
+    "offer": 80,
+    "summary": "Two containers of modern LEGO, about 35-45 lb in all. The seller lists Minecraft and Star Wars. The box has several part-built sets, the clearest being a grey Star Wars starfighter with gold trim (likely a prequel/Clone Wars ship), plus a white castle-style wall and a tan and light blue building. The tub is loose bulk with some Minecraft pieces. Nothing vintage and no minifigures shown. At $3.50-4/lb that's about $130-190, so $100 is around 60% of value, but you'd be paying for Minecraft and random modern parts, and the sets are unlikely to be complete.",
+    "items": [
+      {
+        "what": "Mixed modern bulk, roughly 35-45 lb",
+        "value": [
+          110,
+          160
+        ],
+        "note": "Box and tub sizes guessed from the photos; some Minecraft"
+      },
+      {
+        "what": "Part-built Star Wars starfighter and other partial sets",
+        "value": [
+          20,
+          30
+        ],
+        "note": "Likely incomplete; worth parts value unless a set number turns up"
+      }
+    ]
+  },
+  {
     "id": "fb-1134573822820864",
     "title": "LEGO Variety Lot (30+ minifigures, Speed Champions, Batmobiles)",
     "url": "https://www.facebook.com/marketplace/item/1134573822820864/",
