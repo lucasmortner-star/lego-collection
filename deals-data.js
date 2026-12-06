@@ -15,6 +15,225 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1134573822820864",
+    "title": "LEGO Variety Lot (30+ minifigures, Speed Champions, Batmobiles)",
+    "url": "https://www.facebook.com/marketplace/item/1134573822820864/",
+    "source": "Facebook Marketplace",
+    "location": "Naugatuck, CT",
+    "miles": 17,
+    "listed": "Listed 17 hours ago",
+    "asking": 80,
+    "checked": "2026-12-06",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The whole lot: minifigures on a baseplate, built cars, bagged sets and a box of loose pieces"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Minifigure close-up: Joker, Harley Quinn, Riddler, Two-Face, Stormtrooper, Homer Simpson, Alice, Mickey and more"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Bagged mini build, a black Batmobile and blue McLaren Elva, and the bagged Doc Ock mech with instructions"
+      }
+    ],
+    "estimate": {
+      "low": 160,
+      "high": 230
+    },
+    "verdict": "Deal",
+    "offer": 70,
+    "summary": "A family lot with over 30 minifigures (DC villains like Joker, Harley Quinn, Riddler and Two-Face, a Stormtrooper, Homer Simpson, Disney Alice and Mickey figures, Ninjago), plus built Speed Champions cars (Audi, blue McLaren Elva, BMW pair with instructions in the box), two Batmobiles, a bagged Spider-Man Doc Ock mech and Ninjago mechs. The minifigures alone are worth around the asking price, and the cars and Batman builds add more. At $80 it is roughly 40% of the used value, so it's a Deal; completeness of the sets is unknown, so treat the builds as parts-plus.",
+    "items": [
+      {
+        "what": "30+ minifigures (DC, Star Wars, Simpsons and Disney collectible figures, Ninjago)",
+        "value": [
+          90,
+          120
+        ],
+        "note": "about $3–4 each; a few collectible-series figures"
+      },
+      {
+        "what": "Speed Champions: 76922 BMW M4 GT3 & M Hybrid V8 (partly in box with instructions), Audi S1 e-tron, McLaren Elva",
+        "value": [
+          35,
+          50
+        ],
+        "note": "probably; completeness unknown"
+      },
+      {
+        "what": "Two Batman Batmobiles (one looks like the Tumbler)",
+        "value": [
+          20,
+          35
+        ],
+        "note": "probably 76239 and another small Batmobile"
+      },
+      {
+        "what": "Doc Ock mech (76198, bagged with instructions) and Ninjago mechs (71781 box seen)",
+        "value": [
+          15,
+          25
+        ],
+        "note": "probably"
+      }
+    ]
+  },
+  {
+    "id": "fb-3239066566283730",
+    "title": "Large Bulk LEGO Collection (bins, bags and a minifigure organiser)",
+    "url": "https://www.facebook.com/marketplace/item/3239066566283730/",
+    "source": "Facebook Marketplace",
+    "location": "Southbury, CT",
+    "miles": 9,
+    "listed": "Listed about an hour ago",
+    "asking": 60,
+    "checked": "2026-12-06",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 105% of the estimated value. Mostly Friends pieces and mini-dolls (lots of Friends-colour pieces), so $60 is full price for what's there.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "A bin of bagged pieces, a green tub of mixed pieces and a red organiser of minifigures and parts"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 70
+    },
+    "verdict": "Pass",
+    "summary": "About four containers of mixed LEGO: a bin of bags, a green tub with City police and Friends pieces, a red organiser holding mostly Friends mini-dolls plus a few minifigures, and a small tub with a Spider-Man bike and mixed parts. There are lots of Friends-colour pieces (pink, magenta, lavender, light aqua), which resell poorly. Not our usual theme, low resale; $60 is about what it's worth.",
+    "items": [
+      {
+        "what": "Mixed bulk, roughly 12–15 lb, heavy in Friends colours",
+        "value": [
+          35,
+          55
+        ],
+        "note": "estimated from photos"
+      },
+      {
+        "what": "About 15 Friends mini-dolls and a few minifigures",
+        "value": [
+          10,
+          15
+        ],
+        "note": "mostly Friends"
+      }
+    ]
+  },
+  {
+    "id": "fb-1604598604770911",
+    "title": "LEGO Ninjago 71709 Jay and Lloyd's Velocity Racers (98% complete, no instructions)",
+    "url": "https://www.facebook.com/marketplace/item/1604598604770911/",
+    "source": "Facebook Marketplace",
+    "location": "Kent, CT",
+    "miles": 25,
+    "listed": "Listed 15 hours ago",
+    "asking": 35,
+    "checked": "2026-12-06",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 140% of the estimated value. A small Ninjago set missing its surfboard, some weapons and the instructions; used copies sell for well under $35.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Both vehicles built with the minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 20,
+      "high": 30
+    },
+    "verdict": "Pass",
+    "summary": "Built 71709 Jay and Lloyd's Velocity Racers with its minifigures, missing the surfboard, a few weapons and the instruction book. It's a small 322-piece Ninjago set and used copies typically go for $20–30, so $35 is over value. Ninjago is resale-only for us anyway.",
+    "items": [
+      {
+        "what": "71709 Jay and Lloyd's Velocity Racers (built, minifigures, no instructions)",
+        "value": [
+          20,
+          30
+        ],
+        "note": "missing a few small parts"
+      }
+    ]
+  },
+  {
+    "id": "fb-1177660128547268",
+    "title": "LEGO Disney Princess 41067 Belle's Enchanted Castle (built, with instructions)",
+    "url": "https://www.facebook.com/marketplace/item/1177660128547268/",
+    "source": "Facebook Marketplace",
+    "location": "Kent, CT",
+    "miles": 25,
+    "listed": "Listed 6 hours ago",
+    "asking": 40,
+    "checked": "2026-12-06",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 94% of the estimated value. Looks complete with figures and instructions, but it's a Disney Princess set (low resale) at about full used price.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built castle with Belle, the Beast, Lumière, Cogsworth and the instruction book"
+      }
+    ],
+    "estimate": {
+      "low": 35,
+      "high": 50
+    },
+    "verdict": "Fair",
+    "summary": "Built 41067 Belle's Enchanted Castle that looks complete, with Belle, the Beast, Lumière, Cogsworth, Mrs Potts and the instruction book. Not our usual theme, low resale. $40 is about what used copies go for, so it's fair but not a deal.",
+    "items": [
+      {
+        "what": "41067 Belle's Enchanted Castle (built, figures and instructions)",
+        "value": [
+          35,
+          50
+        ],
+        "note": "looks complete"
+      }
+    ]
+  },
+  {
+    "id": "fb-1484953543605301",
+    "title": "LEGO Friends 41424 Jungle Rescue Base (complete, with instructions)",
+    "url": "https://www.facebook.com/marketplace/item/1484953543605301/",
+    "source": "Facebook Marketplace",
+    "location": "Kent, CT",
+    "miles": 25,
+    "listed": "Listed 5 hours ago",
+    "asking": 45,
+    "checked": "2026-12-06",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 106% of the estimated value. A Friends set (low resale) priced at full used value.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built Jungle Rescue Base with animals and accessories"
+      }
+    ],
+    "estimate": {
+      "low": 35,
+      "high": 50
+    },
+    "verdict": "Pass",
+    "summary": "Built 41424 Jungle Rescue Base, said to be 100% complete with mini-dolls, animals and instructions. Not our usual theme, low resale, and $45 is at or above what used copies sell for.",
+    "items": [
+      {
+        "what": "41424 Jungle Rescue Base (built, complete, instructions)",
+        "value": [
+          35,
+          50
+        ],
+        "note": "seller says complete"
+      }
+    ]
+  },
+  {
     "id": "fb-1869479600725048",
     "url": "https://www.facebook.com/marketplace/item/1869479600725048/",
     "source": "Facebook Marketplace",
