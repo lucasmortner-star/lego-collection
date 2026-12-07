@@ -929,7 +929,8 @@
         ${(v => v ? `<div class="tb-value">~${fmt(v)}${s.possible ? ' used' : ''}</div>` : '')(tbValue(s))}
         <div class="tb-tags">${tags}</div>
         ${s.fit ? `<div class="tb-fit">&#129513; ${s.fit}${s.valueUsed && !s.possible ? ` &middot; ~${fmt(s.valueUsed)} used` : ''}</div>` : ''}
-        ${instr ? `<a class="tb-link" href="${instr}" target="_blank" rel="noopener">${s.instructionsPdf ? 'Instructions + parts (PDF)' : 'Instructions'} &#8599;</a>` : ''}
+        ${instr ? `<a class="tb-link" href="${instr}" target="_blank" rel="noopener">${s.pdfLabel || (s.instructionsPdf ? 'Instructions + parts (PDF)' : 'Instructions')} &#8599;</a>` : ''}
+        ${(s.extraPdfs || []).map(x => `<a class="tb-link" href="${x.href}" target="_blank" rel="noopener">${x.label} &#8599;</a>`).join('')}
       </div>
     </div>`;
   }
@@ -1617,7 +1618,7 @@
         <button class="ph-close" title="Close" aria-label="Close">&times;</button>
       </div>
       ${setImageHtml(item.setNumber, item.name)}
-      ${setLinksHtml(item.setNumber, item.year, item.instructionsPdf)}
+      ${setLinksHtml(item.setNumber, item.year, item.instructionsPdf, item)}
       ${chart ? `<div class="ph-stats">${stats}${paidHtml}</div>${chart}` : '<p class="ph-empty">No price history recorded for this set yet. It will start building the next time prices are checked.</p>'}
       ${isOwned ? missingPiecesHtml(item.missing) : ''}
       ${setMinifigsHtml(item)}
@@ -1712,7 +1713,7 @@
   }
 
   // Links to LEGO's building instructions and the set's parts list
-  function setLinksHtml(setNumber, year, pdf) {
+  function setLinksHtml(setNumber, year, pdf, item) {
     const base = String(setNumber).match(/^\d+/);
     if (!base) return '';
     const n = base[0];
@@ -1721,7 +1722,8 @@
       ? `https://lego.brickinstructions.com/en/lego_instructions/set/${n}/Instructions`
       : `https://www.lego.com/en-us/service/building-instructions/${n}`;
     return `<div class="ph-links">
-      ${pdf ? `<a href="${pdf}" target="_blank" rel="noopener">Enhanced instructions + parts (PDF) &#8599;</a>` : ''}
+      ${pdf ? `<a href="${pdf}" target="_blank" rel="noopener">${(item && item.pdfLabel) || 'Enhanced instructions + parts (PDF)'} &#8599;</a>` : ''}
+      ${((item && item.extraPdfs) || []).map(x => `<a href="${x.href}" target="_blank" rel="noopener">${x.label} &#8599;</a>`).join('')}
       <a href="${instr}" target="_blank" rel="noopener">Building instructions &#8599;</a>
       <a href="https://rebrickable.com/sets/${setCatalogId(setNumber) || n + '-1'}/" target="_blank" rel="noopener">Parts list &#8599;</a>
     </div>`;
