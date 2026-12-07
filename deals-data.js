@@ -15,6 +15,85 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1492646479591956",
+    "title": "Lego 75376 Tantive IV brand new",
+    "url": "https://www.facebook.com/marketplace/item/1492646479591956/",
+    "source": "Facebook Marketplace",
+    "location": "Shelton, CT",
+    "miles": 12,
+    "listed": "Listed 12 hours ago",
+    "asking": 50,
+    "checked": "2026-12-07",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 139% of the estimated used value. It's a sealed 75376 Tantive IV at the going new price (about $49 on BrickLink), so no discount to be had.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed 75376 Tantive IV box (654 pieces, 25th anniversary)"
+      }
+    ],
+    "estimate": {
+      "low": 32,
+      "high": 40
+    },
+    "verdict": "Pass",
+    "summary": "A sealed 75376 Tantive IV (2024, 654 pieces, $80 retail) from a seller listing lots of sealed sets in Shelton. BrickLink has it selling at about $49 new and $36 used over the last 6 months, so $50 is the normal new price, not a bargain. Fine if you want this exact set, but not a deal.",
+    "items": [
+      {
+        "what": "75376 Tantive IV (sealed)",
+        "value": [
+          32,
+          40
+        ],
+        "note": "Used value; new sells for about $45-50 on BrickLink"
+      }
+    ]
+  },
+  {
+    "id": "fb-2231543457781254",
+    "title": "LEGO Random Bricks and Minifigures Lot - Gallon Bag",
+    "url": "https://www.facebook.com/marketplace/item/2231543457781254/",
+    "source": "Facebook Marketplace",
+    "location": "Milford, CT",
+    "miles": 20,
+    "listed": "Listed 18 hours ago",
+    "asking": 20,
+    "checked": "2026-12-07",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 182% of the estimated value. A single gallon bag of mixed bricks with a few minifig parts is only a couple of pounds.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "One gallon bag of mixed bricks with a few minifigure parts and a tan plate"
+      }
+    ],
+    "estimate": {
+      "low": 8,
+      "high": 14
+    },
+    "verdict": "Pass",
+    "summary": "One gallon zip bag of mixed modern bricks and plates, roughly 2-3 lb, with a few minifigure heads, torsos and legs and a tan baseplate. Nothing special visible. At $3-5/lb it's worth about $8-14, so $20 is too much for the drive to Milford.",
+    "items": [
+      {
+        "what": "Mixed bulk, about 2-3 lb",
+        "value": [
+          7,
+          12
+        ],
+        "note": "Estimated from one gallon bag"
+      },
+      {
+        "what": "A few loose minifigure parts",
+        "value": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
     "id": "fb-1876431346890356",
     "title": "Assorted legos (box of part-built sets and a tub of bulk)",
     "url": "https://www.facebook.com/marketplace/item/1876431346890356/",
