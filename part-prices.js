@@ -10,6 +10,8 @@
 const PART_PRICES_DATE = "Nov 12, 2026";
 
 const PART_PRICES = {
+  "41769|11": 0.04,
+  "43722|11": 0.06,
   // Cloud City (10123), Nov 26, 2026
   "522|11": 3.67,
   "2454ps5|11": 3.22,
