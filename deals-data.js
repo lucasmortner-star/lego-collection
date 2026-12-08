@@ -15,6 +15,63 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-2391649121394020",
+    "title": "LEGO Lot Bundle (relisted variety lot: 30+ minifigures, Speed Champions, Batmobile, Ninjago)",
+    "url": "https://www.facebook.com/marketplace/item/2391649121394020/",
+    "source": "Facebook Marketplace",
+    "location": "Naugatuck, CT",
+    "miles": 17,
+    "listed": "Listed 13 hours ago",
+    "asking": 125,
+    "checked": "2026-12-08",
+    "status": "New",
+    "photos": [
+      { "src": "01.jpg", "caption": "The whole lot: minifigures on a baseplate, Speed Champions cars, Batmobile Tumbler, a box of bagged parts and the Doc Ock mech" },
+      { "src": "02.jpg", "caption": "Minifigures: Joker, Harley Quinn, Riddler, Two-Face, Stormtrooper, Homer Simpson, Alice, Mickey, Ninjago and more" },
+      { "src": "03.jpg", "caption": "Speed Champions instructions for 76918 McLaren Solus GT & F1 LM and 76921 Audi S1 e-tron, with the McLaren bags 3–4 still sealed" },
+      { "src": "04.jpg", "caption": "Ninjago extras: Lloyd's gold mech, Jay's blue dragon, golden ninja and other Ninjago figures" }
+    ],
+    "estimate": { "low": 195, "high": 280 },
+    "verdict": "Deal",
+    "offer": 100,
+    "summary": "This is the same Naugatuck seller as the $80 variety lot from 12/6 (fb-1134573822820864). They deleted that post after a buyer didn't show up and relisted at $125 with more added. Since then they've added the 76918 McLaren Solus GT & F1 LM pair (one car started, two bags still sealed, with instructions), two Ninjago mechs and about six more Ninjago figures. The 30+ minifigures (DC villains, Stormtrooper, Simpsons, Disney) still carry most of the value. At $125 it's about 52% of the used value, so still a Deal, but it was a better buy at $80.",
+    "items": [
+      { "what": "30+ minifigures (Joker, Harley Quinn, Riddler, Two-Face, Stormtrooper, Homer, Alice, Mickey, Ninjago)", "value": [90, 120], "note": "about $3–4 each; a few collectible-series figures" },
+      { "what": "Speed Champions: 76918 McLaren Solus GT & F1 LM (part built, bags 3–4 sealed), 76921 Audi S1 e-tron, blue McLaren Elva, BMW pair", "value": [50, 70], "note": "instructions included; completeness unknown" },
+      { "what": "Batmobile Tumbler and a second black Batmobile", "value": [20, 35], "note": "probably 76239 plus one other" },
+      { "what": "Doc Ock mech (76198, bagged with instructions)", "value": [8, 12], "note": "probably" },
+      { "what": "Ninjago: Lloyd's gold mech, Jay's dragon and about 6 figures (golden ninja, Jay, Cole)", "value": [25, 40], "note": "probably 71781 and 71760 EVO sets, partial" },
+      { "what": "Box of loose and bagged parts", "value": [5, 10], "note": "" }
+    ]
+  },
+  {
+    "id": "fb-1478105837110662",
+    "title": "LEGO Sets (may be missing pieces), 7 bagged City/Marvel/Speed Champions sets",
+    "url": "https://www.facebook.com/marketplace/item/1478105837110662/",
+    "source": "Facebook Marketplace",
+    "location": "New Canaan, CT",
+    "miles": 25,
+    "listed": "Listed 15 hours ago",
+    "asking": 25,
+    "checked": "2026-12-08",
+    "status": "New",
+    "photos": [
+      { "src": "01.jpg", "caption": "Seven zip bags of sets with instructions: City Town Center, fire chief truck, police patrol boat, Avengers Iron Man mech, Speed Champions and more" }
+    ],
+    "estimate": { "low": 45, "high": 75 },
+    "verdict": "Deal",
+    "offer": 20,
+    "summary": "Seven sets broken down into zip bags, each with its instructions. They're mostly City: probably 60292 Town Center, 60231 Fire Chief Response Truck and 60277 Police Patrol Boat, plus a small City water set, 76140 Iron Man Mech, a black-and-green Speed Champions car and a bag of red and yellow bricks. The seller says pieces may be missing, so it's valued as partial sets. Not our usual theme, low resale. At $25 it's about 40% of the value, a cheap pickup if you're passing New Canaan, but not worth a special trip.",
+    "items": [
+      { "what": "60277 Police Patrol Boat (bagged, instructions)", "value": [12, 18], "note": "probably; may be incomplete" },
+      { "what": "60292 Town Center (instructions, small bag)", "value": [10, 20], "note": "probably; the bag looks too small to be the whole set" },
+      { "what": "60231 Fire Chief Response Truck", "value": [8, 12], "note": "probably" },
+      { "what": "76140 Iron Man Mech", "value": [4, 6], "note": "" },
+      { "what": "Speed Champions car (black/green)", "value": [6, 10], "note": "can't tell which" },
+      { "what": "Small City water set and bag of mixed bricks", "value": [5, 9], "note": "" }
+    ]
+  },
+  {
     "id": "fb-1492646479591956",
     "title": "Lego 75376 Tantive IV brand new",
     "url": "https://www.facebook.com/marketplace/item/1492646479591956/",
