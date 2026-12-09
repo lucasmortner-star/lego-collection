@@ -15,6 +15,148 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-2317994245723398",
+    "title": "Assorted LEGOs (bin of mixed bricks, ~8 unopened numbered bags, small bag of minifigures)",
+    "url": "https://www.facebook.com/marketplace/item/2317994245723398/",
+    "source": "Facebook Marketplace",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 11 hours ago",
+    "asking": 40,
+    "checked": "2026-12-09",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The bin (red City helicopter, Batwing piece on top), about 8 sealed numbered bags in grey/black, and a small bag of minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 70
+    },
+    "verdict": "Fair",
+    "summary": "A medium storage tub of mixed bricks, roughly 6–8 lb, plus about 8 unopened numbered bags (mostly grey and black, so probably from one bigger set, can't tell which) and a small bag of figures and accessories. The figures I can see include Spider-Man, a few Minecraft figures (not counted) and some armour/weapon pieces; the seller says not many minifigures. Colours are mostly black, grey and red, not Friends colours. At $40 firm it's about 70% of the used value: Fair, not a deal.",
+    "items": [
+      {
+        "what": "Loose mixed bricks, about 6–8 lb (City helicopter, Batman pieces)",
+        "value": [
+          25,
+          35
+        ],
+        "note": "about $4/lb"
+      },
+      {
+        "what": "About 8 sealed numbered bags (bags 2–6, grey/black)",
+        "value": [
+          12,
+          25
+        ],
+        "note": "probably part of one set; set unknown"
+      },
+      {
+        "what": "Small bag of minifigures and accessories (Spider-Man, a few others)",
+        "value": [
+          8,
+          10
+        ],
+        "note": "Minecraft figures not counted"
+      }
+    ]
+  },
+  {
+    "id": "fb-1784820655956559",
+    "title": "LEGO 76780 Wednesday Addams Figure (sealed)",
+    "url": "https://www.facebook.com/marketplace/item/1784820655956559/",
+    "source": "Facebook Marketplace",
+    "location": "Naugatuck, CT",
+    "miles": 15,
+    "listed": "Listed 10 hours ago",
+    "asking": 25,
+    "checked": "2026-12-09",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed 76780 Wednesday Addams Figure box (702 pieces)"
+      }
+    ],
+    "estimate": {
+      "low": 30,
+      "high": 40
+    },
+    "verdict": "Fair",
+    "summary": "One sealed 76780 Wednesday Addams Figure (702 pieces, retail $70). It's well under retail, but BrickLink sales are low: about $30 sealed and $41 used over the last 6 months. Not our usual theme, low resale. At $25 it's about 71% of value: Fair, fine only if someone wants to build it.",
+    "items": [
+      {
+        "what": "76780 Wednesday Addams Figure, sealed",
+        "value": [
+          30,
+          40
+        ],
+        "note": "BrickLink: 2 new sales avg $31, 1 used sale $41"
+      }
+    ]
+  },
+  {
+    "id": "eb-128242156074",
+    "title": "Vintage 1970s LEGO bricks in set 190 Farm Set box (auction)",
+    "url": "https://www.ebay.com/itm/128242156074",
+    "source": "eBay (local pickup)",
+    "location": "Brewster, NY",
+    "miles": 20,
+    "listed": "Auction ends Sat Dec 19 8:52am, current bid $50 (opening bid, no bids yet)",
+    "asking": 50,
+    "checked": "2026-12-09",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Inside the box: three trays of 1970s bricks, a green baseplate, wheels, windows and a maxifig head"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "The worn, taped box lid for set 190 Farm Set"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Close-up of one tray: old-style bricks, wheels, a police motorbike fairing"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 80
+    },
+    "verdict": "Fair",
+    "summary": "A worn, taped 1970s box for set 190 (Farm Set) filled with vintage bricks from different sets (the title says so: not a complete 190). Three full trays of red/white/blue/yellow 1970s bricks, a baseplate, old wheels, windows and at least one maxifig head. Vintage loose bricks sell for less than modern ones and the box is in rough shape. The $50 opening bid is already about 80% of value and the auction runs 10 more days: a pass unless it stays at the opening bid and someone wants retro bricks. Free local pickup in Brewster.",
+    "items": [
+      {
+        "what": "Vintage 1970s loose bricks, roughly 5–7 lb, three trays",
+        "value": [
+          30,
+          50
+        ],
+        "note": "probably; weight is a guess from the photos"
+      },
+      {
+        "what": "Set 190 Farm Set box with insert (worn, taped)",
+        "value": [
+          10,
+          20
+        ],
+        "note": "collector value only"
+      },
+      {
+        "what": "Maxifig parts, old wheels, windows, baseplate",
+        "value": [
+          5,
+          10
+        ],
+        "note": "can't tell how many maxifigs"
+      }
+    ]
+  },
+  {
     "id": "fb-2391649121394020",
     "title": "LEGO Lot Bundle (relisted variety lot: 30+ minifigures, Speed Champions, Batmobile, Ninjago)",
     "url": "https://www.facebook.com/marketplace/item/2391649121394020/",
