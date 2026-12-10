@@ -15,6 +15,222 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1819882795912142",
+    "title": "LEGO MRI Scanner 4000041 (sealed, promotional hospital set)",
+    "url": "https://www.facebook.com/marketplace/item/1819882795912142/",
+    "source": "Facebook Marketplace",
+    "location": "Fairfield, CT",
+    "miles": 20,
+    "listed": "Listed 13 hours ago",
+    "asking": 600,
+    "checked": "2026-12-10",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 143% of the estimated value. A real rarity (LEGO's MRI scanner was given to hospitals, not sold in shops), but BrickLink shows no sales in the last 6 months and sealed copies listed from $325, so $600 is well over what it would fetch; not our usual theme either.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed box: 4000041 LEGO MRI Scanner, 559 pieces, 6 minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 325,
+      "high": 515
+    },
+    "verdict": "Pass",
+    "summary": "A sealed LEGO MRI Scanner (4000041), the promotional set LEGO made for hospitals: 559 pieces and 6 minifigures (patient, child, 4 staff). It's genuinely hard to find, but BrickLink has had no sales in the last 6 months; sealed copies are listed from $325, most between $325 and $715. At $600 it's priced like the top of the asking range, not like a sale. Not our usual theme, low resale demand outside collectors.",
+    "items": [
+      {
+        "what": "4000041 LEGO MRI Scanner (sealed)",
+        "value": [
+          325,
+          515
+        ],
+        "note": "BrickLink has only asking prices (from $325), no recent sales"
+      }
+    ]
+  },
+  {
+    "id": "fb-1134248135973534",
+    "title": "Huge LEGO Star Wars lot: 27 built ships and vehicles incl. UCS Death Star 75159 (no minifigures)",
+    "url": "https://www.facebook.com/marketplace/item/1134248135973534/",
+    "source": "Facebook Marketplace",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 2 weeks ago",
+    "asking": 1100,
+    "checked": "2026-12-10",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 117% of the estimated value. All 27 sets are builds only, with no minifigures, boxes or instructions, and that is where much of the value of the Death Star and the clone sets is.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Clone Turbo Tank (7261) and other builds on the seller's shelves"
+      }
+    ],
+    "estimate": {
+      "low": 820,
+      "high": 1060
+    },
+    "verdict": "Pass",
+    "summary": "27 built Star Wars sets said to be 95–100% complete, but with no minifigures, boxes or instructions. The value is mainly UCS Death Star 75159 (worth maybe $250–330 without its 23 figures), Millennium Falcon 75257, 2× Imperial Light Cruiser 75315, The Justifier, Kylo's Shuttle, Captain Rex's AT-TE, Clone Turbo Tank 7261 and Midi Falcon 7778. Added up at builds-only prices it's about $820–1,060, so $1,100 (firm, cash, one lot) is above value. Listed 2 weeks ago; I hadn't logged it before.",
+    "items": [
+      {
+        "what": "75159 UCS Death Star (built, no minifigures)",
+        "value": [
+          250,
+          330
+        ],
+        "note": "figures are a big part of this set's value"
+      },
+      {
+        "what": "75257 Millennium Falcon (built, no minifigures)",
+        "value": [
+          60,
+          80
+        ]
+      },
+      {
+        "what": "2× 75315 Imperial Light Cruiser (built)",
+        "value": [
+          70,
+          90
+        ]
+      },
+      {
+        "what": "75323 Justifier, 75256 Kylo Ren's Shuttle, 75157 Captain Rex's AT-TE (built)",
+        "value": [
+          130,
+          175
+        ]
+      },
+      {
+        "what": "7261 Clone Turbo Tank, 7778 Midi Falcon, 75042 Droid Gunship (built)",
+        "value": [
+          85,
+          115
+        ]
+      },
+      {
+        "what": "16 smaller sets (75402 ARC-170, 75364 E-Wing, 2× 75249 Y-Wing, 75234 AT-AP, 75284, 75179, 75342, 75254, 75325, 75385, 75271, 8091, 75085, 75015, 9491, 7130)",
+        "value": [
+          225,
+          270
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1165023549249180",
+    "title": "Miscellaneous LEGO sets, most complete (Creator 3-in-1, Speed Champions, Technic) with boxes",
+    "url": "https://www.facebook.com/marketplace/item/1165023549249180/",
+    "source": "Facebook Marketplace",
+    "location": "Trumbull, CT",
+    "miles": 15,
+    "listed": "Listed 16 hours ago",
+    "asking": 50,
+    "checked": "2026-12-10",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 120% of the estimated value. Small recent Creator and Speed Champions sets, plus a Technic set we don't count; the seller says the Technic set isn't complete.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Boxes: 31111 Cyber Drone, 31146 Flatbed Truck with Helicopter, 31145 Red Dragon, Speed Champions Ford Mustang, and a Technic set"
+      }
+    ],
+    "estimate": {
+      "low": 35,
+      "high": 48
+    },
+    "verdict": "Pass",
+    "summary": "Five small recent sets with their opened boxes: Creator 3-in-1 Cyber Drone (31111), Flatbed Truck with Helicopter (31146) and Red Dragon (31145), a Speed Champions Ford Mustang, and a Technic car (not counted). The seller says all but the Technic one should be complete. These are cheap, common sets that resell for little used, so $50 is above value.",
+    "items": [
+      {
+        "what": "31146 Flatbed Truck with Helicopter",
+        "value": [
+          10,
+          14
+        ],
+        "note": "probably complete"
+      },
+      {
+        "what": "31111 Cyber Drone",
+        "value": [
+          6,
+          9
+        ]
+      },
+      {
+        "what": "31145 Red Dragon",
+        "value": [
+          6,
+          9
+        ]
+      },
+      {
+        "what": "Speed Champions Ford Mustang (probably 76920)",
+        "value": [
+          13,
+          16
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "Technic car (incomplete)",
+        "value": [
+          0,
+          0
+        ],
+        "note": "Technic not counted"
+      }
+    ]
+  },
+  {
+    "id": "eb-168864579792",
+    "title": "LEGO Haunted House 10273, built, incomplete (missing tower top and steeple), 6 minifigures",
+    "url": "https://www.ebay.com/itm/168864579792",
+    "source": "eBay (local pickup)",
+    "location": "Sandy Hook, CT",
+    "miles": 2,
+    "listed": "Buy It Now, listed by Nov 21",
+    "asking": 145,
+    "checked": "2026-12-10",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 98% of the estimated value. The tower top and steeple are missing, with no box or instructions and only 6 of the 10 minifigures; complete used copies are listed locally at $175–230.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built house (tower missing its top floor and steeple), the drop-ride chain and the 6 minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 125,
+      "high": 170
+    },
+    "verdict": "Fair",
+    "summary": "A built Haunted House 10273 right in Sandy Hook (local pickup under 1 mile). The seller says it's missing the top floor of the main tower and the steeple roof, plus small parts of some sloped roofs; no box or instructions. It has 6 of the set's 10 minifigures (one ghost among them) and the drop-ride chain. Complete used copies are listed at about $175–230, so $145 is about right for what's here: Fair, not a deal. Older listing (since November), but I hadn't logged it before.",
+    "items": [
+      {
+        "what": "10273 Haunted House (built, missing tower top and steeple, no box or instructions)",
+        "value": [
+          105,
+          140
+        ],
+        "note": "rebuilding the tower would need a few hundred parts"
+      },
+      {
+        "what": "6 minifigures (incl. butler and a ghost) and wheelchair",
+        "value": [
+          20,
+          30
+        ]
+      }
+    ]
+  },
+  {
     "id": "fb-2317994245723398",
     "title": "Assorted LEGOs (bin of mixed bricks, ~8 unopened numbered bags, small bag of minifigures)",
     "url": "https://www.facebook.com/marketplace/item/2317994245723398/",
