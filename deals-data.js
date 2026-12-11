@@ -15,6 +15,294 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-2228276365228037",
+    "url": "https://www.facebook.com/marketplace/item/2228276365228037/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-11",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "Ultimate LEGO Star Wars bundle: 15+ built sets incl. AT-AT 75288, Kylo's Shuttle 75256, Imperial Light Cruiser 75315",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 18 hours ago",
+    "asking": 800,
+    "passReason": "Asking is about 103% of the estimated value. A really nice lot (built, said 100% complete, minifigures ~99%), but $800 is about what the sets fetch used on BrickLink, so there's no margin.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The whole lot: AT-AT, K-2SO, 3 AT-STs, Kylo's Shuttle, TIEs, Fang Fighter, Tantive IV hallway and more"
+      }
+    ],
+    "estimate": {
+      "low": 700,
+      "high": 850
+    },
+    "verdict": "Fair",
+    "summary": "About 16 built Star Wars sets from 2016–2024, said to be 100% complete with minifigures ~99% there (1–2 may be missing). The value is led by AT-AT 75288 (~$155 used), Kylo Ren's Shuttle 75256 (~$110) and Imperial Light Cruiser 75315 (~$95), plus a dozen $20–45 sets. Added up at BrickLink used prices it's about $700–850, so $800 is a fair price, not a deal. Good theme; worth watching in case the price drops to ~$500.",
+    "items": [
+      {
+        "what": "75288 AT-AT (built, with figs)",
+        "value": [
+          140,
+          165
+        ],
+        "note": "BrickLink used avg $155"
+      },
+      {
+        "what": "75256 Kylo Ren's Shuttle",
+        "value": [
+          95,
+          115
+        ],
+        "note": "BrickLink used avg $109"
+      },
+      {
+        "what": "75315 Imperial Light Cruiser",
+        "value": [
+          85,
+          100
+        ],
+        "note": "BrickLink used avg $96"
+      },
+      {
+        "what": "75387 Boarding the Tantive IV",
+        "value": [
+          25,
+          30
+        ],
+        "note": "BrickLink used avg $28"
+      },
+      {
+        "what": "75254 AT-ST Raider ×2",
+        "value": [
+          50,
+          65
+        ],
+        "note": "estimate"
+      },
+      {
+        "what": "75153 AT-ST, 75240 Vonreg's TIE, 75179 Kylo's TIE, 75312 Boba's Starship, 75348 Fang Fighter vs TIE Interceptor",
+        "value": [
+          170,
+          210
+        ],
+        "note": "estimate, ~$35–45 each"
+      },
+      {
+        "what": "75120 K-2SO, 75325 N-1, 75333 Obi-Wan's starfighter, 75281 Anakin's Interceptor, 75301 Luke's X-Wing",
+        "value": [
+          110,
+          135
+        ],
+        "note": "estimate"
+      },
+      {
+        "what": "2–3 small unnamed sets",
+        "value": [
+          15,
+          30
+        ],
+        "note": "not pictured"
+      }
+    ]
+  },
+  {
+    "id": "fb-2203193210408065",
+    "url": "https://www.facebook.com/marketplace/item/2203193210408065/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-11",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "Bin of loose LEGO, roughly 48 lb",
+    "location": "Seymour, CT",
+    "miles": 17,
+    "listed": "Listed 2 hours ago",
+    "asking": 200,
+    "passReason": "Asking is about 104% of the estimated value. $200 for ~48 lb is ~$4.15/lb, the going rate for washed bulk; nothing special visible in the photo.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Top of the bin: lots of plates and bricks in standard colours"
+      }
+    ],
+    "estimate": {
+      "low": 150,
+      "high": 235
+    },
+    "verdict": "Fair",
+    "summary": "One large bin (~48 lb, washed) of loose bricks and plates from the 2000s to now, with some minifigures mentioned. The one photo shows mostly classic colours (grey, black, tan, red, green baseplates) with few Friends colours and a little Technic, and no sets or figures you can identify. At $3–5/lb it's worth about $150–235, so $200 is fair; maybe worth it at ~$120–130.",
+    "items": [
+      {
+        "what": "~48 lb loose bricks and plates",
+        "value": [
+          145,
+          220
+        ],
+        "note": "$3–4.50/lb, good colours"
+      },
+      {
+        "what": "some minifigures",
+        "value": [
+          5,
+          15
+        ],
+        "note": "mentioned, not pictured"
+      }
+    ]
+  },
+  {
+    "id": "fb-2225952945466160",
+    "url": "https://www.facebook.com/marketplace/item/2225952945466160/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-11",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "LEGO minifigure lot, about 100 figures",
+    "location": "Stamford, CT",
+    "miles": 30,
+    "listed": "Listed 10 hours ago",
+    "asking": 150,
+    "passReason": "Asking is about 107% of the estimated value. Many of the '100 figures' are loose heads and hats, several are Minecraft, and nothing stands out as valuable.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "One plate of figures: mixed superheroes, CMFs and City"
+      }
+    ],
+    "estimate": {
+      "low": 110,
+      "high": 170
+    },
+    "verdict": "Fair",
+    "summary": "About 100 figures on four baseplates, plus loose parts: Batman figures, Iron Man, Ant-Man, Spider-Man-style heroes, some Ninjago and Collectible Minifigures, City people, and several Minecraft figures (not counted). The third plate is mostly heads and hats rather than whole figures, so it's more like 60–70 complete figs at $1.50–2.50 each. Photos are blurry; I couldn't spot any exclusives. Fair at $150, a deal only around $80.",
+    "items": [
+      {
+        "what": "~65 complete mixed minifigures (superhero, CMF, City, Ninjago)",
+        "value": [
+          100,
+          155
+        ],
+        "note": "probably; blurry photos"
+      },
+      {
+        "what": "loose heads, hats, accessories",
+        "value": [
+          10,
+          15
+        ],
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "fb-2367720490651295",
+    "url": "https://www.facebook.com/marketplace/item/2367720490651295/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-11",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "LEGO Star Wars 75015 Corporate Alliance Tank Droid (in a bag, no minifigures shown)",
+    "location": "Wilton, CT",
+    "miles": 22,
+    "listed": "Listed 11 hours ago",
+    "asking": 50,
+    "passReason": "Asking is about 172% of the estimated value. Complete used copies with figures average ~$40 on BrickLink; this one is in a bag and doesn't mention its minifigures.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Seller's photo of the built tank droid"
+      }
+    ],
+    "estimate": {
+      "low": 18,
+      "high": 40
+    },
+    "verdict": "Pass",
+    "summary": "Set 75015 (2013), disassembled in a bag, no box or instructions; the listing doesn't mention the minifigures and doesn't show any. BrickLink used average is ~$40 complete with figures; without them it's maybe $18–25. At $50 it's above even a complete copy's value.",
+    "items": [
+      {
+        "what": "75015 Corporate Alliance Tank Droid (bagged, figs unclear)",
+        "value": [
+          18,
+          40
+        ],
+        "note": "BrickLink used avg $40 complete"
+      }
+    ]
+  },
+  {
+    "id": "fb-2663970367339728",
+    "url": "https://www.facebook.com/marketplace/item/2663970367339728/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-11",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "LEGO Star Wars 7869 Battle for Geonosis: proton cannon only",
+    "location": "Wilton, CT",
+    "miles": 22,
+    "listed": "Listed 9 hours ago",
+    "asking": 40,
+    "passReason": "Asking is about 364% of the estimated value. Just the cannon build from 7869, with no minifigures, no BARC speeder and no instructions.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Seller's (stock) photo of the proton cannon"
+      }
+    ],
+    "estimate": {
+      "low": 8,
+      "high": 14
+    },
+    "verdict": "Pass",
+    "summary": "Only the proton cannon from 7869 Battle for Geonosis (2011): no minifigures, no BARC speeder, no box or instructions. The figures were most of that set's value; the cannon's parts are worth about $8–14. Same Wilton seller is listing several other partial Star Wars sets at similar prices.",
+    "items": [
+      {
+        "what": "7869 proton cannon build only",
+        "value": [
+          8,
+          14
+        ],
+        "note": "parts value"
+      }
+    ]
+  },
+  {
+    "id": "fb-1689019145931441",
+    "url": "https://www.facebook.com/marketplace/item/1689019145931441/",
+    "source": "Facebook Marketplace",
+    "checked": "2026-12-11",
+    "status": "Passed",
+    "passedBy": "auto",
+    "title": "LEGO Star Wars 8093 Plo Koon's Jedi Starfighter (no minifigure, in a bag)",
+    "location": "Wilton, CT",
+    "miles": 22,
+    "listed": "Listed 11 hours ago",
+    "asking": 30,
+    "passReason": "Asking is about 273% of the estimated value. The Plo Koon minifigure (most of this set's value) isn't included.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The starfighter disassembled in a bag"
+      }
+    ],
+    "estimate": {
+      "low": 8,
+      "high": 14
+    },
+    "verdict": "Pass",
+    "summary": "8093 Plo Koon's Jedi Starfighter (2010), disassembled in a bag, no box, instructions or minifigures. Without Plo Koon and the astromech it's just a small blue-and-white ship worth about $8–14 in parts. Pass at $30.",
+    "items": [
+      {
+        "what": "8093 ship only (no Plo Koon, no R7)",
+        "value": [
+          8,
+          14
+        ],
+        "note": "estimate"
+      }
+    ]
+  },
+  {
     "id": "fb-1819882795912142",
     "title": "LEGO MRI Scanner 4000041 (sealed, promotional hospital set)",
     "url": "https://www.facebook.com/marketplace/item/1819882795912142/",
