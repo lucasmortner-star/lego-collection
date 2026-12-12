@@ -15,6 +15,310 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-3005621969796772",
+    "title": "Legos: bagged Star Wars & Indiana Jones sets with instructions (Temple of Doom, Flying Wing, Battle of Endor, Crystal Skull...)",
+    "url": "https://www.facebook.com/marketplace/item/3005621969796772/",
+    "source": "Facebook Marketplace",
+    "location": "Ridgefield, CT",
+    "miles": 16,
+    "listed": "Listed about a day ago (no exact time shown)",
+    "asking": 50,
+    "checked": "2026-12-12",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The whole lot: bagged sets with their instruction books, a 405-piece bucket, Racers/Creator tins"
+      }
+    ],
+    "estimate": {
+      "low": 600,
+      "high": 900
+    },
+    "verdict": "Deal",
+    "offer": 400,
+    "summary": "About a dozen 2008–2011 sets taken apart and bagged with their instruction books: Indiana Jones 7199 Temple of Doom, 7683 Fight on the Flying Wing and 7627 Temple of the Crystal Skull, plus Star Wars 8038 Battle of Endor, 7961 Darth Maul's Sith Infiltrator, 8096 Palpatine's Shuttle, 8087 TIE Defender and 8011 Jango Fett. Those four big ones alone average about $715 used on BrickLink. The $50 price is almost certainly not for everything: the seller says they'll sell separately and the price 'will vary', and completeness and minifigs aren't stated. Even so, anything up to a few hundred for the whole lot would be well under value. Only one photo plus a short video; worth asking quickly before it's split up.",
+    "items": [
+      {
+        "what": "7199 Temple of Doom (bagged, with instructions)",
+        "value": [
+          180,
+          240
+        ],
+        "note": "BrickLink used avg $244; completeness unknown"
+      },
+      {
+        "what": "7683 Fight on the Flying Wing",
+        "value": [
+          130,
+          170
+        ],
+        "note": "BrickLink used avg $173"
+      },
+      {
+        "what": "8038 The Battle of Endor",
+        "value": [
+          120,
+          165
+        ],
+        "note": "BrickLink used avg $165"
+      },
+      {
+        "what": "7627 Temple of the Crystal Skull",
+        "value": [
+          100,
+          135
+        ],
+        "note": "BrickLink used avg $134"
+      },
+      {
+        "what": "7961 Sith Infiltrator, 8096 Palpatine's Shuttle, 8087 TIE Defender",
+        "value": [
+          110,
+          150
+        ],
+        "note": "probably; not looked up this run"
+      },
+      {
+        "what": "8011 Jango Fett, a battle pack, 405-pc bucket, Racers/Creator tins",
+        "value": [
+          40,
+          60
+        ],
+        "note": "rough"
+      }
+    ]
+  },
+  {
+    "id": "fb-2384735555679160",
+    "title": "Large LEGO Harry Potter Collection – Retired Sets & Numerous Minifigures",
+    "url": "https://www.facebook.com/marketplace/item/2384735555679160/",
+    "source": "Facebook Marketplace",
+    "location": "West Haven, CT",
+    "miles": 28,
+    "listed": "Listed 16 hours ago",
+    "asking": 500,
+    "checked": "2026-12-12",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 96% of the estimated value. A nice, mostly recent Harry Potter collection, but $500 is about what the sets fetch used, so there's no margin.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The whole collection: Burrow, Privet Drive, Hogwarts Express, Hagrid's Hut, Hospital Wing and six Hogwarts Moments books"
+      }
+    ],
+    "estimate": {
+      "low": 450,
+      "high": 590
+    },
+    "verdict": "Fair",
+    "summary": "Built Harry Potter sets said to be 95–100% complete: Attack on the Burrow 75980, 4 Privet Drive 75968, Hogwarts Express & Hogsmeade Station 76423 (probably), Hagrid's Hut 76428, Hospital Wing 76398, all six Hogwarts Moments books, Forbidden Forest builds, gold 20th-anniversary figures and lots of loose minifigs. Most are 2020–2023 sets, so 'retired' doesn't add much yet. Totals about $450–590 used, so $500 is fair, not a deal.",
+    "items": [
+      {
+        "what": "6 Hogwarts Moments books",
+        "value": [
+          120,
+          160
+        ]
+      },
+      {
+        "what": "75980 Attack on the Burrow",
+        "value": [
+          60,
+          75
+        ]
+      },
+      {
+        "what": "76423 Hogwarts Express & Hogsmeade Station",
+        "value": [
+          55,
+          70
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "75968 4 Privet Drive",
+        "value": [
+          45,
+          55
+        ]
+      },
+      {
+        "what": "76428 Hagrid's Hut, 76398 Hospital Wing",
+        "value": [
+          75,
+          95
+        ]
+      },
+      {
+        "what": "Forbidden Forest builds, creatures",
+        "value": [
+          20,
+          35
+        ]
+      },
+      {
+        "what": "Gold anniversary figs + loose minifigs",
+        "value": [
+          75,
+          100
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1885478552653028",
+    "title": "Large LEGO City Vehicle and Space Collection",
+    "url": "https://www.facebook.com/marketplace/item/1885478552653028/",
+    "source": "Facebook Marketplace",
+    "location": "Norwalk, CT",
+    "miles": 22,
+    "listed": "Listed 15 hours ago",
+    "asking": 85,
+    "checked": "2026-12-12",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "About 25 built City vehicles: Spaceport shuttle and rocket, passenger plane, Octan station, police and racing cars"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Box of extra loose parts and part-built models"
+      }
+    ],
+    "estimate": {
+      "low": 100,
+      "high": 150
+    },
+    "verdict": "Fair",
+    "offer": 60,
+    "summary": "Not our usual theme, low resale. Roughly 25 built City vehicles (Spaceport 60080 shuttle and rocket, a passenger plane, Octan gas station, police, fire and racing cars, an orange helicopter) plus a box of loose parts and a grey cargo plane; no minifigs seen. Condition 'fair' and outdoor photos. Valued conservatively at $100–150, so $85 is fair; worth it only at about $60.",
+    "items": [
+      {
+        "what": "~25 built City vehicles and small builds",
+        "value": [
+          70,
+          100
+        ],
+        "note": "no figs seen"
+      },
+      {
+        "what": "Box of loose parts + grey cargo plane",
+        "value": [
+          30,
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1697714971852959",
+    "title": "Star Wars LEGO 75396 (actually the 2024 advent calendar 75395)",
+    "url": "https://www.facebook.com/marketplace/item/1697714971852959/",
+    "source": "Facebook Marketplace",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 12 hours ago",
+    "asking": 20,
+    "checked": "2026-12-12",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "2024 Star Wars advent calendar 75395, dented box"
+      }
+    ],
+    "estimate": {
+      "low": 22,
+      "high": 32
+    },
+    "verdict": "Fair",
+    "summary": "The 2024 Star Wars advent calendar (75395; the box number differs from the title), box damaged and a door or two open, but the seller says all bags are unopened. Its minifigs and micro builds are worth roughly $22–32 used. $20 is fair; small, but a fun countdown if wanted.",
+    "items": [
+      {
+        "what": "75395 Star Wars Advent Calendar 2024",
+        "value": [
+          22,
+          32
+        ],
+        "note": "probably"
+      }
+    ]
+  },
+  {
+    "id": "fb-2062145931124429",
+    "title": "Legos 2 Mixed Sets Hundres of Pieces W/ People",
+    "url": "https://www.facebook.com/marketplace/item/2062145931124429/",
+    "source": "Facebook Marketplace",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 15 hours ago",
+    "asking": 75,
+    "checked": "2026-12-12",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 130% of the estimated value. Vintage basic bricks in two sorting trays; no sets or figures visible, worth about $45–70.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Two vintage LEGO sorting-tray sets of basic bricks"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 70
+    },
+    "verdict": "Pass",
+    "summary": "Two vintage (probably early-1980s) LEGO storage-tray sets full of basic bricks, plates, baseplates, wheels and trees. No minifigures are visible despite the title. Basic bricks run about $4–5/lb, so it's worth about $45–70; $75 is too much.",
+    "items": [
+      {
+        "what": "Vintage basic bricks + 2 sorting trays",
+        "value": [
+          45,
+          70
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-3223600454496565",
+    "title": "LEGO Star Wars The Justifier (75323, sealed)",
+    "url": "https://www.facebook.com/marketplace/item/3223600454496565/",
+    "source": "Facebook Marketplace",
+    "location": "New Fairfield, CT",
+    "miles": 15,
+    "listed": "Listed 17 hours ago",
+    "asking": 75,
+    "checked": "2026-12-12",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 104% of the estimated used value. Sealed 75323 for $75; built, it's worth about what it sells for used (~$67), so no margin for us (sealed resale is ~$117).",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed 75323 The Justifier, light box wear"
+      }
+    ],
+    "estimate": {
+      "low": 65,
+      "high": 80
+    },
+    "verdict": "Fair",
+    "summary": "Sealed 75323 The Justifier with light box wear. BrickLink sales average $67 used and $117 new. Since we build everything, it's worth about the asking price to us. Only a flip at ~$117 would make money.",
+    "items": [
+      {
+        "what": "75323 The Justifier (sealed)",
+        "value": [
+          65,
+          80
+        ],
+        "note": "BrickLink used avg $67, new avg $117"
+      }
+    ]
+  },
+  {
     "id": "fb-2228276365228037",
     "url": "https://www.facebook.com/marketplace/item/2228276365228037/",
     "source": "Facebook Marketplace",
