@@ -15,6 +15,156 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1175743824967187",
+    "title": "Legos (bundle: BOOST robot, Avengers Quinjet, Speed Champions/Creator, 2 Technic cars)",
+    "url": "https://www.facebook.com/marketplace/item/1175743824967187/",
+    "source": "Facebook Marketplace",
+    "location": "Darien, CT",
+    "miles": 27,
+    "listed": "Listed 8 hours ago",
+    "asking": 99,
+    "checked": "2026-12-13",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "BOOST Vernie robot, McLaren and Corvette Technic cars, Speed Champions Ferrari, Creator jet and mech, bag of parts"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "76126 Avengers Ultimate Quinjet built, BOOST box behind, a black/yellow build on its instructions"
+      }
+    ],
+    "estimate": {
+      "low": 125,
+      "high": 195
+    },
+    "verdict": "Deal",
+    "offer": 75,
+    "summary": "Bundle only. The main value is a built 17101 BOOST Creative Toolbox (box is in the photo; BrickLink used avg about $93) and a built 76126 Avengers Ultimate Quinjet (used avg about $48 with its figs; no minifigs shown). Also a Speed Champions Ferrari, a small Creator jet and mech, a black/yellow build on its instructions I can't identify, and a bag of parts. The blue McLaren Senna GTR and orange Corvette are Technic, so not counted, though they'd resell for maybe $60–80 together. Only two angles shown; ask whether BOOST is complete with the Move Hub and whether any minifigs come with it.",
+    "items": [
+      {
+        "what": "17101 BOOST Creative Toolbox (built as Vernie, box present)",
+        "value": [
+          70,
+          95
+        ],
+        "note": "BrickLink used avg $93; completeness unknown"
+      },
+      {
+        "what": "76126 Avengers Ultimate Quinjet (built, no minifigs seen)",
+        "value": [
+          25,
+          40
+        ],
+        "note": "BrickLink used avg $48 with figs"
+      },
+      {
+        "what": "Speed Champions Ferrari, Creator jet and mech, small green car",
+        "value": [
+          15,
+          25
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "Black/yellow build with instructions",
+        "value": [
+          10,
+          25
+        ],
+        "note": "can't tell which set"
+      },
+      {
+        "what": "Bag of loose parts",
+        "value": [
+          5,
+          10
+        ]
+      },
+      {
+        "what": "Technic 42123 McLaren Senna GTR and 42093 Corvette ZR1",
+        "value": [
+          0,
+          0
+        ],
+        "note": "Technic, not counted"
+      }
+    ]
+  },
+  {
+    "id": "cl-o7PNVXkXrZhBhQMFKyKbSw",
+    "title": "Various Lego kits (sealed promo sets: Retro Jukebox, Winter Snow Globe, Santa's Workshop...)",
+    "url": "https://www.craigslist.org/view/d/danbury-various-lego-kits/o7PNVXkXrZhBhQMFKyKbSw",
+    "source": "Craigslist",
+    "location": "Danbury, CT",
+    "miles": 11,
+    "listed": "Posted about 10 hours ago",
+    "asking": 40,
+    "checked": "2026-12-13",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Bagged promos: Witch's Flight, Macy's Parade 100 Santa Soars, B&N Santa's Workshop"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "40914 Retro Jukebox, sealed"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "40918 Winter Snow Globe, sealed"
+      }
+    ],
+    "estimate": {
+      "low": 70,
+      "high": 110
+    },
+    "verdict": "Deal",
+    "offer": 50,
+    "summary": "Five new, unbuilt promo and gift-with-purchase sets: 40914 Retro Jukebox and 40918 Winter Snow Globe (both boxed), plus bagged Barnes & Noble Santa's Workshop, Witch's Flight and Macy's Parade 100 Santa Soars. Not our usual themes, but sealed promos resell steadily, especially in December. The seller says $40 is a 'starting point' and will split them, so it isn't clear $40 buys all five; if it does, that's well under value.",
+    "items": [
+      {
+        "what": "40914 Retro Jukebox (sealed)",
+        "value": [
+          25,
+          40
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "40918 Winter Snow Globe (sealed)",
+        "value": [
+          25,
+          35
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "6681246 Santa's Workshop (B&N exclusive, bagged)",
+        "value": [
+          8,
+          15
+        ]
+      },
+      {
+        "what": "6675837 Witch's Flight (bagged)",
+        "value": [
+          6,
+          10
+        ]
+      },
+      {
+        "what": "6670939 Macy's Parade 100 Santa Soars (bagged)",
+        "value": [
+          6,
+          10
+        ]
+      }
+    ]
+  },
+  {
     "id": "fb-3005621969796772",
     "title": "Legos: bagged Star Wars & Indiana Jones sets with instructions (Temple of Doom, Flying Wing, Battle of Endor, Crystal Skull...)",
     "url": "https://www.facebook.com/marketplace/item/3005621969796772/",
