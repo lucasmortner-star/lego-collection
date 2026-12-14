@@ -15,6 +15,73 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1649477583025261",
+    "title": "Large LEGO Bulk Lot - Batman, Harry Potter, Alien Conquest",
+    "url": "https://www.facebook.com/marketplace/item/1649477583025261/",
+    "source": "Facebook Marketplace",
+    "location": "Redding, CT",
+    "miles": 10,
+    "listed": "Listed 6 hours ago",
+    "asking": 50,
+    "checked": "2026-12-14",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The big green bin, about two-thirds full: a brown ship hull, a blue spaceship, red/tan framework builds, green and grey baseplates and loose bricks"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Built Batman vehicles: a flame-decorated car, a black Batmobile with red canopy, a bat-car, a Batcycle and a blue armoured truck, plus a tan castle-style building"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Alien Conquest UFO (grey saucer), the purple Harry Potter Knight Bus, a dark green Batman-villain boat, a green 32x32 baseplate and the tan building"
+      }
+    ],
+    "estimate": {
+      "low": 180,
+      "high": 280
+    },
+    "verdict": "Deal",
+    "offer": 50,
+    "summary": "A large green bin (roughly 25-35 lb) of LEGO plus several built sets on the table: an Alien Conquest UFO (probably 7052 UFO Abduction), the purple Knight Bus, and four or five mostly 2006-2012 Batman vehicles (a flame-decorated car, two Batmobile-style cars, a Batcycle, a blue armoured truck and a dark green villain boat). The bin has a brown ship hull, a blue spaceship, framework builds and baseplates. No minifigures are shown or mentioned, and the sets probably aren't complete. Even so, the built vehicles alone are worth about the asking price, so $50 is roughly 20-30% of value. Ten minutes from home. Ask whether minifigures come with it.",
+    "items": [
+      {
+        "what": "Mixed bulk in the green bin, roughly 25-35 lb",
+        "value": [
+          90,
+          130
+        ],
+        "note": "At $3.50-4/lb; some older-looking pieces"
+      },
+      {
+        "what": "Built Batman vehicles (4-5)",
+        "value": [
+          50,
+          90
+        ],
+        "note": "Mostly 2006-2012 Batman sets; worth parts value unless they're complete and the minifigures turn up"
+      },
+      {
+        "what": "Alien Conquest UFO and the Knight Bus",
+        "value": [
+          30,
+          50
+        ],
+        "note": "Partial or complete builds; no minifigures shown"
+      },
+      {
+        "what": "Tan castle-style building and baseplates",
+        "value": [
+          10,
+          15
+        ],
+        "note": ""
+      }
+    ]
+  },
+  {
     "id": "fb-2041011429911722",
     "title": "Star Wars, Harry Potter, and race car legos",
     "url": "https://www.facebook.com/marketplace/item/2041011429911722/",
