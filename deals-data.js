@@ -60,12 +60,12 @@ const DEALS = [
     "summary": "A tall fabric bin of mixed LEGO (roughly 20-30 lb), a tub of mostly grey Star Wars ship parts, and a floor pile of Star Wars specialty pieces: lots of canopies and cockpits (smoke, clear, printed droid-fighter domes, a printed dark blue cockpit), Geonosian-style brown domes, wheels and droid parts. There's also a part-built Clone Wars-era ship (the seller calls it Jango's starfighter) on its instruction book, plus two clone troopers. The canopies are the most interesting part: several are worth $3-10 each. Nothing vintage, but it's Star Wars-heavy. The big unknown is the fabric bin: it is laundry-hamper size and the photos only show the top layer. If it is full it could hold 40-60 lb, which would put the lot nearer $300-380 and make $150 a deal. On what is visible it is roughly $180-290, so $150 is 50-80% of value. The seller offers more photos: ask how full and heavy the bin is, and to tip some out.",
     "items": [
       {
-        "what": "Mixed bulk in the fabric bin, roughly 20-30 lb",
+        "what": "Mixed bulk in the fabric bin, roughly 20-30 lb visible (could be 40-60 lb if full)",
         "value": [
           80,
-          120
+          210
         ],
-        "note": "At about $4/lb"
+        "note": "At about $3.50-4/lb; only the top layer is visible"
       },
       {
         "what": "Star Wars specialty parts: canopies, cockpits, domes, ship plates",
