@@ -15,6 +15,254 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-2041011429911722",
+    "title": "Star Wars, Harry Potter, and race car legos",
+    "url": "https://www.facebook.com/marketplace/item/2041011429911722/",
+    "source": "Facebook Marketplace",
+    "location": "Waterbury, CT",
+    "miles": 22,
+    "listed": "Listed 18 hours ago",
+    "asking": 60,
+    "checked": "2026-12-14",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Harry Potter shelf: Hagrid's Hut, 4 Privet Drive with Ford Anglia, Hogwarts courtyard with Buckbeak, Voldemort graveyard and about 15 minifigs"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "75361 Spider Tank with Mando, Grogu and Bo-Katan; Speed Champions Jaguar Formula E car and I-PACE"
+      }
+    ],
+    "estimate": {
+      "low": 130,
+      "high": 180
+    },
+    "verdict": "Deal",
+    "offer": 50,
+    "summary": "Built Harry Potter and Star Wars sets with lots of minifigs, dusty from two years on a shelf. I can see 4 Privet Drive (75968) with the Ford Anglia, a two-part Hagrid's Hut that looks like 76428, a Hogwarts courtyard with Buckbeak (probably 76401), the Rise of Voldemort graveyard (75965), the Mandalorian Spider Tank (75361) and the Speed Champions Jaguar pair (76898). BrickLink used averages add up to about $170, so $60 is well under half. The seller will also sell items one by one, so it may get split up: worth asking fast whether it's all still together and whether each set is complete.",
+    "items": [
+      {
+        "what": "76428 Hagrid's Hut: An Unexpected Visit (built)",
+        "value": [
+          35,
+          50
+        ],
+        "note": "probably; could be the older 75947. BrickLink used avg $47"
+      },
+      {
+        "what": "76401 Hogwarts Courtyard: Sirius's Rescue (built, Buckbeak)",
+        "value": [
+          25,
+          37
+        ],
+        "note": "probably; used avg $37"
+      },
+      {
+        "what": "75968 4 Privet Drive with Ford Anglia",
+        "value": [
+          20,
+          27
+        ],
+        "note": "used avg $27"
+      },
+      {
+        "what": "75965 The Rise of Voldemort",
+        "value": [
+          15,
+          24
+        ],
+        "note": "used avg $24"
+      },
+      {
+        "what": "75361 Spider Tank (Mando, Grogu, Bo-Katan)",
+        "value": [
+          15,
+          20
+        ],
+        "note": "used avg $18"
+      },
+      {
+        "what": "76898 Speed Champions Formula E and Jaguar I-PACE",
+        "value": [
+          12,
+          18
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "Extra HP minifigs (Tonks, Sirius, Harry, others)",
+        "value": [
+          8,
+          15
+        ],
+        "note": "some may belong to the sets"
+      }
+    ]
+  },
+  {
+    "id": "fb-1694041772163900",
+    "title": "Pre-Loved Lego R2D2 set (75379)",
+    "url": "https://www.facebook.com/marketplace/item/1694041772163900/",
+    "source": "Facebook Marketplace",
+    "location": "Hamden, CT",
+    "miles": 28,
+    "listed": "Listed 16 hours ago",
+    "asking": 35,
+    "checked": "2026-12-14",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "75379 R2-D2 built, with display plaque, mini R2-D2, Darth Malak minifig and the instructions"
+      }
+    ],
+    "estimate": {
+      "low": 42,
+      "high": 58
+    },
+    "verdict": "Fair",
+    "offer": 30,
+    "summary": "The 2024 75379 R2-D2 (1,050 pieces), built, with the book, the display plaque, the mini R2 and the Darth Malak 25th-anniversary minifig. BrickLink used avg is about $47 over the last 6 months. $35 is about 70% of value, so Fair rather than a steal; at $30 it would be a deal. Reduced from $50; seller says probably complete but didn't count.",
+    "items": [
+      {
+        "what": "75379 R2-D2 (built, plaque, mini R2, Darth Malak, instructions)",
+        "value": [
+          42,
+          58
+        ],
+        "note": "BrickLink used avg $47"
+      }
+    ]
+  },
+  {
+    "id": "fb-1481170196774402",
+    "title": "Pre-loved Lego Statue of Liberty (21042)",
+    "url": "https://www.facebook.com/marketplace/item/1481170196774402/",
+    "source": "Facebook Marketplace",
+    "location": "Hamden, CT",
+    "miles": 28,
+    "listed": "Listed 16 hours ago",
+    "asking": 30,
+    "checked": "2026-12-14",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "21042 Statue of Liberty box, and the pieces partly taken apart in the box"
+      }
+    ],
+    "estimate": {
+      "low": 38,
+      "high": 55
+    },
+    "verdict": "Deal",
+    "offer": 25,
+    "summary": "Architecture 21042 Statue of Liberty (1,685 pieces, retired), taken apart into chunks, with the box and instructions. BrickLink used avg is about $48. The pile in the box looks a bit small for 1,685 pieces, and the seller says they didn't count, so ask how complete it is. Not our usual theme, but at $30 (about 65% of value, same seller as the R2-D2) it's a borderline deal, better if bought together.",
+    "items": [
+      {
+        "what": "21042 Statue of Liberty (partly apart, box and instructions)",
+        "value": [
+          38,
+          55
+        ],
+        "note": "BrickLink used avg $48; completeness unsure"
+      }
+    ]
+  },
+  {
+    "id": "eb-227660933376",
+    "title": "Lot of 50 Friends Lego Sets",
+    "url": "https://www.ebay.com/itm/227660933376",
+    "source": "eBay (local pickup)",
+    "location": "Trumbull, CT",
+    "miles": 15,
+    "listed": "Auction ends Sun Dec 20 9:04pm, current bid $21 (reserve not met)",
+    "asking": 21,
+    "checked": "2026-12-14",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Bigger sets: Amusement Park Roller Coaster, Pop Star Tour Bus, Private Jet, Rescue Mission Boat, Friendship Bus, sealed box"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Some of the many small sets, each bagged with its instructions"
+      }
+    ],
+    "estimate": {
+      "low": 300,
+      "high": 450
+    },
+    "verdict": "Deal",
+    "offer": 175,
+    "summary": "A whole collection of 50 Friends sets, each bagged with its instructions; seller lists every set number. Bigger ones include 41130 Amusement Park Roller Coaster, 41106 Pop Star Tour Bus, 41100 Private Jet, 41381 Rescue Mission Boat, 41395 Friendship Bus and 41118 Supermarket, plus 2 sealed sets. Not our usual theme, low resale and lots of Friends colours, so valued conservatively; it would be a resale project. The $21 bid is meaningless: there's a reserve and it will rise, so I'd cap a bid at about $175.",
+    "items": [
+      {
+        "what": "About 8 larger sets (Roller Coaster 41130, Tour Bus, Jet, Rescue Boat, Friendship Bus, Supermarket, Drifting Diner, Space Ride)",
+        "value": [
+          170,
+          240
+        ],
+        "note": "probably; Friends used prices"
+      },
+      {
+        "what": "About 40 small and polybag sets, bagged with instructions",
+        "value": [
+          110,
+          180
+        ],
+        "note": "about $3-5 each"
+      },
+      {
+        "what": "2 sealed sets (41126, 42635)",
+        "value": [
+          20,
+          30
+        ],
+        "note": "per seller"
+      }
+    ]
+  },
+  {
+    "id": "fb-1506529258256570",
+    "title": "Lego Pieces",
+    "url": "https://www.facebook.com/marketplace/item/1506529258256570/",
+    "source": "Facebook Marketplace",
+    "location": "Milford, CT",
+    "miles": 20,
+    "listed": "Listed 19 hours ago",
+    "asking": 30,
+    "checked": "2026-12-14",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 260% of the estimated value. One small bag of mostly grey plates and bricks, maybe 1–2 lb, no sets or minifigs.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "One bag of mostly grey plates and bricks"
+      }
+    ],
+    "estimate": {
+      "low": 8,
+      "high": 15
+    },
+    "verdict": "Pass",
+    "summary": "A single bag of loose parts, mostly light grey plates with a few windows and yellow bricks. Maybe 1–2 lb, worth about $8–15 at bulk prices.",
+    "items": [
+      {
+        "what": "Loose parts, about 1–2 lb",
+        "value": [
+          8,
+          15
+        ],
+        "note": "probably"
+      }
+    ]
+  },
+  {
     "id": "fb-1175743824967187",
     "title": "Legos (bundle: BOOST robot, Avengers Quinjet, Speed Champions/Creator, 2 Technic cars)",
     "url": "https://www.facebook.com/marketplace/item/1175743824967187/",
