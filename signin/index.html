@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · Ortner LEGO Collection</title>
+<meta name="theme-color" content="#C8102E">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧱</text></svg>">
+<style>
+  :root { --bg:#F4F2EC; --surface:#fff; --ink:#1B1F1C; --ink-2:#4E5650; --rule:#DCD8CE; --brand:#C8102E; --red:#B23A30; --red-soft:#F8E0DD; color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111513; --surface:#181E1B; --ink:#ECEFEC; --ink-2:#A9B3AD; --rule:#2C3631; --brand:#FF6B6B; --red:#F0806F; --red-soft:#3A1D19; color-scheme: dark; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px; }
+  .card { width: 100%; max-width: 380px; background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 28px; }
+  .logo { font-size: 48px; line-height: 56px; text-align: center; margin: 0 auto 12px; }
+  h1 { font-size: 1.3rem; margin: 0 0 4px; text-align: center; }
+  .sub { color: var(--ink-2); text-align: center; margin: 0 0 20px; font-size: .95rem; }
+  label { display: block; font-weight: 600; font-size: .9rem; margin: 14px 0 4px; }
+  input { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); color: var(--ink); }
+  button { width: 100%; margin-top: 20px; font: inherit; font-weight: 600; padding: 11px; border: 0; border-radius: 8px; background: var(--brand); color: #fff; cursor: pointer; }
+  @media (prefers-color-scheme: dark) { button { color: #1a0505; } }
+  button:disabled { opacity: .6; cursor: default; }
+  .msg { margin: 0 0 4px; padding: 10px 12px; border-radius: 8px; background: var(--red-soft); color: var(--red); font-size: .92rem; }
+  .msg[hidden] { display: none; }
+  .foot { margin-top: 18px; font-size: .88rem; color: var(--ink-2); text-align: center; }
+  a { color: var(--brand); }
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="logo" aria-hidden="true">🧱</div>
+  <h1>Ortner LEGO Collection</h1>
+  <p class="sub">Sign in with your family account: the same email and password as the Ortner House tracker.</p>
+  <p class="msg" id="msg" role="alert" hidden></p>
+  <form id="form" hidden>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="username" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <button id="go" type="submit">Sign in</button>
+  </form>
+  <p class="foot" id="checking">Checking your sign-in…</p>
+  <p class="foot">Forgot your password? Reset it at <a href="https://assist.ortner-family.com/">assist.ortner-family.com</a>, then come back.</p>
+</main>
+<script type="module">
+  import { getClient, checkAccess, safeNext } from "/auth.js";
+
+  const params = new URLSearchParams(location.search);
+  const next = safeNext(params.get("next"));
+  const form = document.getElementById("form");
+  const msg = document.getElementById("msg");
+  const go = document.getElementById("go");
+  const checking = document.getElementById("checking");
+  const say = (text) => { msg.textContent = text; msg.hidden = !text; };
+  const DENIED = "Your account isn't allowed on this site yet. Ask Alex to give you access, then sign in again.";
+
+  async function enterIfAllowed() {
+    const a = await checkAccess();
+    if (a.state === "ok") { location.replace(next); return true; }
+    if (a.state === "not-allowed") say(DENIED);
+    return false;
+  }
+
+  try {
+    // Already signed in (here or on another ortner-family.com site)? Go straight in.
+    if (!(await enterIfAllowed()) && params.get("why") === "denied") say(DENIED);
+  } catch (e) {
+    say(navigator.onLine ? "Couldn't reach the sign-in service. Try again in a minute." : "You're offline. Connect to sign in.");
+  }
+  checking.hidden = true;
+  form.hidden = false;
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    say("");
+    go.disabled = true;
+    go.textContent = "Signing in…";
+    try {
+      const sb = await getClient();
+      const { error } = await sb.auth.signInWithPassword({
+        email: form.email.value.trim(), password: form.password.value,
+      });
+      if (error) say(error.message === "Invalid login credentials" ? "That email and password don't match." : error.message);
+      else if (!(await enterIfAllowed())) { form.password.value = ""; }
+    } catch {
+      say("Couldn't reach the sign-in service. Check your connection and try again.");
+    }
+    go.disabled = false;
+    go.textContent = "Sign in";
+  });
+</script>
+</body>
+</html>
