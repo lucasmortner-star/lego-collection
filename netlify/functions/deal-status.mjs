@@ -25,28 +25,36 @@ export default async (req) => {
     const meta = await cur.json();
     let text = Buffer.from(meta.content, 'base64').toString('utf8');
 
-    // Find this listing's object and its status line
-    const at = text.indexOf(`id: "${id}"`);
+    // Find this listing's object and its status line. Listings are written two ways:
+    // JS style (id: "…") and JSON style ("id": "…", the daily check's format). Keep each one's style.
+    let at = text.indexOf(`"id": "${id}"`);
+    const js = at < 0;
+    if (js) at = text.indexOf(`id: "${id}"`);
     if (at < 0) return json(404, { error: 'Listing not found' });
     const nextEntry = text.indexOf('\n  {', at);
     const end = nextEntry < 0 ? text.length : nextEntry;
     const entry = text.slice(at, end);
-    const m = entry.match(/status: "([A-Za-z]+)"/);
+    const indent = (entry.match(/\n(\s+)"?status"?:/) || [, '    '])[1];
+    const key = k => js ? `${k}: ` : `"${k}": `;
+    const keyRe = k => js ? `${k}: ` : `"${k}": `;
+    const statusRe = new RegExp(`${keyRe('status')}"([A-Za-z]+)"`);
+    const m = entry.match(statusRe);
     if (!m) return json(500, { error: 'No status on that listing' });
-    let updated = entry.replace(m[0], `status: "${status}"`);
+    const statusLine = `${key('status')}"${status}"`;
+    let updated = entry.replace(m[0], statusLine);
+    // Set a field: replace it if present, else add it on the line after status.
+    const setField = (k, v) => {
+      const re = new RegExp(`${keyRe(k)}"(?:[^"\\\\]|\\\\.)*"`);
+      const val = `${key(k)}"${v}"`;
+      updated = re.test(updated) ? updated.replace(re, val) : updated.replace(statusLine, `${statusLine},\n${indent}${val}`);
+    };
     const today = new Date().toISOString().slice(0, 10);
     if (status === 'Passed') {
       const r = String(reason || '').trim().slice(0, 600).replace(/\\/g, '').replace(/"/g, '\\"').replace(/\s+/g, ' ');
-      const note = r || 'Passed from the New finds tab.';
-      updated = /passReason: "/.test(updated)
-        ? updated.replace(/passReason: "(?:[^"\\]|\\.)*"/, `passReason: "${note}"`)
-        : updated.replace(`status: "${status}"`, `status: "${status}",\n    passReason: "${note}"`);
+      setField('passReason', r || 'Passed from the Possible Buys page.');
+      setField('passedBy', 'Alex');
     }
-    if (status === 'Passed') {
-      updated = /passedBy: "/.test(updated) ? updated.replace(/passedBy: "[^"]*"/, 'passedBy: "Alex"') : updated.replace(`status: "${status}"`, `status: "${status}",\n    passedBy: "Alex"`);
-    }
-    if (!/statusChanged: "/.test(updated)) updated = updated.replace(`status: "${status}"`, `status: "${status}",\n    statusChanged: "${today}"`);
-    else updated = updated.replace(/statusChanged: "[^"]*"/, `statusChanged: "${today}"`);
+    setField('statusChanged', today);
     text = text.slice(0, at) + updated + text.slice(end);
 
     const put = await fetch(api, {
