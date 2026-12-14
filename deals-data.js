@@ -15,6 +15,85 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1397534535592311",
+    "title": "Massive Lot of Star Wars Lego Pieces, Jango's Starfighter + Bin full of Lego",
+    "url": "https://www.facebook.com/marketplace/item/1397534535592311/",
+    "source": "Facebook Marketplace",
+    "location": "Ridgefield, CT",
+    "miles": 15,
+    "listed": "In stock",
+    "asking": 150,
+    "checked": "2026-12-14",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "A part-built Clone Wars-era Star Wars ship (green, white and yellow) on its instruction book, with a red-marked clone and a blue 501st clone"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "A floor pile of Star Wars parts: canopies, domes, wheels, droid and ship pieces, a pirate flag"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Close-up: smoke and clear canopies, two droid-fighter domes with printed lines, a dark blue printed cockpit, an orange dome and a few minifig parts"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "A clear tub of mostly grey Star Wars ship plates and wedges, with minifig heads and parts"
+      },
+      {
+        "src": "05.jpg",
+        "caption": "The big fabric bin: plates, baseplates and mixed bricks"
+      },
+      {
+        "src": "06.jpg",
+        "caption": "More of the bulk: mixed colours, a yellow boat-style hull piece and large white arches"
+      }
+    ],
+    "estimate": {
+      "low": 180,
+      "high": 290
+    },
+    "verdict": "Fair",
+    "offer": 115,
+    "summary": "A tall fabric bin of mixed LEGO (roughly 20-30 lb), a tub of mostly grey Star Wars ship parts, and a floor pile of Star Wars specialty pieces: lots of canopies and cockpits (smoke, clear, printed droid-fighter domes, a printed dark blue cockpit), Geonosian-style brown domes, wheels and droid parts. There's also a part-built Clone Wars-era ship (the seller calls it Jango's starfighter) on its instruction book, plus two clone troopers. The canopies are the most interesting part: several are worth $3-10 each. Nothing vintage, but it's Star Wars-heavy. Roughly $180-290 in all, so $150 is about 60-80% of value. Fair, and a good buy at $110-120. The seller says more photos are available.",
+    "items": [
+      {
+        "what": "Mixed bulk in the fabric bin, roughly 20-30 lb",
+        "value": [
+          80,
+          120
+        ],
+        "note": "At about $4/lb"
+      },
+      {
+        "what": "Star Wars specialty parts: canopies, cockpits, domes, ship plates",
+        "value": [
+          50,
+          90
+        ],
+        "note": "10+ canopies and printed cockpits at $2-10 each, plus a tub of grey ship parts"
+      },
+      {
+        "what": "Part-built Clone Wars ship with instructions",
+        "value": [
+          30,
+          50
+        ],
+        "note": "Probably not complete; check which set the book is for"
+      },
+      {
+        "what": "2 clone troopers and loose minifig parts",
+        "value": [
+          20,
+          30
+        ],
+        "note": "A red-marked clone and a blue 501st clone"
+      }
+    ]
+  },
+  {
     "id": "fb-1649477583025261",
     "title": "Large LEGO Bulk Lot - Batman, Harry Potter, Alien Conquest",
     "url": "https://www.facebook.com/marketplace/item/1649477583025261/",
