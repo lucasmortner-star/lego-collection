@@ -2853,7 +2853,10 @@ const DEALS = [
     "listed": "Listed recently",
     "asking": 40,
     "checked": "2026-12-01",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Not interested in these sets.",
     "photos": [
       {
         "src": "01.jpg",
