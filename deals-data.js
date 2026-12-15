@@ -511,7 +511,10 @@ const DEALS = [
     "listed": "Posted about 10 hours ago",
     "asking": 40,
     "checked": "2026-12-13",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Just not interested in these Legos.",
     "photos": [
       {
         "src": "01.jpg",
