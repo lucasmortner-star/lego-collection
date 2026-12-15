@@ -15,6 +15,205 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1436550254914547",
+    "title": "4 Lego Sets - Likely Missing Pieces = Value $100+",
+    "url": "https://www.facebook.com/marketplace/item/1436550254914547/",
+    "source": "Facebook Marketplace",
+    "location": "New Canaan, CT",
+    "miles": 27,
+    "listed": "Listed 10 hours ago",
+    "asking": 20,
+    "checked": "2026-12-15",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Four bagged sets with their instruction books: City armoured money truck, Star Wars Flash Speeder, Juniors 10735 police chase and Creator 31038 Changing Seasons"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 75
+    },
+    "verdict": "Deal",
+    "offer": 20,
+    "summary": "Four used sets in bags with instructions: Creator 31038 Changing Seasons (retired), a Star Wars Flash Speeder (probably 75091), a City armoured money truck (probably 60142) and Juniors 10735 Police Truck Chase. Complete, they'd be worth about $80-90 used, but the seller says pieces are likely missing and there's only one photo, so minifigs can't be checked. Even at a heavy discount, $20 is about a third of the value. Small and a 27-mile drive, so only worth it if passing New Canaan anyway.",
+    "items": [
+      {
+        "what": "31038 Changing Seasons (Creator 3-in-1, retired)",
+        "value": [
+          18,
+          32
+        ],
+        "note": "BrickLink used avg ~$32 complete; discounted for missing pieces"
+      },
+      {
+        "what": "Star Wars Flash Speeder (probably 75091)",
+        "value": [
+          12,
+          22
+        ],
+        "note": "probably; minifigs not visible"
+      },
+      {
+        "what": "City armoured money truck (probably 60142)",
+        "value": [
+          8,
+          14
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "10735 Police Truck Chase (Juniors)",
+        "value": [
+          5,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1701600988234093",
+    "title": "Lego Sets, Lot of 50 Friends Legos",
+    "url": "https://www.facebook.com/marketplace/item/1701600988234093/",
+    "source": "Facebook Marketplace",
+    "location": "Trumbull, CT",
+    "miles": 15,
+    "listed": "Listed 10 hours ago",
+    "asking": 400,
+    "checked": "2026-12-15",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All 50 Friends sets laid out on a table, each bagged with its instructions"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "The biggest builds: 41130 Amusement Park Roller Coaster, 41106 Pop Star Tour Bus, 41381 Rescue Mission Boat, 41395 Friendship Bus, a jet, and a boxed sealed set"
+      }
+    ],
+    "estimate": {
+      "low": 600,
+      "high": 850
+    },
+    "verdict": "Deal",
+    "offer": 325,
+    "summary": "Not our usual theme, low resale. A whole Friends collection: about 50 sets, each bagged with instructions, plus two sealed sets (41126 Heartlake Riding Club and 42635). The value is driven by a few big retired sets: 41130 Amusement Park Roller Coaster, 41106 Pop Star Tour Bus, 41381 Rescue Mission Boat, 41395 Friendship Bus and 41100 Heartlake Private Jet; the other ~40 are small sets at $8-15 each. On paper $400 is about 55% of value, but Friends sells slowly and the seller can't guarantee every set is complete, so it's only worth it if you'd resell or the kids want Friends.",
+    "items": [
+      {
+        "what": "41130 Amusement Park Roller Coaster (built)",
+        "value": [
+          90,
+          130
+        ]
+      },
+      {
+        "what": "41126 Heartlake Riding Club (sealed, retired) and 42635 (sealed)",
+        "value": [
+          90,
+          140
+        ],
+        "note": "sealed per seller"
+      },
+      {
+        "what": "Big sets: 41106 Pop Star Tour Bus, 41381 Rescue Mission Boat, 41395 Friendship Bus, 41100 Private Jet, 41313 Summer Pool, 41349 Drifting Diner",
+        "value": [
+          160,
+          230
+        ]
+      },
+      {
+        "what": "About 40 small and medium Friends sets with instructions",
+        "value": [
+          260,
+          350
+        ],
+        "note": "$6-9 each conservatively; completeness not guaranteed"
+      }
+    ]
+  },
+  {
+    "id": "fb-1503227191807249",
+    "title": "Big lego lot",
+    "url": "https://www.facebook.com/marketplace/item/1503227191807249/",
+    "source": "Facebook Marketplace",
+    "location": "Naugatuck, CT",
+    "miles": 20,
+    "listed": "Listed 14 hours ago",
+    "asking": 300,
+    "checked": "2026-12-15",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 150% of the estimated value. One bin of broken-up Star Wars, Ninjago and Minecraft sets, maybe 20-25 lb, with a part-built Millennium Falcon on top; worth roughly $150-250.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "One grey tote: a half-built Millennium Falcon, a grey Star Wars ship, Ninjago mech parts and mixed bricks"
+      }
+    ],
+    "estimate": {
+      "low": 150,
+      "high": 250
+    },
+    "verdict": "Pass",
+    "summary": "A single large tote of mixed sets taken apart: Star Wars (a part-built Millennium Falcon, probably 75257, and a grey ship with yellow detail), Ninjago mech and dragon parts, and some Minecraft. A few minifigs show but nothing standout. Roughly 20-25 lb, so about $150-250 even counting the Falcon parts; $300 is too much.",
+    "items": [
+      {
+        "what": "Part-built Millennium Falcon (probably 75257), no minifigs seen",
+        "value": [
+          40,
+          80
+        ],
+        "note": "probably; completeness unknown"
+      },
+      {
+        "what": "Mixed bulk, roughly 20-25 lb (Star Wars, Ninjago, some Minecraft)",
+        "value": [
+          100,
+          160
+        ],
+        "note": "Minecraft not counted"
+      }
+    ]
+  },
+  {
+    "id": "fb-1594966745729888",
+    "title": "Retired LEGO Harry Potter Hungarian Horntail Dragon 76406",
+    "url": "https://www.facebook.com/marketplace/item/1594966745729888/",
+    "source": "Facebook Marketplace",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 14 hours ago",
+    "asking": 45,
+    "checked": "2026-12-15",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 102% of the estimated value. Complete retired 76406 with box and instructions, but BrickLink used sales average about $40, so $45 is full price.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "76406 box, bagged pieces and instruction book"
+      }
+    ],
+    "estimate": {
+      "low": 38,
+      "high": 50
+    },
+    "verdict": "Fair",
+    "summary": "Retired Harry Potter 76406 Hungarian Horntail Dragon, said to be 100% complete with the Harry minifig, box and instructions. BrickLink used sales over the last 6 months average about $40 (new about $56). At $45 it's a fair price, not a deal.",
+    "items": [
+      {
+        "what": "76406 Hungarian Horntail Dragon (complete, box, instructions)",
+        "value": [
+          38,
+          50
+        ],
+        "note": "BrickLink used avg $40"
+      }
+    ]
+  },
+  {
     "id": "fb-1397534535592311",
     "title": "Massive Lot of Star Wars Lego Pieces, Jango's Starfighter + Bin full of Lego",
     "url": "https://www.facebook.com/marketplace/item/1397534535592311/",
