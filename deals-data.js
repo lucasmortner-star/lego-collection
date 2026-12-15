@@ -1403,7 +1403,10 @@ const DEALS = [
     "listed": "Listed 11 hours ago",
     "asking": 40,
     "checked": "2026-12-09",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Looks like the listing was taken down.",
     "photos": [
       {
         "src": "01.jpg",
