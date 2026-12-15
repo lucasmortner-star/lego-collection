@@ -103,7 +103,10 @@ const DEALS = [
     "listed": "Listed 6 hours ago",
     "asking": 50,
     "checked": "2026-12-14",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Passed from the Possible Buys page.",
     "photos": [
       {
         "src": "01.jpg",
