@@ -1493,7 +1493,10 @@ const DEALS = [
     "listed": "Auction ends Sat Dec 19 8:52am, current bid $50 (opening bid, no bids yet)",
     "asking": 50,
     "checked": "2026-12-09",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Not interested.",
     "photos": [
       {
         "src": "01.jpg",
