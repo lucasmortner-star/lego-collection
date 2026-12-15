@@ -586,7 +586,10 @@ const DEALS = [
     "listed": "Listed about a day ago (no exact time shown)",
     "asking": 50,
     "checked": "2026-12-12",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Not actually selling for that price. Just says that's one of the Legos.",
     "photos": [
       {
         "src": "01.jpg",
