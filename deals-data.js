@@ -173,7 +173,10 @@ const DEALS = [
     "listed": "Listed 18 hours ago",
     "asking": 60,
     "checked": "2026-12-14",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Already have most of these sets.",
     "photos": [
       {
         "src": "01.jpg",
