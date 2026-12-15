@@ -2367,7 +2367,10 @@ const DEALS = [
     "listed": "Listed 23 hours ago",
     "asking": 750,
     "checked": "2026-12-03",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Not a good enough price for what it is.",
     "photos": [
       {
         "src": "01.jpg",
