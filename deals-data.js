@@ -260,7 +260,10 @@ const DEALS = [
     "listed": "Listed 16 hours ago",
     "asking": 35,
     "checked": "2026-12-14",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Already have this. Too small a buy for me to want to drive far",
     "photos": [
       {
         "src": "01.jpg",
