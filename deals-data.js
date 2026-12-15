@@ -2473,7 +2473,10 @@ const DEALS = [
     "listed": "Listed a day ago",
     "asking": 250,
     "checked": "2026-12-03",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Not available anymore.",
     "photos": [
       {
         "src": "01.jpg",
