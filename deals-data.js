@@ -87,7 +87,10 @@ const DEALS = [
     "listed": "Listed 10 hours ago",
     "asking": 400,
     "checked": "2026-12-15",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Not interested in Friends theme",
     "photos": [
       {
         "src": "01.jpg",
