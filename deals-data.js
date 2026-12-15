@@ -16,6 +16,7 @@ const AUTO_PASS_PCT = 85;
 const DEALS = [
   {
     "id": "fb-1436550254914547",
+    "added": "2026-12-15",
     "title": "4 Lego Sets - Likely Missing Pieces = Value $100+",
     "url": "https://www.facebook.com/marketplace/item/1436550254914547/",
     "source": "Facebook Marketplace",
@@ -74,6 +75,7 @@ const DEALS = [
   },
   {
     "id": "fb-1701600988234093",
+    "added": "2026-12-15",
     "title": "Lego Sets, Lot of 50 Friends Legos",
     "url": "https://www.facebook.com/marketplace/item/1701600988234093/",
     "source": "Facebook Marketplace",
@@ -135,6 +137,7 @@ const DEALS = [
   },
   {
     "id": "fb-1503227191807249",
+    "added": "2026-12-15",
     "title": "Big lego lot",
     "url": "https://www.facebook.com/marketplace/item/1503227191807249/",
     "source": "Facebook Marketplace",
@@ -179,6 +182,7 @@ const DEALS = [
   },
   {
     "id": "fb-1594966745729888",
+    "added": "2026-12-15",
     "title": "Retired LEGO Harry Potter Hungarian Horntail Dragon 76406",
     "url": "https://www.facebook.com/marketplace/item/1594966745729888/",
     "source": "Facebook Marketplace",
@@ -215,6 +219,7 @@ const DEALS = [
   },
   {
     "id": "fb-1397534535592311",
+    "added": "2026-12-14",
     "title": "Massive Lot of Star Wars Lego Pieces, Jango's Starfighter + Bin full of Lego",
     "url": "https://www.facebook.com/marketplace/item/1397534535592311/",
     "source": "Facebook Marketplace",
@@ -294,6 +299,7 @@ const DEALS = [
   },
   {
     "id": "fb-1649477583025261",
+    "added": "2026-12-14",
     "title": "Large LEGO Bulk Lot - Batman, Harry Potter, Alien Conquest",
     "url": "https://www.facebook.com/marketplace/item/1649477583025261/",
     "source": "Facebook Marketplace",
@@ -364,6 +370,7 @@ const DEALS = [
   },
   {
     "id": "fb-2041011429911722",
+    "added": "2026-12-14",
     "title": "Star Wars, Harry Potter, and race car legos",
     "url": "https://www.facebook.com/marketplace/item/2041011429911722/",
     "source": "Facebook Marketplace",
@@ -454,6 +461,7 @@ const DEALS = [
   },
   {
     "id": "fb-1694041772163900",
+    "added": "2026-12-14",
     "title": "Pre-Loved Lego R2D2 set (75379)",
     "url": "https://www.facebook.com/marketplace/item/1694041772163900/",
     "source": "Facebook Marketplace",
@@ -492,6 +500,7 @@ const DEALS = [
   },
   {
     "id": "fb-1481170196774402",
+    "added": "2026-12-14",
     "title": "Pre-loved Lego Statue of Liberty (21042)",
     "url": "https://www.facebook.com/marketplace/item/1481170196774402/",
     "source": "Facebook Marketplace",
@@ -530,6 +539,7 @@ const DEALS = [
   },
   {
     "id": "eb-227660933376",
+    "added": "2026-12-14",
     "title": "Lot of 50 Friends Lego Sets",
     "url": "https://www.ebay.com/itm/227660933376",
     "source": "eBay (local pickup)",
@@ -588,6 +598,7 @@ const DEALS = [
   },
   {
     "id": "fb-1506529258256570",
+    "added": "2026-12-14",
     "title": "Lego Pieces",
     "url": "https://www.facebook.com/marketplace/item/1506529258256570/",
     "source": "Facebook Marketplace",
@@ -624,6 +635,7 @@ const DEALS = [
   },
   {
     "id": "fb-1175743824967187",
+    "added": "2026-12-13",
     "title": "Legos (bundle: BOOST robot, Avengers Quinjet, Speed Champions/Creator, 2 Technic cars)",
     "url": "https://www.facebook.com/marketplace/item/1175743824967187/",
     "source": "Facebook Marketplace",
@@ -705,6 +717,7 @@ const DEALS = [
   },
   {
     "id": "cl-o7PNVXkXrZhBhQMFKyKbSw",
+    "added": "2026-12-13",
     "title": "Various Lego kits (sealed promo sets: Retro Jukebox, Winter Snow Globe, Santa's Workshop...)",
     "url": "https://www.craigslist.org/view/d/danbury-various-lego-kits/o7PNVXkXrZhBhQMFKyKbSw",
     "source": "Craigslist",
@@ -780,6 +793,7 @@ const DEALS = [
   },
   {
     "id": "fb-3005621969796772",
+    "added": "2026-12-12",
     "title": "Legos: bagged Star Wars & Indiana Jones sets with instructions (Temple of Doom, Flying Wing, Battle of Endor, Crystal Skull...)",
     "url": "https://www.facebook.com/marketplace/item/3005621969796772/",
     "source": "Facebook Marketplace",
@@ -858,6 +872,7 @@ const DEALS = [
   },
   {
     "id": "fb-2384735555679160",
+    "added": "2026-12-12",
     "title": "Large LEGO Harry Potter Collection – Retired Sets & Numerous Minifigures",
     "url": "https://www.facebook.com/marketplace/item/2384735555679160/",
     "source": "Facebook Marketplace",
@@ -936,6 +951,7 @@ const DEALS = [
   },
   {
     "id": "fb-1885478552653028",
+    "added": "2026-12-12",
     "title": "Large LEGO City Vehicle and Space Collection",
     "url": "https://www.facebook.com/marketplace/item/1885478552653028/",
     "source": "Facebook Marketplace",
@@ -985,6 +1001,7 @@ const DEALS = [
   },
   {
     "id": "fb-1697714971852959",
+    "added": "2026-12-12",
     "title": "Star Wars LEGO 75396 (actually the 2024 advent calendar 75395)",
     "url": "https://www.facebook.com/marketplace/item/1697714971852959/",
     "source": "Facebook Marketplace",
@@ -1022,6 +1039,7 @@ const DEALS = [
   },
   {
     "id": "fb-2062145931124429",
+    "added": "2026-12-12",
     "title": "Legos 2 Mixed Sets Hundres of Pieces W/ People",
     "url": "https://www.facebook.com/marketplace/item/2062145931124429/",
     "source": "Facebook Marketplace",
@@ -1057,6 +1075,7 @@ const DEALS = [
   },
   {
     "id": "fb-3223600454496565",
+    "added": "2026-12-12",
     "title": "LEGO Star Wars The Justifier (75323, sealed)",
     "url": "https://www.facebook.com/marketplace/item/3223600454496565/",
     "source": "Facebook Marketplace",
@@ -1093,6 +1112,7 @@ const DEALS = [
   },
   {
     "id": "fb-2228276365228037",
+    "added": "2026-12-11",
     "url": "https://www.facebook.com/marketplace/item/2228276365228037/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-11",
@@ -1185,6 +1205,7 @@ const DEALS = [
   },
   {
     "id": "fb-2203193210408065",
+    "added": "2026-12-11",
     "url": "https://www.facebook.com/marketplace/item/2203193210408065/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-11",
@@ -1229,6 +1250,7 @@ const DEALS = [
   },
   {
     "id": "fb-2225952945466160",
+    "added": "2026-12-11",
     "url": "https://www.facebook.com/marketplace/item/2225952945466160/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-11",
@@ -1273,6 +1295,7 @@ const DEALS = [
   },
   {
     "id": "fb-2367720490651295",
+    "added": "2026-12-11",
     "url": "https://www.facebook.com/marketplace/item/2367720490651295/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-11",
@@ -1309,6 +1332,7 @@ const DEALS = [
   },
   {
     "id": "fb-2663970367339728",
+    "added": "2026-12-11",
     "url": "https://www.facebook.com/marketplace/item/2663970367339728/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-11",
@@ -1345,6 +1369,7 @@ const DEALS = [
   },
   {
     "id": "fb-1689019145931441",
+    "added": "2026-12-11",
     "url": "https://www.facebook.com/marketplace/item/1689019145931441/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-11",
@@ -1381,6 +1406,7 @@ const DEALS = [
   },
   {
     "id": "fb-1819882795912142",
+    "added": "2026-12-10",
     "title": "LEGO MRI Scanner 4000041 (sealed, promotional hospital set)",
     "url": "https://www.facebook.com/marketplace/item/1819882795912142/",
     "source": "Facebook Marketplace",
@@ -1417,6 +1443,7 @@ const DEALS = [
   },
   {
     "id": "fb-1134248135973534",
+    "added": "2026-12-10",
     "title": "Huge LEGO Star Wars lot: 27 built ships and vehicles incl. UCS Death Star 75159 (no minifigures)",
     "url": "https://www.facebook.com/marketplace/item/1134248135973534/",
     "source": "Facebook Marketplace",
@@ -1488,6 +1515,7 @@ const DEALS = [
   },
   {
     "id": "fb-1165023549249180",
+    "added": "2026-12-10",
     "title": "Miscellaneous LEGO sets, most complete (Creator 3-in-1, Speed Champions, Technic) with boxes",
     "url": "https://www.facebook.com/marketplace/item/1165023549249180/",
     "source": "Facebook Marketplace",
@@ -1554,6 +1582,7 @@ const DEALS = [
   },
   {
     "id": "eb-168864579792",
+    "added": "2026-12-10",
     "title": "LEGO Haunted House 10273, built, incomplete (missing tower top and steeple), 6 minifigures",
     "url": "https://www.ebay.com/itm/168864579792",
     "source": "eBay (local pickup)",
@@ -1597,6 +1626,7 @@ const DEALS = [
   },
   {
     "id": "fb-2317994245723398",
+    "added": "2026-12-09",
     "title": "Assorted LEGOs (bin of mixed bricks, ~8 unopened numbered bags, small bag of minifigures)",
     "url": "https://www.facebook.com/marketplace/item/2317994245723398/",
     "source": "Facebook Marketplace",
@@ -1650,6 +1680,7 @@ const DEALS = [
   },
   {
     "id": "fb-1784820655956559",
+    "added": "2026-12-09",
     "title": "LEGO 76780 Wednesday Addams Figure (sealed)",
     "url": "https://www.facebook.com/marketplace/item/1784820655956559/",
     "source": "Facebook Marketplace",
@@ -1687,6 +1718,7 @@ const DEALS = [
   },
   {
     "id": "eb-128242156074",
+    "added": "2026-12-09",
     "title": "Vintage 1970s LEGO bricks in set 190 Farm Set box (auction)",
     "url": "https://www.ebay.com/itm/128242156074",
     "source": "eBay (local pickup)",
@@ -1748,6 +1780,7 @@ const DEALS = [
   },
   {
     "id": "fb-2391649121394020",
+    "added": "2026-12-08",
     "title": "LEGO Lot Bundle (relisted variety lot: 30+ minifigures, Speed Champions, Batmobile, Ninjago)",
     "url": "https://www.facebook.com/marketplace/item/2391649121394020/",
     "source": "Facebook Marketplace",
@@ -1778,6 +1811,7 @@ const DEALS = [
   },
   {
     "id": "fb-1478105837110662",
+    "added": "2026-12-08",
     "title": "LEGO Sets (may be missing pieces), 7 bagged City/Marvel/Speed Champions sets",
     "url": "https://www.facebook.com/marketplace/item/1478105837110662/",
     "source": "Facebook Marketplace",
@@ -1808,6 +1842,7 @@ const DEALS = [
   },
   {
     "id": "fb-1492646479591956",
+    "added": "2026-12-07",
     "title": "Lego 75376 Tantive IV brand new",
     "url": "https://www.facebook.com/marketplace/item/1492646479591956/",
     "source": "Facebook Marketplace",
@@ -1844,6 +1879,7 @@ const DEALS = [
   },
   {
     "id": "fb-2231543457781254",
+    "added": "2026-12-07",
     "title": "LEGO Random Bricks and Minifigures Lot - Gallon Bag",
     "url": "https://www.facebook.com/marketplace/item/2231543457781254/",
     "source": "Facebook Marketplace",
@@ -1887,6 +1923,7 @@ const DEALS = [
   },
   {
     "id": "fb-1876431346890356",
+    "added": "2026-12-06",
     "title": "Assorted legos (box of part-built sets and a tub of bulk)",
     "url": "https://www.facebook.com/marketplace/item/1876431346890356/",
     "source": "Facebook Marketplace",
@@ -1937,6 +1974,7 @@ const DEALS = [
   },
   {
     "id": "fb-1134573822820864",
+    "added": "2026-12-06",
     "title": "LEGO Variety Lot (30+ minifigures, Speed Champions, Batmobiles)",
     "url": "https://www.facebook.com/marketplace/item/1134573822820864/",
     "source": "Facebook Marketplace",
@@ -2007,6 +2045,7 @@ const DEALS = [
   },
   {
     "id": "fb-3239066566283730",
+    "added": "2026-12-06",
     "title": "Large Bulk LEGO Collection (bins, bags and a minifigure organiser)",
     "url": "https://www.facebook.com/marketplace/item/3239066566283730/",
     "source": "Facebook Marketplace",
@@ -2052,6 +2091,7 @@ const DEALS = [
   },
   {
     "id": "fb-1604598604770911",
+    "added": "2026-12-06",
     "title": "LEGO Ninjago 71709 Jay and Lloyd's Velocity Racers (98% complete, no instructions)",
     "url": "https://www.facebook.com/marketplace/item/1604598604770911/",
     "source": "Facebook Marketplace",
@@ -2088,6 +2128,7 @@ const DEALS = [
   },
   {
     "id": "fb-1177660128547268",
+    "added": "2026-12-06",
     "title": "LEGO Disney Princess 41067 Belle's Enchanted Castle (built, with instructions)",
     "url": "https://www.facebook.com/marketplace/item/1177660128547268/",
     "source": "Facebook Marketplace",
@@ -2124,6 +2165,7 @@ const DEALS = [
   },
   {
     "id": "fb-1484953543605301",
+    "added": "2026-12-06",
     "title": "LEGO Friends 41424 Jungle Rescue Base (complete, with instructions)",
     "url": "https://www.facebook.com/marketplace/item/1484953543605301/",
     "source": "Facebook Marketplace",
@@ -2160,6 +2202,7 @@ const DEALS = [
   },
   {
     "id": "fb-1869479600725048",
+    "added": "2026-12-05",
     "url": "https://www.facebook.com/marketplace/item/1869479600725048/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-05",
@@ -2196,6 +2239,7 @@ const DEALS = [
   },
   {
     "id": "fb-1898421667816336",
+    "added": "2026-12-05",
     "url": "https://www.facebook.com/marketplace/item/1898421667816336/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-05",
@@ -2240,6 +2284,7 @@ const DEALS = [
   },
   {
     "id": "fb-1457079939747379",
+    "added": "2026-12-05",
     "url": "https://www.facebook.com/marketplace/item/1457079939747379/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-05",
@@ -2291,6 +2336,7 @@ const DEALS = [
   },
   {
     "id": "fb-4467778923475759",
+    "added": "2026-12-05",
     "url": "https://www.facebook.com/marketplace/item/4467778923475759/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-05",
@@ -2327,6 +2373,7 @@ const DEALS = [
   },
   {
     "id": "fb-1109608632119055",
+    "added": "2026-12-05",
     "url": "https://www.facebook.com/marketplace/item/1109608632119055/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-05",
@@ -2370,6 +2417,7 @@ const DEALS = [
   },
   {
     "id": "fb-1804029654680072",
+    "added": "2026-12-05",
     "url": "https://www.facebook.com/marketplace/item/1804029654680072/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-05",
@@ -2420,6 +2468,7 @@ const DEALS = [
   },
   {
     "id": "fb-1173375331722649",
+    "added": "2026-12-05",
     "url": "https://www.facebook.com/marketplace/item/1173375331722649/",
     "source": "Facebook Marketplace",
     "checked": "2026-12-05",
@@ -2456,6 +2505,7 @@ const DEALS = [
   },
   {
     "id": "fb-1890420472096104",
+    "added": "2026-12-04",
     "title": "LEGO Ideas 21310 Old Fishing Store (built, no box or manual)",
     "url": "https://www.facebook.com/marketplace/item/1890420472096104/",
     "source": "Facebook Marketplace",
@@ -2492,6 +2542,7 @@ const DEALS = [
   },
   {
     "id": "fb-1813636616353660",
+    "added": "2026-12-04",
     "title": "LEGO 10254 Winter Holiday Train (partly built, with box and instructions)",
     "url": "https://www.facebook.com/marketplace/item/1813636616353660/",
     "source": "Facebook Marketplace",
@@ -2528,6 +2579,7 @@ const DEALS = [
   },
   {
     "id": "fb-1809638786930225",
+    "added": "2026-12-04",
     "title": "LEGO Harry Potter 76450 Hogwarts Express Book Nook (sealed)",
     "url": "https://www.facebook.com/marketplace/item/1809638786930225/",
     "source": "Facebook Marketplace",
@@ -2564,6 +2616,7 @@ const DEALS = [
   },
   {
     "id": "fb-1846537133344524",
+    "added": "2026-12-03",
     "title": "LEGO Star Wars and Technic Collection (UCS X-wing, AT-TE, Republic Gunship and more)",
     "url": "https://www.facebook.com/marketplace/item/1846537133344524/",
     "source": "Facebook Marketplace",
@@ -2670,6 +2723,7 @@ const DEALS = [
   },
   {
     "id": "fb-3107399656259091",
+    "added": "2026-12-03",
     "title": "Mixed Lego sets lot (Star Wars, Batman, Ideas, Friends, City)",
     "url": "https://www.facebook.com/marketplace/item/3107399656259091/",
     "source": "Facebook Marketplace",
@@ -2724,6 +2778,7 @@ const DEALS = [
   },
   {
     "id": "fb-1490301543292414",
+    "added": "2026-12-03",
     "title": "LEGO Star Wars Collection (15–20 modern sets, mostly built)",
     "url": "https://www.facebook.com/marketplace/item/1490301543292414/",
     "source": "Facebook Marketplace",
@@ -2776,6 +2831,7 @@ const DEALS = [
   },
   {
     "id": "fb-1142235478557642",
+    "added": "2026-12-03",
     "title": "Lego Blocks - 8 Vintage Sets (1973–76)",
     "url": "https://www.facebook.com/marketplace/item/1142235478557642/",
     "source": "Facebook Marketplace",
@@ -2828,6 +2884,7 @@ const DEALS = [
   },
   {
     "id": "fb-1482779373817524",
+    "added": "2026-12-03",
     "title": "Large Lego bundle (Minecraft set + bins + mixed bricks)",
     "url": "https://www.facebook.com/marketplace/item/1482779373817524/",
     "source": "Facebook Marketplace",
@@ -2880,6 +2937,7 @@ const DEALS = [
   },
   {
     "id": "fb-1525317082427343",
+    "added": "2026-12-03",
     "title": "Lego Star Wars clone troopers, 247 minifigures (new)",
     "url": "https://www.facebook.com/marketplace/item/1525317082427343/",
     "source": "Facebook Marketplace",
@@ -2916,6 +2974,7 @@ const DEALS = [
   },
   {
     "id": "fb-5269868006572783",
+    "added": "2026-12-03",
     "title": "LEGO Bionicle Bulk Lot Figures and Parts",
     "url": "https://www.facebook.com/marketplace/item/5269868006572783/",
     "source": "Facebook Marketplace",
@@ -2952,6 +3011,7 @@ const DEALS = [
   },
   {
     "id": "fb-1128582923556660",
+    "added": "2026-12-03",
     "title": "Lego Star Wars Darth Revan minifigure (2014 promo)",
     "url": "https://www.facebook.com/marketplace/item/1128582923556660/",
     "source": "Facebook Marketplace",
@@ -2988,6 +3048,7 @@ const DEALS = [
   },
   {
     "id": "fb-1488664043242934",
+    "added": "2026-12-01",
     "title": "LEGO Star Wars lot (60 minifigures + builds)",
     "url": "https://www.facebook.com/marketplace/item/1488664043242934/",
     "source": "Facebook Marketplace",
@@ -3050,6 +3111,7 @@ const DEALS = [
   },
   {
     "id": "fb-3662671487231812",
+    "added": "2026-12-01",
     "title": "Legos (2 new sets: Creator Exotic Peacock + Disney 101 Dalmatians)",
     "url": "https://www.facebook.com/marketplace/item/3662671487231812/",
     "source": "Facebook Marketplace",
@@ -3095,6 +3157,7 @@ const DEALS = [
   },
   {
     "id": "fb-1174710121664285",
+    "added": "2026-12-01",
     "title": "LEGO Minifigures (DC exclusives, priced individually)",
     "url": "https://www.facebook.com/marketplace/item/1174710121664285/",
     "source": "Facebook Marketplace",
@@ -3174,6 +3237,7 @@ const DEALS = [
   },
   {
     "id": "fb-1178018444729094",
+    "added": "2026-12-01",
     "title": "Legos - Assorted Building Blocks and Craft Supplies",
     "url": "https://www.facebook.com/marketplace/item/1178018444729094/",
     "source": "Facebook Marketplace",
@@ -3218,6 +3282,7 @@ const DEALS = [
   },
   {
     "id": "fb-1462487775420939",
+    "added": "2026-12-01",
     "title": "Lot of two LEGO Star Wars minifigures: Even Piell (sw0392)",
     "url": "https://www.facebook.com/marketplace/item/1462487775420939/",
     "source": "Facebook Marketplace",
@@ -3253,6 +3318,7 @@ const DEALS = [
   },
   {
     "id": "fb-1080155455081259",
+    "added": "2026-12-01",
     "title": "LEGO Star Wars 75051 Jedi Scout Fighter, complete with box and instructions",
     "url": "https://www.facebook.com/marketplace/item/1080155455081259/",
     "source": "Facebook Marketplace",
@@ -3289,6 +3355,7 @@ const DEALS = [
   },
   {
     "id": "fb-1843006977033383",
+    "added": "2026-12-01",
     "title": "LEGO Collection (Harry Potter, Ninjago, Star Wars, Ideas sets) + $700 in LEGO gift cards",
     "url": "https://www.facebook.com/marketplace/item/1843006977033383/",
     "source": "Facebook Marketplace",
@@ -3333,6 +3400,7 @@ const DEALS = [
   },
   {
     "id": "fb-2405495080305274",
+    "added": "2026-12-01",
     "title": "LEGO 10185 Green Grocer (previously built, complete, with box and instructions)",
     "url": "https://www.facebook.com/marketplace/item/2405495080305274/",
     "source": "Facebook Marketplace",
@@ -3369,6 +3437,7 @@ const DEALS = [
   },
   {
     "id": "fb-2144104293163700",
+    "added": "2026-12-01",
     "title": "LEGOs (26 gallon bin)",
     "url": "https://www.facebook.com/marketplace/item/2144104293163700/",
     "source": "Facebook Marketplace",
@@ -3397,6 +3466,7 @@ const DEALS = [
   },
   {
     "id": "fb-1129906913192964",
+    "added": "2026-11-30",
     "title": "Bulk LEGO Bricks and Pieces (one big tub)",
     "url": "https://www.facebook.com/marketplace/item/1129906913192964/",
     "source": "Facebook Marketplace",
@@ -3433,6 +3503,7 @@ const DEALS = [
   },
   {
     "id": "fb-1462553872710315",
+    "added": "2026-11-30",
     "title": "LEGO Harry Potter 76391 Hogwarts Icons Collectors' Edition (opened box, bags sealed)",
     "url": "https://www.facebook.com/marketplace/item/1462553872710315/",
     "source": "Facebook Marketplace",
@@ -3469,6 +3540,7 @@ const DEALS = [
   },
   {
     "id": "fb-1150601007553612",
+    "added": "2026-11-30",
     "title": "LEGO Ideas 21348 Dungeons & Dragons: Red Dragon's Tale + complete D&D minifig series (all sealed)",
     "url": "https://www.facebook.com/marketplace/item/1150601007553612/",
     "source": "Facebook Marketplace",
@@ -3513,6 +3585,7 @@ const DEALS = [
   },
   {
     "id": "eb-128223495445",
+    "added": "2026-11-30",
     "title": "Vintage 1970s LEGO 190 Basic Building Set box with 800–875 mixed pieces",
     "url": "https://www.ebay.com/itm/128223495445",
     "source": "eBay (local pickup)",
@@ -3557,6 +3630,7 @@ const DEALS = [
   },
   {
     "id": "eb-276831891537",
+    "added": "2026-11-30",
     "title": "LEGO Star Wars 75001 Republic Troopers vs. Sith Troopers + 30058 STAP polybag (both sealed)",
     "url": "https://www.ebay.com/itm/276831891537",
     "source": "eBay (local pickup)",
@@ -3601,6 +3675,7 @@ const DEALS = [
   },
   {
     "id": "fb-1850163152866299",
+    "added": "2026-11-29",
     "title": "Lego table and bin of legos",
     "url": "https://www.facebook.com/marketplace/item/1850163152866299/",
     "source": "Facebook Marketplace",
@@ -3659,6 +3734,7 @@ const DEALS = [
   },
   {
     "id": "fb-2320351148786030",
+    "added": "2026-11-29",
     "title": "Ninjago dragons rising legos (71854 Cole's Mission Mech, sealed)",
     "url": "https://www.facebook.com/marketplace/item/2320351148786030/",
     "source": "Facebook Marketplace",
@@ -3695,6 +3771,7 @@ const DEALS = [
   },
   {
     "id": "fb-1151664724507716",
+    "added": "2026-11-29",
     "title": "Bulk lego (9.7 lb, 2010s)",
     "url": "https://www.facebook.com/marketplace/item/1151664724507716/",
     "source": "Facebook Marketplace",
@@ -3731,6 +3808,7 @@ const DEALS = [
   },
   {
     "id": "fb-1504451161626066",
+    "added": "2026-11-29",
     "title": "Massive lego lot (4 bins + sealed Fortnite sets)",
     "url": "https://www.facebook.com/marketplace/item/1504451161626066/",
     "source": "Facebook Marketplace",
@@ -3823,6 +3901,7 @@ const DEALS = [
   },
   {
     "id": "eb-397014820327",
+    "added": "2026-11-28",
     "title": "Massive LEGO lot: built adult sets (Fender, Grogu, Razor Crest, BrickHeadz...)",
     "url": "https://www.ebay.com/itm/397014820327",
     "source": "eBay (local pickup)",
@@ -3928,6 +4007,7 @@ const DEALS = [
   },
   {
     "id": "eb-397017525208",
+    "added": "2026-11-28",
     "title": "5 sealed sets: 75325 N-1 Starfighter, 21340 Space Age, 10314 Dried Flowers, 40622, 76914",
     "url": "https://www.ebay.com/itm/397017525208",
     "source": "eBay (local pickup)",
@@ -3992,6 +4072,7 @@ const DEALS = [
   },
   {
     "id": "fb-2015859002382005",
+    "added": "2026-11-28",
     "title": "LEGO 75951 Grindelwald's Escape + 75200 Ahch-To Island Training, sealed",
     "url": "https://www.facebook.com/marketplace/item/2015859002382005/",
     "source": "Facebook Marketplace",
@@ -4036,6 +4117,7 @@ const DEALS = [
   },
   {
     "id": "fb-2593609957693584",
+    "added": "2026-11-28",
     "title": "\"Huge LEGO collection\" bundle: one bin and four bags",
     "url": "https://www.facebook.com/marketplace/item/2593609957693584/",
     "source": "Facebook Marketplace",
@@ -4072,6 +4154,7 @@ const DEALS = [
   },
   {
     "id": "eb-168587033397",
+    "added": "2026-11-28",
     "title": "1 lb 8 oz of minifig weapons and accessories, organised",
     "url": "https://www.ebay.com/itm/168587033397",
     "source": "eBay (local pickup)",
@@ -4107,6 +4190,7 @@ const DEALS = [
   },
   {
     "id": "eb-158084236655",
+    "added": "2026-11-28",
     "title": "1 lb 7 oz of minifig weapons and accessories (loose tub)",
     "url": "https://www.ebay.com/itm/158084236655",
     "source": "eBay (local pickup)",
@@ -4142,6 +4226,7 @@ const DEALS = [
   },
   {
     "id": "eb-267766065861",
+    "added": "2026-11-28",
     "title": "8 lb bulk LEGO bricks, mixed colours",
     "url": "https://www.ebay.com/itm/267766065861",
     "source": "eBay (local pickup)",
@@ -4177,6 +4262,7 @@ const DEALS = [
   },
   {
     "id": "eb-235932874273",
+    "added": "2026-11-28",
     "title": "2 lb of LEGO wheels, rims and tyres",
     "url": "https://www.ebay.com/itm/235932874273",
     "source": "eBay (local pickup)",
@@ -4212,6 +4298,7 @@ const DEALS = [
   },
   {
     "id": "eb-137919164574",
+    "added": "2026-11-28",
     "title": "24 LEGO and LEGO-inspired minifigures with accessories",
     "url": "https://www.ebay.com/itm/137919164574",
     "source": "eBay (local pickup)",
@@ -4262,6 +4349,7 @@ const DEALS = [
   },
   {
     "id": "eb-137753821794",
+    "added": "2026-11-28",
     "title": "10 LEGO Harry Potter instruction booklets (76422, 75955, 75957...)",
     "url": "https://www.ebay.com/itm/137753821794",
     "source": "eBay (local pickup)",
@@ -4297,6 +4385,7 @@ const DEALS = [
   },
   {
     "id": "eb-327472960934",
+    "added": "2026-11-27",
     "title": "Bionicle Phantoka (2008) lot of 12",
     "url": "https://www.ebay.com/itm/327472960934",
     "source": "eBay (local pickup)",
@@ -4350,6 +4439,7 @@ const DEALS = [
   },
   {
     "id": "eb-800397491174",
+    "added": "2026-11-27",
     "title": "11 organized LEGO bins + bases (Friends, Disney, Star Wars pieces)",
     "url": "https://www.ebay.com/itm/800397491174",
     "source": "eBay (local pickup)",
@@ -4402,6 +4492,7 @@ const DEALS = [
   },
   {
     "id": "eb-840046394021",
+    "added": "2026-11-27",
     "title": "Lot of 5 Ninjago sets, missing pieces",
     "url": "https://www.ebay.com/itm/840046394021",
     "source": "eBay (local pickup)",
@@ -4470,6 +4561,7 @@ const DEALS = [
   },
   {
     "id": "eb-335833957800",
+    "added": "2026-11-27",
     "title": "Giant box of 13.5 lb assorted LEGO",
     "url": "https://www.ebay.com/itm/335833957800",
     "source": "eBay (local pickup)",
@@ -4506,6 +4598,7 @@ const DEALS = [
   },
   {
     "id": "eb-128204721579",
+    "added": "2026-11-27",
     "title": "Vintage LEGO set 190 box with about 850 mixed pieces",
     "url": "https://www.ebay.com/itm/128204721579",
     "source": "eBay (local pickup)",
@@ -4551,6 +4644,7 @@ const DEALS = [
   },
   {
     "id": "eb-407063992949",
+    "added": "2026-11-27",
     "title": "Mixed LEGO lot, pre-sorted bags, large yellow storage case",
     "url": "https://www.ebay.com/itm/407063992949",
     "source": "eBay (local pickup)",
@@ -4595,6 +4689,7 @@ const DEALS = [
   },
   {
     "id": "eb-206368239386",
+    "added": "2026-11-27",
     "title": "Ninjago minifigures villain lot of 14",
     "url": "https://www.ebay.com/itm/206368239386",
     "source": "eBay (local pickup)",
@@ -4631,6 +4726,7 @@ const DEALS = [
   },
   {
     "id": "eb-137872334069",
+    "added": "2026-11-27",
     "title": "Harry Potter LEGO sets: 11 built sets + collectible minifigures",
     "url": "https://www.ebay.com/itm/137872334069",
     "source": "eBay (local pickup)",
@@ -4715,6 +4811,7 @@ const DEALS = [
   },
   {
     "id": "eb-235575152918",
+    "added": "2026-11-27",
     "title": "Pink LEGO storage box, large, with LEGO",
     "url": "https://www.ebay.com/itm/235575152918",
     "source": "eBay (local pickup)",
@@ -4767,6 +4864,7 @@ const DEALS = [
   },
   {
     "id": "fb-1151358924197052",
+    "added": "2026-11-27",
     "title": "LEGO Minecraft The Red Barn 21187, sealed",
     "url": "https://www.facebook.com/marketplace/item/1151358924197052/",
     "source": "Facebook Marketplace",
@@ -4805,6 +4903,7 @@ const DEALS = [
   },
   {
     "id": "fb-1160829076812148",
+    "added": "2026-11-27",
     "title": "Huge LEGO collection: 60-drawer storage + LEGO table (West Orange, NJ)",
     "url": "https://www.facebook.com/marketplace/item/1160829076812148/",
     "source": "Facebook Marketplace",
@@ -4857,6 +4956,7 @@ const DEALS = [
   },
   {
     "id": "cl-4jjnaZug98c21wRqnvbgnd",
+    "added": "2026-11-27",
     "title": "LEGO Collection: 18 sealed sets from an ex-LEGO employee (priced individually, $2,400 for all)",
     "url": "https://www.craigslist.org/view/d/fairfield-lego-collection/4jjnaZug98c21wRqnvbgnd",
     "source": "Craigslist",
@@ -4965,6 +5065,7 @@ const DEALS = [
   },
   {
     "id": "cl-jzrSvqZPQzd7HTkwaMyWxP",
+    "added": "2026-11-27",
     "title": "legos legos legos: 65 lb in two bins + bin of instruction books",
     "url": "https://www.craigslist.org/view/d/trumbull-legos-legos-legos/jzrSvqZPQzd7HTkwaMyWxP",
     "source": "Craigslist",
@@ -5027,6 +5128,7 @@ const DEALS = [
   },
   {
     "id": "cl-2sLDGQ5XTEzqcKsnLWEMCi",
+    "added": "2026-11-27",
     "title": "LEGO Star Trek Enterprise (10356) with shuttle, new in box",
     "url": "https://www.craigslist.org/view/d/danbury-lego-star-trek-enterprise-with/2sLDGQ5XTEzqcKsnLWEMCi",
     "source": "Craigslist",
@@ -5071,6 +5173,7 @@ const DEALS = [
   },
   {
     "id": "cl-3qhLUR5mdpa6PXsHa574vx",
+    "added": "2026-11-27",
     "title": "LEGO Star Trek Enterprise (10356), brand new in box",
     "url": "https://www.craigslist.org/view/d/danbury-lego-star-trek-enterprise/3qhLUR5mdpa6PXsHa574vx",
     "source": "Craigslist",
@@ -5107,6 +5210,7 @@ const DEALS = [
   },
   {
     "id": "cl-8TpHy97Ki2v1HS6rxM2AEP",
+    "added": "2026-11-27",
     "title": "LEGO VW T1 Camper Van 10220, sealed",
     "url": "https://www.craigslist.org/view/d/shelton-lego-vw-t1-camper-van/8TpHy97Ki2v1HS6rxM2AEP",
     "source": "Craigslist",
@@ -5143,6 +5247,7 @@ const DEALS = [
   },
   {
     "id": "fb-2224595054842399",
+    "added": "2026-11-27",
     "title": "LEGO Star Wars UCS Razor Crest (75331), sealed",
     "url": "https://www.facebook.com/marketplace/item/2224595054842399/",
     "source": "Facebook Marketplace",
@@ -5179,6 +5284,7 @@ const DEALS = [
   },
   {
     "id": "fb-1016006084877127",
+    "added": "2026-11-27",
     "title": "Sealed Lord of the Rings 9473 Mines of Moria + 9471 Uruk-hai Army",
     "url": "https://www.facebook.com/marketplace/item/1016006084877127/",
     "source": "Facebook Marketplace",
@@ -5223,6 +5329,7 @@ const DEALS = [
   },
   {
     "id": "fb-2422511871616077",
+    "added": "2026-11-27",
     "title": "Star Wars LEGO lot: 6 sealed sets + free Speed Champions F1",
     "url": "https://www.facebook.com/marketplace/item/2422511871616077/",
     "source": "Facebook Marketplace",
@@ -5307,6 +5414,7 @@ const DEALS = [
   },
   {
     "id": "fb-3516760208503761",
+    "added": "2026-11-27",
     "title": "Legos (bins of mixed, mostly taken-apart sets)",
     "url": "https://www.facebook.com/marketplace/item/3516760208503761/",
     "source": "Facebook Marketplace",
@@ -5359,6 +5467,7 @@ const DEALS = [
   },
   {
     "id": "fb-1149231631189407",
+    "added": "2026-11-27",
     "title": "Yoda 2002 LEGO set #7194 (UCS), built",
     "url": "https://www.facebook.com/marketplace/item/1149231631189407/",
     "source": "Facebook Marketplace",
@@ -5395,6 +5504,7 @@ const DEALS = [
   },
   {
     "id": "fb-1674330497766731",
+    "added": "2026-11-27",
     "title": "LEGO Wild West Limited Edition Gift Pack 6755 6712 6716 (vintage, used, incomplete)",
     "url": "https://www.facebook.com/marketplace/item/1674330497766731/",
     "source": "Facebook Marketplace",
@@ -5447,6 +5557,7 @@ const DEALS = [
   },
   {
     "id": "fb-1453984126801667",
+    "added": "2026-11-27",
     "title": "Family Reunion Celebration 80113, retired, factory sealed",
     "url": "https://www.facebook.com/marketplace/item/1453984126801667/",
     "source": "Facebook Marketplace",
@@ -5483,6 +5594,7 @@ const DEALS = [
   },
   {
     "id": "fb-3052919625043692",
+    "added": "2026-11-27",
     "title": "LEGO Harry Potter Hogwarts Chamber of Secrets 76389, sealed",
     "url": "https://www.facebook.com/marketplace/item/3052919625043692/",
     "source": "Facebook Marketplace",
@@ -5523,6 +5635,7 @@ const DEALS = [
   },
   {
     "id": "fb-931748613239213",
+    "added": "2026-11-27",
     "title": "LEGO Dinosaur, James Bond, Pokemon",
     "url": "https://www.facebook.com/marketplace/item/931748613239213/",
     "source": "Facebook Marketplace",
@@ -5575,6 +5688,7 @@ const DEALS = [
   },
   {
     id: "fb-1176325258141815",
+    added: "2026-11-27",
     title: "Lego Friends",
     url: "https://www.facebook.com/marketplace/item/1176325258141815/",
     source: "Facebook Marketplace",
@@ -5605,6 +5719,7 @@ const DEALS = [
   },
   {
     id: "fb-1921751735862942",
+    added: "2026-11-27",
     title: "Lego Boost Creative Toolbox #17101",
     url: "https://www.facebook.com/marketplace/item/1921751735862942/",
     source: "Facebook Marketplace",
@@ -5627,6 +5742,7 @@ const DEALS = [
   },
   {
     id: "fb-2036447427048284",
+    added: "2026-11-27",
     title: "LEGO Spider-Man Far From Home Molten Man Battle 76128",
     url: "https://www.facebook.com/marketplace/item/2036447427048284/",
     source: "Facebook Marketplace",
@@ -5650,6 +5766,7 @@ const DEALS = [
   },
   {
     id: "fb-1366000582177152",
+    added: "2026-11-27",
     title: "Mixed LEGO Bricks and Pieces",
     url: "https://www.facebook.com/marketplace/item/1366000582177152/",
     source: "Facebook Marketplace",
@@ -5672,6 +5789,7 @@ const DEALS = [
   },
   {
     id: "fb-2999239850455751",
+    added: "2026-11-27",
     title: "3 retired LEGO sets: Dobby, Bowser's Muscle Car, & Nutcracker, plus more!",
     url: "https://www.facebook.com/marketplace/item/2999239850455751/",
     source: "Facebook Marketplace",
@@ -5699,6 +5817,7 @@ const DEALS = [
   },
   {
     id: "fb-1826825091897109",
+    added: "2026-11-27",
     title: "LEGO Monster Fighters 9468 Vampyre Castle - PARTIAL - Bags 4 5 6 7 Sealed + Box + Manual 2",
     url: "https://www.facebook.com/marketplace/item/1826825091897109/",
     source: "Facebook Marketplace",
@@ -5721,6 +5840,7 @@ const DEALS = [
   },
   {
     id: "fb-1783141066092548",
+    added: "2026-11-27",
     title: "Bulk bin Legos",
     url: "https://www.facebook.com/marketplace/item/1783141066092548/",
     source: "Facebook Marketplace",
@@ -5744,6 +5864,7 @@ const DEALS = [
   },
   {
     id: "fb-1583135616981823",
+    added: "2026-11-27",
     title: "Lego Mech",
     url: "https://www.facebook.com/marketplace/item/1583135616981823/",
     source: "Facebook Marketplace",
@@ -5767,6 +5888,7 @@ const DEALS = [
   },
   {
     id: "fb-2581007512325511",
+    added: "2026-11-26",
     title: "Lego set and minifigure lot",
     url: "https://www.facebook.com/marketplace/item/2581007512325511/",
     source: "Facebook Marketplace",
@@ -5874,6 +5996,7 @@ const DEALS = [
   ,
   {
     id: "fb-1919554739484319",
+    added: "2026-11-26",
     title: "50+ pounds Legos 100+ mini figs",
     url: "https://www.facebook.com/marketplace/item/1919554739484319/",
     source: "Facebook Marketplace",
@@ -5888,6 +6011,7 @@ const DEALS = [
   },
   {
     id: "fb-city-lot-2026-11-26",
+    added: "2026-11-26",
     title: "City and Jurassic World bins with instructions",
     url: "",
     source: "Facebook Marketplace",
@@ -5902,6 +6026,7 @@ const DEALS = [
   },
   {
     id: "fb-1706211831126705",
+    added: "2026-11-28",
     title: "Large Bulk LEGO Lot – City Pieces, Vehicles, Bricks & Partial Builds",
     url: "https://www.facebook.com/marketplace/item/1706211831126705/",
     source: "Facebook Marketplace",
@@ -5924,6 +6049,7 @@ const DEALS = [
   },
   {
     id: "fb-1916936262808841",
+    added: "2026-11-29",
     title: "Large LEGO Bulk Lot",
     url: "https://www.facebook.com/marketplace/item/1916936262808841/",
     source: "Facebook Marketplace",
@@ -5942,6 +6068,7 @@ const DEALS = [
   },
   {
     id: "fb-2102530810453822",
+    added: "2026-11-29",
     title: "Large Bulk LEGO Collection with Baseplates",
     url: "https://www.facebook.com/marketplace/item/2102530810453822/",
     source: "Facebook Marketplace",
@@ -5957,6 +6084,7 @@ const DEALS = [
   },
   {
     id: "fb-2026-11-25",
+    added: "2026-11-25",
     title: "November 25th Facebook Marketplace purchase",
     url: "",
     source: "Facebook Marketplace",

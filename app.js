@@ -2126,6 +2126,12 @@
     saveDealStatus(form.closest('.dl-actions'), 'Passed', form.reason.value.trim());
   });
 
+  // When the listing first went onto Possible Buys, plus the last check if that was later.
+  const addedTxt = d => {
+    const add = d.added || d.checked;
+    const out = add ? `<span class="dl-added">📌 added ${fmtDay(parseDay(add))}</span>` : '';
+    return d.checked && d.checked !== add ? `${out} &middot; checked ${fmtDay(parseDay(d.checked))}` : out;
+  };
   const milesTxt = d => typeof d.miles === 'number' ? ` &middot; <span class="dl-miles">📍 ~${d.miles} mi from Newtown</span>` : '';
   const autoPassPct = typeof AUTO_PASS_PCT === 'number' ? AUTO_PASS_PCT : 85;
   const dealPct = d => d.estimate && d.asking ? Math.round(d.asking / ((d.estimate.low + d.estimate.high) / 2) * 100) : null;
@@ -2220,7 +2226,7 @@
       return `<article class="dl-card">
         <div class="dl-head">
           <div>
-            <div class="dl-source">${esc(d.source)} &middot; ${esc(d.location)}${milesTxt(d)} &middot; checked ${fmtDay(parseDay(d.checked))}</div>
+            <div class="dl-source">${esc(d.source)} &middot; ${esc(d.location)}${milesTxt(d)} &middot; ${addedTxt(d)}</div>
             <h3>${esc(d.title)}</h3>
             <div class="dl-sub">${esc(d.condition)} &middot; ${esc(d.listed)}</div>
           </div>
@@ -2268,7 +2274,7 @@
           <div class="dl-passed-by">${d.passedBy === 'auto'
             ? `<span class="dl-pill dl-pill-auto">🤖 Passed automatically</span>${dealPct(d) != null ? ` asking was ~${dealPct(d)}% of value` : ''}`
             : '<span class="dl-pill dl-pill-alex">👤 Passed by Alex</span>'}</div>
-          <div class="dl-source">${esc(d.source)}${d.location ? ' &middot; ' + esc(d.location) : ''}${milesTxt(d)} &middot; looked at ${fmtDay(parseDay(d.checked))}${d.estimate ? ` &middot; worth about ${fmt(d.estimate.low)}–${fmt(d.estimate.high)}` : ''}</div>
+          <div class="dl-source">${esc(d.source)}${d.location ? ' &middot; ' + esc(d.location) : ''}${milesTxt(d)} &middot; ${addedTxt(d)}${d.status === 'Passed' && d.statusChanged ? ` &middot; passed ${fmtDay(parseDay(d.statusChanged))}` : ''}${d.estimate ? ` &middot; worth about ${fmt(d.estimate.low)}–${fmt(d.estimate.high)}` : ''}</div>
           <p>${esc(d.passReason || d.summary || '')}</p>
           ${d.url ? `<a class="dl-link" href="${esc(d.url)}" target="_blank" rel="noopener">Open listing ↗</a>` : ''}
           ${dealActions(d)}
@@ -2288,7 +2294,7 @@
             <h3>${esc(d.title)}</h3>
             <div class="dl-price">${fmt(d.asking)}</div>
           </div>
-          <div class="dl-source">${esc(d.source || 'Facebook Marketplace')}${d.location ? ' &middot; ' + esc(d.location) : ''}${milesTxt(d)}${d.listed ? ' &middot; ' + esc(d.listed) : ''} &middot; found ${fmtDay(parseDay(d.checked))}</div>
+          <div class="dl-source">${esc(d.source || 'Facebook Marketplace')}${d.location ? ' &middot; ' + esc(d.location) : ''}${milesTxt(d)}${d.listed ? ' &middot; ' + esc(d.listed) : ''} &middot; ${addedTxt(d)}</div>
           <div class="dl-new-verdict"><span class="dl-pill dl-pill-${v.toLowerCase().replace(/[^a-z]/g, '')}">${esc(v)}</span>
             ${d.estimate ? `worth about <b>${fmt(d.estimate.low)}–${fmt(d.estimate.high)}</b>${pct != null ? ` &middot; asking is ~${pct}% of value` : ''}` : ''}
             ${d.offer ? ` &middot; offer about <b>${fmt(d.offer)}</b>` : ''}</div>
