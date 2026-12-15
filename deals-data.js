@@ -1743,7 +1743,10 @@ const DEALS = [
     "listed": "Listed 17 hours ago",
     "asking": 80,
     "checked": "2026-12-06",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Not available anymore.",
     "photos": [
       {
         "src": "01.jpg",
