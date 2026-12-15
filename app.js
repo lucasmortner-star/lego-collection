@@ -2077,13 +2077,17 @@
     if (!btns.length) return '';
     return `<div class="dl-actions" data-id="${d.id}">
       ${btns.map(([st, label]) => `<button type="button" class="dl-act dl-act-${st.toLowerCase()}" data-status="${st}">${label}</button>`).join('')}
+      ${btns.some(([st]) => st === 'Passed') ? `<form class="dl-act-form" hidden>
+        <input type="text" name="reason" maxlength="600" placeholder="Why pass? (optional, e.g. too far, mostly Friends)" aria-label="Why are you passing? Optional">
+        <button type="submit" class="dl-act dl-act-passed">Pass</button>
+        <button type="button" class="dl-act dl-act-cancel">Cancel</button>
+      </form>` : ''}
       <div class="dl-act-msg"></div>
     </div>`;
   }
-  async function saveDealStatus(box, status) {
+  async function saveDealStatus(box, status, reason = '') {
     const id = box.dataset.id;
     const msg = box.querySelector('.dl-act-msg');
-    const reason = '';
     msg.textContent = 'Saving…';
     box.querySelectorAll('button').forEach(b => b.disabled = true);
     try {
@@ -2106,10 +2110,20 @@
   }
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('.dl-actions button');
-    if (!b) return;
+    if (!b || b.type === 'submit') return;
     const box = b.closest('.dl-actions');
+    const form = box.querySelector('.dl-act-form');
+    // Pass opens a box for an optional note first; Cancel closes it.
+    if (b.classList.contains('dl-act-cancel')) { form.hidden = true; return; }
     const st = b.dataset.status;
+    if (st === 'Passed' && form && form.hidden) { form.hidden = false; form.reason.focus(); return; }
     saveDealStatus(box, st);
+  });
+  document.addEventListener('submit', e => {
+    const form = e.target.closest && e.target.closest('.dl-actions .dl-act-form');
+    if (!form) return;
+    e.preventDefault();
+    saveDealStatus(form.closest('.dl-actions'), 'Passed', form.reason.value.trim());
   });
 
   const milesTxt = d => typeof d.miles === 'number' ? ` &middot; <span class="dl-miles">📍 ~${d.miles} mi from Newtown</span>` : '';
@@ -2140,7 +2154,7 @@
     const deals = (typeof DEALS !== 'undefined' ? DEALS : []).map(d => {
       const o = ovr[d.id];
       if (!o || o.status === d.status || Date.now() - o.at > DAY) return d;
-      return Object.assign({}, d, { status: o.status, passedBy: o.status === 'Passed' ? 'Alex' : d.passedBy, passReason: o.status === 'Passed' ? (o.reason || d.passReason || 'Passed from the New finds tab.') : d.passReason });
+      return Object.assign({}, d, { status: o.status, passedBy: o.status === 'Passed' ? 'Alex' : d.passedBy, passReason: o.status === 'Passed' ? (o.reason || 'Passed from the Possible Buys page.') : d.passReason });
     }).map(d => {
       if (d.status !== 'New') return d;
       const pctOf = dealPct(d);
