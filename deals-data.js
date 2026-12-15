@@ -1584,7 +1584,10 @@ const DEALS = [
     "listed": "Listed 15 hours ago",
     "asking": 25,
     "checked": "2026-12-08",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Not available anymore.",
     "photos": [
       { "src": "01.jpg", "caption": "Seven zip bags of sets with instructions: City Town Center, fire chief truck, police patrol boat, Avengers Iron Man mech, Speed Champions and more" }
     ],
