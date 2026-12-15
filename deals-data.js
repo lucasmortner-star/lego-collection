@@ -430,7 +430,10 @@ const DEALS = [
     "listed": "Listed 8 hours ago",
     "asking": 99,
     "checked": "2026-12-13",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Just not interested in this lot.",
     "photos": [
       {
         "src": "01.jpg",
