@@ -742,7 +742,10 @@ const DEALS = [
     "listed": "Listed 15 hours ago",
     "asking": 85,
     "checked": "2026-12-12",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-15",
+    "passedBy": "Alex",
+    "passReason": "Looks like all minifigs have been taken out.",
     "photos": [
       {
         "src": "01.jpg",
