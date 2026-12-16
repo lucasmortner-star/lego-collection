@@ -499,7 +499,10 @@ const DEALS = [
     "listed": "In stock",
     "asking": 150,
     "checked": "2026-12-14",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-16",
+    "passedBy": "Alex",
+    "passReason": "I messaged them on this, but a day or two later, they responded saying it was no longer available.",
     "photos": [
       {
         "src": "01.jpg",
