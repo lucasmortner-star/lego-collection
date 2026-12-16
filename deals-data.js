@@ -15,6 +15,271 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1788789895544369",
+    "added": "2026-12-16",
+    "title": "Mario Lego sets (5 Super Mario sets in one box, incl. 71360 starter course)",
+    "url": "https://www.facebook.com/marketplace/item/1788789895544369/",
+    "source": "Facebook Marketplace",
+    "location": "Weston, CT",
+    "miles": 17,
+    "listed": "Listed 2 days ago",
+    "asking": 25,
+    "checked": "2026-12-16",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Instruction books: 71360 Adventures with Mario starter course (quick-start guide), 71364 Whomp's Lava Trouble, 71377 King Boo and the Haunted Yard, 71365 Piranha Plant Power Slide and Mario's House & Yoshi (probably 71367)"
+      }
+    ],
+    "estimate": {
+      "low": 35,
+      "high": 60
+    },
+    "verdict": "Deal",
+    "offer": 20,
+    "summary": "Five LEGO Super Mario sets sold together in one box, \"barely used\", $25 or best offer. The only photo shows the instruction books, which include the 71360 starter course, so the interactive Mario figure (the most valuable piece) should be there. Complete, the five sets sell for about $68 used on BrickLink, but the bricks aren't shown, so completeness is a guess. Even discounted, $25 is about half the value. Not one of our main themes, but Mario resells fine and it's only 17 miles away. Ask the seller to confirm the Mario figure is included.",
+    "items": [
+      {
+        "what": "71360 Adventures with Mario Starter Course (with interactive Mario figure)",
+        "value": [
+          12,
+          18
+        ],
+        "note": "BrickLink used avg ~$15; book seen, figure not shown"
+      },
+      {
+        "what": "71377 King Boo and the Haunted Yard",
+        "value": [
+          15,
+          24
+        ],
+        "note": "BrickLink used avg ~$24"
+      },
+      {
+        "what": "71364 Whomp's Lava Trouble",
+        "value": [
+          7,
+          11
+        ],
+        "note": "BrickLink used avg ~$11"
+      },
+      {
+        "what": "71365 Piranha Plant Power Slide",
+        "value": [
+          6,
+          10
+        ],
+        "note": "BrickLink used avg ~$10"
+      },
+      {
+        "what": "Mario's House & Yoshi (probably 71367)",
+        "value": [
+          5,
+          8
+        ],
+        "note": "probably; BrickLink used avg ~$8"
+      }
+    ]
+  },
+  {
+    "id": "fb-1435198828403151",
+    "added": "2026-12-16",
+    "title": "LEGO Creator Expert NASA Apollo 11 Lunar Lander 10266 (built, with instructions)",
+    "url": "https://www.facebook.com/marketplace/item/1435198828403151/",
+    "source": "Facebook Marketplace",
+    "location": "Fairfield, CT",
+    "miles": 22,
+    "listed": "Listed 49 minutes ago",
+    "asking": 60,
+    "checked": "2026-12-16",
+    "status": "Passed",
+    "statusChanged": "2026-12-16",
+    "passedBy": "auto",
+    "passReason": "Asking is about 89% of the estimated value. Fair price for a display set that isn't one of our themes.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built Lunar Lander on its display base"
+      }
+    ],
+    "estimate": {
+      "low": 60,
+      "high": 75
+    },
+    "verdict": "Fair",
+    "summary": "Built 10266 Apollo 11 Lunar Lander, used like new, with both astronauts and the instruction book (no box). BrickLink used sales average about $67 over the last 6 months (new about $98). $60 is a fair price but not a deal, and it's a display piece rather than one of our themes.",
+    "items": [
+      {
+        "what": "10266 NASA Apollo 11 Lunar Lander (built, with 2 astronauts and instructions, no box)",
+        "value": [
+          60,
+          75
+        ],
+        "note": "BrickLink used avg ~$67 (23 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-1485667993755132",
+    "added": "2026-12-16",
+    "title": "LEGO City 60337 Express Passenger Train (Powered Up, missing one minifig)",
+    "url": "https://www.facebook.com/marketplace/item/1485667993755132/",
+    "source": "Facebook Marketplace",
+    "location": "Ridgefield, CT",
+    "miles": 17,
+    "listed": "Listed 16 hours ago",
+    "asking": 100,
+    "checked": "2026-12-16",
+    "status": "Passed",
+    "statusChanged": "2026-12-16",
+    "passedBy": "auto",
+    "passReason": "Asking is about 100% of the estimated value. Priced at about full used value, and generic City trains resell poorly.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Train, full oval of track, Powered Up remote and all four instruction books"
+      }
+    ],
+    "estimate": {
+      "low": 85,
+      "high": 115
+    },
+    "verdict": "Fair",
+    "summary": "60337 Express Passenger Train built, with the Powered Up hub, motor and remote, the full oval of track and all instruction books; the seller says one minifigure and a helmet are missing, no box. BrickLink has only 3 used sales (avg ~$73, some probably incomplete); new sells around $140, so complete used is roughly $90-115. $100 is about what it's worth, and generic City trains aren't our usual theme.",
+    "items": [
+      {
+        "what": "60337 Express Passenger Train (built, Powered Up hub, motor and remote, track, instructions; missing 1 minifig)",
+        "value": [
+          85,
+          115
+        ],
+        "note": "BrickLink used avg ~$73 (3 sales), new ~$140"
+      }
+    ]
+  },
+  {
+    "id": "fb-2178415302779244",
+    "added": "2026-12-16",
+    "title": "LEGO Icons Captain Jack Sparrow's Pirate Ship 10365 (new in box)",
+    "url": "https://www.facebook.com/marketplace/item/2178415302779244/",
+    "source": "Facebook Marketplace",
+    "location": "Bridgeport, CT",
+    "miles": 20,
+    "listed": "Listed 10 hours ago",
+    "asking": 279,
+    "checked": "2026-12-16",
+    "status": "Passed",
+    "statusChanged": "2026-12-16",
+    "passedBy": "auto",
+    "passReason": "Asking is about 101% of the estimated value. Sealed current set at about its street price; no discount.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed 10365 box"
+      }
+    ],
+    "estimate": {
+      "low": 250,
+      "high": 300
+    },
+    "verdict": "Fair",
+    "summary": "Sealed 10365 Captain Jack Sparrow's Pirate Ship (2,862 pieces). Retail is $379.99, but it's a current set and the seller's own screenshot shows Amazon effectively selling it for $279.99 with a gift-card offer. Used it would be worth about the asking price, so there's no discount here.",
+    "items": [
+      {
+        "what": "10365 Captain Jack Sparrow's Pirate Ship (new, sealed)",
+        "value": [
+          250,
+          300
+        ],
+        "note": "current set; retail $379.99, often discounted"
+      }
+    ]
+  },
+  {
+    "id": "fb-2436566827117433",
+    "added": "2026-12-16",
+    "title": "LEGO Star Wars 75152 Imperial Assault Hovertank (complete, disassembled, with minifigs)",
+    "url": "https://www.facebook.com/marketplace/item/2436566827117433/",
+    "source": "Facebook Marketplace",
+    "location": "South Salem, NY",
+    "miles": 25,
+    "listed": "Listed 6 hours ago",
+    "asking": 65,
+    "checked": "2026-12-16",
+    "status": "Passed",
+    "statusChanged": "2026-12-16",
+    "passedBy": "auto",
+    "passReason": "Asking is about 137% of the estimated value. Small set priced above what it sells for used.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Parts laid out, and Chirrut Îmwe with 2 Hovertank Pilots"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 55
+    },
+    "verdict": "Pass",
+    "summary": "Retired 2016 Rogue One Imperial Assault Hovertank, taken apart, said to be 100% complete with instructions and all 3 minifigs (Chirrut Îmwe and 2 Hovertank Pilots), no box. It's a small set that sells for roughly $40-55 used, so $65 is above its value.",
+    "items": [
+      {
+        "what": "75152 Imperial Assault Hovertank (disassembled, with 3 minifigs and instructions)",
+        "value": [
+          40,
+          55
+        ],
+        "note": "approximate used value"
+      }
+    ]
+  },
+  {
+    "id": "fb-30692132383707695",
+    "added": "2026-12-16",
+    "title": "Homemade LEGO table with baseplates and storage underneath",
+    "url": "https://www.facebook.com/marketplace/item/30692132383707695/",
+    "source": "Facebook Marketplace",
+    "location": "Sandy Hook, CT",
+    "miles": 2,
+    "listed": "Listed a day ago",
+    "asking": 100,
+    "checked": "2026-12-16",
+    "status": "Passed",
+    "statusChanged": "2026-12-16",
+    "passedBy": "auto",
+    "passReason": "Asking is about 167% of the estimated value. Mostly a homemade table; only the baseplates are included.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Table top covered in green and gray baseplates, with sets on top and bins underneath"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 80
+    },
+    "verdict": "Pass",
+    "summary": "A homemade play table (39 x 40 in, 24.5 in high) with storage underneath; the listing says only the LEGO baseplates on top are included. The photos show City vehicles and builds on top, but they don't seem to be part of the sale. About 8 baseplates plus a table isn't worth $100 to us; only of interest if the sets come with it.",
+    "items": [
+      {
+        "what": "Green and gray baseplates (roughly 8, plus road plates)",
+        "value": [
+          30,
+          55
+        ],
+        "note": "probably; count is a guess from photos"
+      },
+      {
+        "what": "Homemade wooden table",
+        "value": [
+          10,
+          25
+        ]
+      }
+    ]
+  },
+  {
     "id": "fb-1436550254914547",
     "added": "2026-12-15",
     "title": "4 Lego Sets - Likely Missing Pieces = Value $100+",
