@@ -15,6 +15,304 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1164086033086326",
+    "added": "2026-12-17",
+    "url": "https://www.facebook.com/marketplace/item/1164086033086326/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Friends 41101 Heartlake Grand Hotel (built) plus a small car",
+    "location": "Darien, CT",
+    "miles": 32,
+    "listed": "Listed 15 hours ago",
+    "asking": 25,
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built 41101 Heartlake Grand Hotel with its revolving door, rooftop terrace and bunting; small white car on the left"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 70
+    },
+    "verdict": "Deal",
+    "offer": 20,
+    "summary": "A built, retired LEGO Friends 41101 Heartlake Grand Hotel (2015, 1,552 pieces) for $25. BrickLink used copies sold for about $54–73 in the last 6 months, so even if some minifigures or bits are missing it's around half price or less. Not our usual theme, low resale, but it's a big retired set for very little money. Ask whether the minifigures and instructions are included; the seller has several other Friends sets in Darien too.",
+    "items": [
+      {
+        "what": "41101 Heartlake Grand Hotel (built, minifigs not shown)",
+        "value": [
+          45,
+          70
+        ],
+        "note": "BrickLink used avg ~$73 (recent sales ~$54)"
+      },
+      {
+        "what": "Small white Friends car",
+        "value": [
+          0,
+          5
+        ],
+        "note": "probably part of the set"
+      }
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "fb-2169058127047959",
+    "added": "2026-12-17",
+    "url": "https://www.facebook.com/marketplace/item/2169058127047959/",
+    "source": "Facebook Marketplace",
+    "title": "Various LEGO Friends sets: 41323 Snow Resort Chalet, another house and three vehicles",
+    "location": "Darien, CT",
+    "miles": 32,
+    "listed": "Listed 14 hours ago",
+    "asking": 80,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Shelf of built Friends sets: red-roof house, the chalet, turquoise car, black car and a camper van"
+      }
+    ],
+    "estimate": {
+      "low": 50,
+      "high": 80
+    },
+    "verdict": "Pass",
+    "summary": "Two built LEGO Friends houses (one is 41323 Snow Resort Chalet) and three Friends vehicles, with a few figures. 41323 sells for about $22 used on BrickLink and the rest are small sets. Not our usual theme, low resale, and $80 is above what it's worth.",
+    "items": [
+      {
+        "what": "41323 Snow Resort Chalet (built)",
+        "value": [
+          18,
+          25
+        ],
+        "note": "BrickLink used avg ~$22"
+      },
+      {
+        "what": "Second Friends house (red roof)",
+        "value": [
+          15,
+          25
+        ],
+        "note": "can't identify"
+      },
+      {
+        "what": "Three Friends vehicles incl. camper van",
+        "value": [
+          15,
+          30
+        ],
+        "note": "probably"
+      }
+    ],
+    "checked": "2026-12-17",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 123% of the estimated value. Built Friends sets that resell poorly; $80 is more than the parts are worth."
+  },
+  {
+    "id": "fb-1957354662370562",
+    "added": "2026-12-17",
+    "url": "https://www.facebook.com/marketplace/item/1957354662370562/",
+    "source": "Facebook Marketplace",
+    "title": "26 lb bin of LEGO (Star Wars, Marvel, Batman partial sets, no minifigures)",
+    "location": "Norwalk, CT",
+    "miles": 27,
+    "listed": "Listed 17 hours ago",
+    "asking": 200,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Instruction books: 76192 Avengers Endgame Final Battle, 76138 Batman & Riddler, 75269 Duel on Mustafar, 75310 Duel on Mandalore, 75266 Sith Troopers, 75297 Resistance X-wing, 75267 Mandalorian Battle Pack, 76174 Spider-Man Monster Truck, 76173 Ghost Rider vs Carnage and a Minecraft book"
+      }
+    ],
+    "estimate": {
+      "low": 110,
+      "high": 160
+    },
+    "verdict": "Pass",
+    "summary": "About 26 lb of LEGO in a bin and bags, with partial builds and about 15 instruction books, mostly small Star Wars and Marvel sets (76192 Endgame Final Battle is the biggest). The seller says there are no minifigures and no idea about completeness, which takes most of the value out of these small sets. Valued as bulk plus some partial sets, it's worth about $110–160, so $200 is too much.",
+    "items": [
+      {
+        "what": "Bulk bricks and partial builds, ~26 lb",
+        "value": [
+          80,
+          110
+        ],
+        "note": "about $3–4/lb"
+      },
+      {
+        "what": "Partial Star Wars/Marvel sets without minifigs (76192, 75269, 75310, 76138 etc.)",
+        "value": [
+          30,
+          50
+        ],
+        "note": "completeness unknown"
+      },
+      {
+        "what": "Minecraft 21189 pieces",
+        "value": [
+          0,
+          0
+        ],
+        "note": "not counted"
+      }
+    ],
+    "checked": "2026-12-17",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 148% of the estimated value. No minifigures and completeness unknown; bulk value doesn't reach $200."
+  },
+  {
+    "id": "fb-1746392487057087",
+    "added": "2026-12-17",
+    "url": "https://www.facebook.com/marketplace/item/1746392487057087/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Ninjago 70639 Street Race of Snake Jaguar (complete, no box)",
+    "location": "South Salem, NY",
+    "miles": 25,
+    "listed": "Listed 7 hours ago",
+    "asking": 65,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The set taken apart with both instruction books (minifigure photos in the listing are stock images)"
+      }
+    ],
+    "estimate": {
+      "low": 35,
+      "high": 45
+    },
+    "verdict": "Pass",
+    "summary": "Retired 2018 Ninjago set, said to be 100% complete with Zane, Mr. E and both instruction books, no box. BrickLink used copies average about $39 (22 sold in 6 months), so $65 is well above used value.",
+    "items": [
+      {
+        "what": "70639 Street Race of Snake Jaguar (complete with minifigs)",
+        "value": [
+          35,
+          45
+        ],
+        "note": "BrickLink used avg ~$39"
+      }
+    ],
+    "checked": "2026-12-17",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 163% of the estimated value. Priced well above BrickLink used sales for this set."
+  },
+  {
+    "id": "fb-1494763336164109",
+    "added": "2026-12-17",
+    "url": "https://www.facebook.com/marketplace/item/1494763336164109/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Ninjago 70733 Blaster Bike (complete, no box)",
+    "location": "South Salem, NY",
+    "miles": 25,
+    "listed": "Listed 12 hours ago",
+    "asking": 45,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All parts laid out with the 70733 booklet, Cole, Cowler and two Skreemer ghosts"
+      }
+    ],
+    "estimate": {
+      "low": 27,
+      "high": 35
+    },
+    "verdict": "Pass",
+    "summary": "Retired 2015 Ninjago Blaster Bike, complete with Cole, Ghost Warrior Cowler, two ghosts and the instructions, no box. Same seller as the 70639. BrickLink used copies average about $31, so $45 is too high.",
+    "items": [
+      {
+        "what": "70733 Blaster Bike (complete with minifigs)",
+        "value": [
+          27,
+          35
+        ],
+        "note": "BrickLink used avg ~$31"
+      }
+    ],
+    "checked": "2026-12-17",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 145% of the estimated value. Priced well above BrickLink used sales."
+  },
+  {
+    "id": "fb-1973608733804102",
+    "added": "2026-12-17",
+    "url": "https://www.facebook.com/marketplace/item/1973608733804102/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars 75325 The Mandalorian's N-1 Starfighter (sealed)",
+    "location": "Plymouth, CT",
+    "miles": 30,
+    "listed": "Listed 15 hours ago",
+    "asking": 35,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed 75325 box"
+      }
+    ],
+    "estimate": {
+      "low": 30,
+      "high": 42
+    },
+    "verdict": "Fair",
+    "summary": "Sealed 75325 Mandalorian N-1 Starfighter with Mando, Grogu, Peli Motto and R5 droid. It sells for about $40 new and $26 used on BrickLink (lots sold), so $35 is roughly market price, not a deal.",
+    "items": [
+      {
+        "what": "75325 N-1 Starfighter (sealed)",
+        "value": [
+          30,
+          42
+        ],
+        "note": "BrickLink new avg ~$40, used ~$26"
+      }
+    ],
+    "checked": "2026-12-17",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 97% of the estimated value. About market price for this set."
+  },
+  {
+    "id": "fb-1629673669195906",
+    "added": "2026-12-17",
+    "url": "https://www.facebook.com/marketplace/item/1629673669195906/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter 76451 Privet Drive: Aunt Marge's Visit (sealed)",
+    "location": "Norwalk, CT",
+    "miles": 27,
+    "listed": "Listed 23 hours ago",
+    "asking": 57,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed 76451 box"
+      }
+    ],
+    "estimate": {
+      "low": 53,
+      "high": 69
+    },
+    "verdict": "Fair",
+    "summary": "Sealed Harry Potter 76451 Privet Drive with Harry, the four Dursleys, Hedwig and Ripper. BrickLink sales average about $69 new and $53 used, so $57 is fair but not a deal for us.",
+    "items": [
+      {
+        "what": "76451 Privet Drive: Aunt Marge's Visit (sealed)",
+        "value": [
+          53,
+          69
+        ],
+        "note": "BrickLink new avg ~$69, used ~$53"
+      }
+    ],
+    "checked": "2026-12-17",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 93% of the estimated value. Fair price for a sealed set, not far enough under value."
+  },
+  {
     "id": "fb-1788789895544369",
     "added": "2026-12-16",
     "title": "Mario Lego sets (5 Super Mario sets in one box, incl. 71360 starter course)",
