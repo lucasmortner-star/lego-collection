@@ -15,6 +15,319 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1934016977956845",
+    "added": "2026-12-18",
+    "url": "https://www.facebook.com/marketplace/item/1934016977956845/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO 10181 Eiffel Tower (built, with instructions)",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 20 hours ago",
+    "asking": 250,
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built 10181 Eiffel Tower (about 108 cm tall) on its green baseplate"
+      }
+    ],
+    "estimate": {
+      "low": 280,
+      "high": 400
+    },
+    "verdict": "Fair",
+    "offer": 200,
+    "summary": "The 2007 Eiffel Tower (10181, 3,428 pieces), built and listed as complete with its original instructions; the seller notes some ageing on grey tiles. BrickLink used copies sold for about $137–609 in the last 6 months (average ~$341), and used ones listed now start around $187. At $250 it's about 74% of value: fair rather than a steal, but a big retired display set; an offer near $200 would make it a deal.",
+    "items": [
+      {
+        "what": "10181 Eiffel Tower (built, instructions included)",
+        "value": [
+          280,
+          400
+        ],
+        "note": "BrickLink used avg ~$341 (6 months); some greying tiles"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "fb-2087961738499576",
+    "added": "2026-12-18",
+    "url": "https://www.facebook.com/marketplace/item/2087961738499576/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO play table with storage, 365 Things book and a bin of City pieces",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 17 hours ago",
+    "asking": 50,
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "White play table with green baseplates, City road plates and the 365 Things to Do with LEGO Bricks book"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "The tote of loose pieces: mostly City (green-and-white train or ferry hull, white van, wheels, instructions)"
+      }
+    ],
+    "estimate": {
+      "low": 55,
+      "high": 85
+    },
+    "verdict": "Fair",
+    "offer": 40,
+    "summary": "A kid's LEGO table with drawer storage and baseplates, about eight City road plates, the 365 Things to Do with LEGO Bricks book and a tote of loose City pieces (maybe 5–8 lb, including a green-and-white hull and vehicle parts). Not our usual theme, low resale: the value is mostly the road plates, the bulk and the table itself. At $50 it's about 70% of value, fair for Alex; $40 would be a better price if the table is wanted.",
+    "items": [
+      {
+        "what": "Loose City bulk in tote (~5–8 lb)",
+        "value": [
+          20,
+          35
+        ],
+        "note": "estimate from photo"
+      },
+      {
+        "what": "City road plates (about 8) and baseplates",
+        "value": [
+          15,
+          25
+        ],
+        "note": "probably LEGO; table top plates may be third-party"
+      },
+      {
+        "what": "365 Things to Do with LEGO Bricks book",
+        "value": [
+          5,
+          10
+        ]
+      },
+      {
+        "what": "Play table with storage (not LEGO)",
+        "value": [
+          15,
+          15
+        ],
+        "note": "resale value only"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "id": "fb-4868187780082520",
+    "added": "2026-12-18",
+    "url": "https://www.facebook.com/marketplace/item/4868187780082520/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO collection of about 40 sets (Star Wars, Icons, Batman, Ideas)",
+    "location": "Bristol, CT",
+    "miles": 35,
+    "listed": "Listed 15 hours ago",
+    "asking": 2500,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Chopper and 75379 R2-D2 droid builds with their plaques; more sets on the shelves behind"
+      }
+    ],
+    "estimate": {
+      "low": 1900,
+      "high": 2400
+    },
+    "verdict": "Fair",
+    "summary": "An adult collection of about 40 recent sets, some built and some still in boxes: 10302 Optimus Prime, 10300 Back to the Future Time Machine, 75398 C-3PO, 75379 R2-D2, 75376 Tantive IV, 75337 AT-TE, 75357 Ghost & Phantom II, 21338 A-Frame Cabin, 10266 Apollo Lunar Lander and many smaller Star Wars, Batman, Ideas and Icons sets. Added up at used prices it comes to about $1,900–2,400, so $2,500 is at or above value; it also includes a Technic set and four Minecraft micro-worlds that we don't count.",
+    "items": [
+      {
+        "what": "Large display sets (10302, 10300, 75398, 75379, 21338, 10266, 75337, 75357, etc.)",
+        "value": [
+          1200,
+          1500
+        ],
+        "note": "rough BrickLink used values"
+      },
+      {
+        "what": "About 25 smaller Star Wars, Batman, Ideas, Indiana Jones and Icons sets",
+        "value": [
+          700,
+          900
+        ]
+      },
+      {
+        "what": "42204 Technic and 21102/21105/21106/21107 Minecraft micro-worlds",
+        "value": [
+          0,
+          0
+        ],
+        "note": "not counted"
+      }
+    ],
+    "checked": "2026-12-18",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 116% of the estimated value. A nice collection of recent sets, but $2,500 is more than they fetch used, and it's a 35-mile drive."
+  },
+  {
+    "id": "fb-2112687566098831",
+    "added": "2026-12-18",
+    "url": "https://www.facebook.com/marketplace/item/2112687566098831/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO 71043 Hogwarts Castle (built, complete, with display case)",
+    "location": "Wolcott, CT",
+    "miles": 25,
+    "listed": "Listed 15 hours ago",
+    "asking": 350,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built 71043 Hogwarts Castle with the microscale figures, boats and Whomping Willow"
+      }
+    ],
+    "estimate": {
+      "low": 280,
+      "high": 380
+    },
+    "verdict": "Fair",
+    "summary": "A built 71043 Hogwarts Castle (6,020 pieces), said to be 100% complete, with its minifigures and a plastic display case; no box. BrickLink used copies averaged about $237 over 6 months, with good complete ones selling for $300–375, plus maybe $30–50 for the case. $350 is about full used value.",
+    "items": [
+      {
+        "what": "71043 Hogwarts Castle (built, complete, figures shown)",
+        "value": [
+          250,
+          340
+        ],
+        "note": "BrickLink used avg ~$237; complete copies ~$300–375"
+      },
+      {
+        "what": "Plastic display case",
+        "value": [
+          30,
+          40
+        ]
+      }
+    ],
+    "checked": "2026-12-18",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 106% of the estimated value. Great set, but $350 is already full used price."
+  },
+  {
+    "id": "fb-1691420152390205",
+    "added": "2026-12-18",
+    "url": "https://www.facebook.com/marketplace/item/1691420152390205/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO 71411 The Mighty Bowser (built, with display case)",
+    "location": "Wolcott, CT",
+    "miles": 25,
+    "listed": "Listed 16 hours ago",
+    "asking": 250,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built 71411 Mighty Bowser with the battle platform and flame pillars"
+      }
+    ],
+    "estimate": {
+      "low": 170,
+      "high": 230
+    },
+    "verdict": "Pass",
+    "summary": "A built 71411 Mighty Bowser with its battle platform and a plastic display case. BrickLink used copies averaged about $153 (new ones about $246) over the last 6 months. Super Mario isn't our usual theme, and $250 is above used value.",
+    "items": [
+      {
+        "what": "71411 The Mighty Bowser (built)",
+        "value": [
+          150,
+          200
+        ],
+        "note": "BrickLink used avg ~$153"
+      },
+      {
+        "what": "Plastic display case",
+        "value": [
+          20,
+          30
+        ]
+      }
+    ],
+    "checked": "2026-12-18",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 125% of the estimated value. Super Mario, not our theme, and priced near new."
+  },
+  {
+    "id": "fb-1195678716731821",
+    "added": "2026-12-18",
+    "url": "https://www.facebook.com/marketplace/item/1195678716731821/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO 72152 Pikachu and Poké Ball (new, sealed)",
+    "location": "Bethel, CT",
+    "miles": 9,
+    "listed": "Listed 20 hours ago",
+    "asking": 160,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Sealed box of 72152 Pikachu and Poké Ball"
+      }
+    ],
+    "estimate": {
+      "low": 125,
+      "high": 150
+    },
+    "verdict": "Pass",
+    "summary": "A sealed, current 72152 Pikachu and Poké Ball (retail $199.99). New ones sold on BrickLink for about $126–160 (average ~$147) in the last 6 months, so $160 is above market even though it's under retail. Not a theme we collect.",
+    "items": [
+      {
+        "what": "72152 Pikachu and Poké Ball (new, sealed)",
+        "value": [
+          125,
+          150
+        ],
+        "note": "BrickLink new avg ~$147"
+      }
+    ],
+    "checked": "2026-12-18",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 116% of the estimated value. Sealed current set selling above what new copies go for."
+  },
+  {
+    "id": "fb-1690979506018272",
+    "added": "2026-12-18",
+    "url": "https://www.facebook.com/marketplace/item/1690979506018272/",
+    "source": "Facebook Marketplace",
+    "title": "Bin of mixed LEGO",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 22 hours ago",
+    "asking": 20,
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Small bin of mixed bricks: lots of Friends colours, a few minifigs and some non-LEGO toys"
+      }
+    ],
+    "estimate": {
+      "low": 8,
+      "high": 15
+    },
+    "verdict": "Pass",
+    "summary": "A small bin of mixed pieces, maybe 3 lb, with lots of Friends-colour pieces (pink, lavender, teal, magenta) plus a few minifigure parts and some non-LEGO items (a marker, plastic animals). Not our usual theme, low resale. Worth about $8–15, and Cheshire is a 30-mile drive.",
+    "items": [
+      {
+        "what": "Mixed loose bricks (~3 lb, Friends-heavy colours)",
+        "value": [
+          8,
+          15
+        ],
+        "note": "includes some non-LEGO items"
+      }
+    ],
+    "checked": "2026-12-18",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 174% of the estimated value. A small Friends-colour bin with non-LEGO mixed in; not worth $20 and a 30-mile drive."
+  },
+  {
     "id": "fb-1164086033086326",
     "added": "2026-12-17",
     "url": "https://www.facebook.com/marketplace/item/1164086033086326/",
