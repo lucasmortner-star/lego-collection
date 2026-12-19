@@ -15,6 +15,51 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1194316359758390",
+    "added": "2026-12-19",
+    "url": "https://www.facebook.com/marketplace/item/1194316359758390/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Creator 3-in-1 Haunted Mansion 31167 (built, optional light kit)",
+    "location": "Somers, NY",
+    "miles": 30,
+    "listed": "Listed today",
+    "asking": 70,
+    "checked": "2026-12-19",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 112% of the estimated value. The listing shows $50 but the title asks $70 without lights ($125 with the LED kit) for a current Creator set that still retails at $89.99; not our usual theme.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Seller's photo of the built mansion with the LED light kit on (the other photos are LEGO stock images)"
+      }
+    ],
+    "estimate": {
+      "low": 55,
+      "high": 70
+    },
+    "verdict": "Pass",
+    "summary": "Built 31167 Haunted Mansion (2025 Creator 3-in-1, 736 pieces, $89.99 retail) with its five monster minifigures, plus an installed third-party LED kit. Most photos are LEGO stock images; only one real photo. It's still on shelves, so used copies go for well under retail; $70 without lights (or $125 with) is at or above used value. Not our usual theme, low resale.",
+    "items": [
+      {
+        "what": "31167 Haunted Mansion (built, 5 minifigs)",
+        "value": [
+          55,
+          70
+        ],
+        "note": "current set, RRP $89.99; estimate, not checked on BrickLink"
+      },
+      {
+        "what": "Aftermarket LED light kit (installed)",
+        "value": [
+          0,
+          20
+        ],
+        "note": "only included in the $125 option"
+      }
+    ]
+    },
+  {
     "id": "fb-1934016977956845",
     "added": "2026-12-18",
     "url": "https://www.facebook.com/marketplace/item/1934016977956845/",
