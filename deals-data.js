@@ -15,6 +15,252 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1200251065664291",
+    "added": "2026-12-20",
+    "url": "https://www.facebook.com/marketplace/item/1200251065664291/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter Hogwarts Castle 71043 (built, complete, with acrylic display case)",
+    "location": "Wolcott, CT",
+    "miles": 28,
+    "listed": "Listed 20 hours ago",
+    "asking": 400,
+    "checked": "2026-12-20",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 118% of the estimated value. Built Hogwarts plus a display case is worth roughly $300–380 used, and the seller says $400 firm.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built Hogwarts Castle in its acrylic case, with the four main minifigures in front"
+      }
+    ],
+    "estimate": {
+      "low": 300,
+      "high": 380
+    },
+    "verdict": "Pass",
+    "summary": "Built 71043 Hogwarts Castle (6,020 pieces), described as 100% complete with no box, displayed in a clear acrylic case. Four minifigures are visible in front; the 27 microfigures aren't shown. Used copies sold on BrickLink for about $237 on average over the last 6 months (top sale $375), so even with the case $400 firm is above what it's worth used.",
+    "items": [
+      {
+        "what": "71043 Hogwarts Castle (built, no box)",
+        "value": [
+          260,
+          320
+        ],
+        "note": "BrickLink used avg $237, max $375 (36 sales)"
+      },
+      {
+        "what": "Acrylic display case",
+        "value": [
+          40,
+          60
+        ],
+        "note": "estimate"
+      }
+    ]
+  },
+  {
+    "id": "fb-1177909581272953",
+    "added": "2026-12-20",
+    "url": "https://www.facebook.com/marketplace/item/1177909581272953/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter Hogwarts Castle 71043 (new, sealed, damaged box)",
+    "location": "Wolcott, CT",
+    "miles": 28,
+    "listed": "Listed 19 hours ago",
+    "asking": 450,
+    "checked": "2026-12-20",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 145% of the estimated value. A sealed copy just under the $469.99 retail price; we build everything, and built copies sell for far less.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the sealed 71043 box"
+      }
+    ],
+    "estimate": {
+      "low": 280,
+      "high": 340
+    },
+    "verdict": "Pass",
+    "summary": "Sealed 71043 Hogwarts Castle with a damaged box, $450 (retail $469.99). Same Wolcott seller as the built Hogwarts and Bowser listings. Since we build everything, it's valued at used price (BrickLink used avg about $237, new sales avg about $296); $450 is well above that.",
+    "items": [
+      {
+        "what": "71043 Hogwarts Castle (new, sealed, damaged box)",
+        "value": [
+          280,
+          340
+        ],
+        "note": "valued as used; BrickLink new avg ~$296, used avg ~$237"
+      }
+    ]
+  },
+  {
+    "id": "fb-1170025852662379",
+    "added": "2026-12-20",
+    "url": "https://www.facebook.com/marketplace/item/1170025852662379/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Ninjago City of Stiix 70732 (built, 95–98% complete, all minifigs, instructions)",
+    "location": "Norwalk, CT",
+    "miles": 27,
+    "listed": "Listed a day ago",
+    "asking": 325,
+    "checked": "2026-12-20",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 112% of the estimated value. Matches what complete used copies sell for, and it's only 95–98% complete; Ninjago is resale-only for us.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built City of Stiix with the boat, speeder and the ten minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 260,
+      "high": 320
+    },
+    "verdict": "Pass",
+    "summary": "Built 70732 City of Stiix (2017), with instructions and all the minifigures (Ninja, Ghost Warriors and Ronin are visible). The seller says it's 95–98% complete. The last two used copies on BrickLink sold for about $315–325, so $325 is full price for a slightly incomplete set; Ninjago is resale-only for us.",
+    "items": [
+      {
+        "what": "70732 City of Stiix (built, 95–98% complete, minifigs, manual)",
+        "value": [
+          260,
+          320
+        ],
+        "note": "BrickLink used avg $320 (2 sales); discounted for missing parts"
+      }
+    ]
+  },
+  {
+    "id": "fb-2306417776590563",
+    "added": "2026-12-20",
+    "url": "https://www.facebook.com/marketplace/item/2306417776590563/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Super Mario The Mighty Bowser 71411 (built, with display case)",
+    "location": "Wolcott, CT",
+    "miles": 28,
+    "listed": "Listed 18 hours ago",
+    "asking": 320,
+    "checked": "2026-12-20",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 139% of the estimated value. Well above what a used Mighty Bowser sells for, even counting the display case; Super Mario isn't our usual theme.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built Mighty Bowser in its display case (the Bowser's Muscle Car box on top doesn't appear to be included)"
+      }
+    ],
+    "estimate": {
+      "low": 200,
+      "high": 260
+    },
+    "verdict": "Pass",
+    "summary": "Built 71411 The Mighty Bowser (2,807 pieces, retired) in an acrylic display case, sold \"as is\". A sealed 71431 Bowser's Muscle Car box sits on top of the case in the photos, but the listing doesn't say it's included. Used copies averaged about $153 on BrickLink (top sale about $290), so $320 is too high. Not our usual theme, low resale.",
+    "items": [
+      {
+        "what": "71411 The Mighty Bowser (built, as is)",
+        "value": [
+          170,
+          220
+        ],
+        "note": "BrickLink used avg $153, max $290 (11 sales)"
+      },
+      {
+        "what": "Acrylic display case",
+        "value": [
+          30,
+          40
+        ],
+        "note": "estimate"
+      }
+    ]
+  },
+  {
+    "id": "fb-1067298196402381",
+    "added": "2026-12-20",
+    "url": "https://www.facebook.com/marketplace/item/1067298196402381/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Friends bin, 25 lb (partial sets, mini-dolls, accessories)",
+    "location": "Norwalk, CT",
+    "miles": 27,
+    "listed": "Listed a day ago",
+    "asking": 80,
+    "checked": "2026-12-20",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 107% of the estimated value. A Friends bin full of Friends-colour pieces at about bulk price; not our usual theme, low resale.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Some of the partly built Friends sets laid out, with the bin behind"
+      }
+    ],
+    "estimate": {
+      "low": 60,
+      "high": 90
+    },
+    "verdict": "Pass",
+    "summary": "25 lb bin of LEGO Friends partial sets (a Heartlake school, houses, a camper, Disney storybook sets and micro builds), plus a pile of about 40 mini-dolls and animals. The asking price has dropped from $100 to $80. Lots of Friends-colour pieces (pink, lavender, aqua), which brings the bulk value down. Not our usual theme, low resale.",
+    "items": [
+      {
+        "what": "About 25 lb of Friends bricks and partial sets",
+        "value": [
+          45,
+          70
+        ],
+        "note": "Friends colours; lower than the usual $3–5/lb"
+      },
+      {
+        "what": "About 40 Friends mini-dolls and animals",
+        "value": [
+          15,
+          20
+        ],
+        "note": "rough count from the photo"
+      }
+    ]
+  },
+  {
+    "id": "fb-1178522444541438",
+    "added": "2026-12-20",
+    "url": "https://www.facebook.com/marketplace/item/1178522444541438/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Icons Lord of the Rings Barad-dûr 10333 (new, sealed)",
+    "location": "Ridgefield, CT",
+    "miles": 17,
+    "listed": "Listed 22 hours ago",
+    "asking": 425,
+    "checked": "2026-12-20",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 137% of the estimated value. A sealed copy a little under the $459.99 retail price; we build everything, and used copies sell for about $300.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the sealed Barad-dûr box"
+      }
+    ],
+    "estimate": {
+      "low": 280,
+      "high": 340
+    },
+    "verdict": "Pass",
+    "summary": "Sealed 10333 Barad-dûr (5,471 pieces, $459.99 retail); the seller says LEGO is out of stock. Lord of the Rings is a good theme, but valued at used price (BrickLink used avg about $302, new avg about $369) $425 is well over. Only worth it if Alex wants it sealed.",
+    "items": [
+      {
+        "what": "10333 Barad-dûr (new, sealed)",
+        "value": [
+          280,
+          340
+        ],
+        "note": "valued as used; BrickLink used avg $302, new avg $369"
+      }
+    ]
+  },
+  {
     "id": "fb-1194316359758390",
     "added": "2026-12-19",
     "url": "https://www.facebook.com/marketplace/item/1194316359758390/",
