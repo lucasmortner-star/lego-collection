@@ -15,6 +15,345 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1706514784460211",
+    "added": "2026-12-21",
+    "url": "https://www.facebook.com/marketplace/item/1706514784460211/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars bulk lot: 12 sets and 57 minifigures (AT-TE, Kylo Ren's Shuttle, Imperial Light Cruiser)",
+    "location": "Trumbull, CT",
+    "miles": 17,
+    "listed": "Listed 13 hours ago",
+    "asking": 250,
+    "checked": "2026-12-21",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The 57 minifigures: about 20 clone troopers (501st, 332nd, 212th, 187th), 13 battle droids, snowtroopers, stormtroopers, plus Ahsoka, Mace Windu, Vader, Anakin and Boba Fett"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "75337 AT-TE Walker, built"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "75256 Kylo Ren's Shuttle and 75315 Imperial Light Cruiser, built"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "Bin of the other partly built sets (TIE, Republic fighters, Rogue One ships)"
+      }
+    ],
+    "estimate": {
+      "low": 450,
+      "high": 650
+    },
+    "verdict": "Deal",
+    "offer": 210,
+    "summary": "Seller says 12 Star Wars sets in various stages of assembly with all parts present, plus 57 minifigures, sold only as one lot. Three sets are built and identifiable (75337 AT-TE, 75256 Kylo Ren's Shuttle, 75315 Imperial Light Cruiser), worth about $280 together used on BrickLink. The minifigures are the big draw: about 20 recent clone troopers from the battle packs, 13 battle droids, 8 snowtroopers and some named characters, worth roughly $200–300 on their own. Even after allowing for missing pieces in the bin of half-built sets, $250 is well under half of what this is worth.",
+    "items": [
+      {
+        "what": "75337 AT-TE Walker (built)",
+        "value": [
+          70,
+          90
+        ],
+        "note": "BrickLink used avg $79 (75 sales)"
+      },
+      {
+        "what": "75315 Imperial Light Cruiser (built)",
+        "value": [
+          75,
+          95
+        ],
+        "note": "BrickLink used avg $94"
+      },
+      {
+        "what": "75256 Kylo Ren's Shuttle (built)",
+        "value": [
+          70,
+          100
+        ],
+        "note": "BrickLink used avg $106; minifigs unclear"
+      },
+      {
+        "what": "9 other sets, partly built, in a bin",
+        "value": [
+          90,
+          150
+        ],
+        "note": "can't identify them all from the photos; all parts claimed present"
+      },
+      {
+        "what": "57 minifigures (about 20 clones, 13 battle droids, 8 snowtroopers, 6 stormtroopers, Ahsoka, Mace Windu, Vader, Anakin, Boba Fett)",
+        "value": [
+          150,
+          220
+        ],
+        "note": "some of these belong to the sets above"
+      }
+    ]
+  },
+  {
+    "id": "fb-1190973983351006",
+    "added": "2026-12-21",
+    "url": "https://www.facebook.com/marketplace/item/1190973983351006/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars minifigure lot of 16 (Shadow Guard, Royal Guard, Senate Commando, Sith Trooper)",
+    "location": "Danbury, CT",
+    "miles": 11,
+    "listed": "Listed 12 hours ago",
+    "asking": 80,
+    "checked": "2026-12-21",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All 16 minifigures with extra blasters"
+      }
+    ],
+    "estimate": {
+      "low": 80,
+      "high": 110
+    },
+    "verdict": "Fair",
+    "summary": "16 Star Wars minifigures from a seller who lists a lot of minifig lots (pickup only at the Danbury Hobby Lobby, through Dec 24). The better ones are the Shadow Guard, Royal Guard, Senate Commando, Sith Trooper, Shadow Stormtrooper and Kashyyyk clone; the rest are common Imperial crew and troopers. $80 is about what they're worth, so it's a fair price rather than a deal.",
+    "items": [
+      {
+        "what": "Shadow Guard, Royal Guard, Senate Commando, Sith Trooper, Shadow Stormtrooper, Kashyyyk Clone",
+        "value": [
+          50,
+          70
+        ],
+        "note": "probably; better figures"
+      },
+      {
+        "what": "10 other figures (Imperial crew, First Order and Republic troopers, Rebels)",
+        "value": [
+          30,
+          40
+        ],
+        "note": "common"
+      }
+    ]
+  },
+  {
+    "id": "fb-2602389810271588",
+    "added": "2026-12-21",
+    "url": "https://www.facebook.com/marketplace/item/2602389810271588/",
+    "source": "Facebook Marketplace",
+    "title": "Huge lot of LEGO instruction manuals only (Saturn V, Ninjago City Gardens, Ecto-1, DeLorean, Bowser and more)",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 14 hours ago",
+    "asking": 100,
+    "checked": "2026-12-21",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Some of the manuals: Saturn V, Ninjago City Gardens, Ecto-1, Back to the Future, Bowser, The Office, Daily Bugle, Harry Potter"
+      }
+    ],
+    "estimate": {
+      "low": 100,
+      "high": 170
+    },
+    "verdict": "Fair",
+    "summary": "Instruction books only, no bricks, sold as one lot. There are manuals for big sets (Saturn V, Ninjago City Gardens, Ecto-1, the DeLorean, Bowser, Daily Bugle, The Office, Harry Potter Diagon Alley shops) that sell for $10–25 each, plus dozens of smaller Ninjago, Star Wars and Harry Potter books. They're only worth it for resale, which is slow work, so $100 is a fair price but not a deal for us.",
+    "items": [
+      {
+        "what": "Manuals for about 10 large sets",
+        "value": [
+          70,
+          120
+        ],
+        "note": "BrickLink instructions sell $10–25 each"
+      },
+      {
+        "what": "Dozens of smaller set manuals",
+        "value": [
+          30,
+          50
+        ],
+        "note": "can't count them all"
+      }
+    ]
+  },
+  {
+    "id": "eb-227671101277",
+    "added": "2026-12-21",
+    "url": "https://www.ebay.com/itm/227671101277",
+    "source": "eBay (local pickup)",
+    "title": "Lot of 50 LEGO Friends sets with instructions (auction)",
+    "location": "Trumbull, CT",
+    "miles": 17,
+    "listed": "Auction ends Sun Dec 27 9:05pm, current bid $21 (reserve not met)",
+    "asking": 21,
+    "checked": "2026-12-21",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The bigger sets: Amusement Park Roller Coaster, Pop Star Tour Bus, Friendship Bus, Rescue Mission Boat, Private Jet, Riding Club (boxed)"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "The whole table of 50 sets, each bagged with its instructions"
+      }
+    ],
+    "estimate": {
+      "low": 350,
+      "high": 500
+    },
+    "verdict": "Unsure",
+    "offer": 200,
+    "summary": "Not our usual theme, low resale. About 50 LEGO Friends sets, each bagged with its instructions, including big ones like 41130 Amusement Park Roller Coaster, 41106 Pop Star Tour Bus, 41395 Friendship Bus and 41381 Rescue Mission Boat; most of the rest are small sets. The $21 bid means nothing yet because there's a reserve we can't see, and the price will rise. All Friends colours, so it's only worth it as a cheap resale bundle: don't bid more than about $200.",
+    "items": [
+      {
+        "what": "About 8 large sets (41130, 41106, 41395, 41381, 41100, 41126 boxed and others)",
+        "value": [
+          200,
+          280
+        ],
+        "note": "probably; Friends resells slowly"
+      },
+      {
+        "what": "About 40 small sets with instructions",
+        "value": [
+          150,
+          220
+        ],
+        "note": "$4–6 each"
+      }
+    ]
+  },
+  {
+    "id": "fb-1071669969292481",
+    "added": "2026-12-21",
+    "url": "https://www.facebook.com/marketplace/item/1071669969292481/",
+    "source": "Facebook Marketplace",
+    "title": "25 LEGO minifigures: Superman, Zod, Batman, Joker, Ninja Turtles, Jack Sparrow, Simpsons",
+    "location": "Middlebury, CT",
+    "miles": 19,
+    "listed": "Listed 10 hours ago",
+    "asking": 180,
+    "checked": "2026-12-21",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 138% of the estimated value. Mostly common licensed minifigures from a reseller, two of them incomplete; worth about $110–150 together.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All 25 minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 110,
+      "high": 150
+    },
+    "verdict": "Pass",
+    "summary": "25 minifigures from a reseller: Man of Steel Superman (x4) and Zod, three Batmen, Joker, four Ninja Turtles (one missing its head), Jack Sparrow and four pirates, Simpsons, Stay Puft, a classic spaceman, Santa and an elf. Nothing rare, and $180 is above what they're worth.",
+    "items": [
+      {
+        "what": "DC figures (4 Superman, Zod, 3 Batman, Joker)",
+        "value": [
+          45,
+          60
+        ]
+      },
+      {
+        "what": "4 Ninja Turtles, 5 Pirates of the Caribbean figures",
+        "value": [
+          35,
+          50
+        ],
+        "note": "one Turtle has no head"
+      },
+      {
+        "what": "Simpsons, Stay Puft, classic spaceman, Santa, elf",
+        "value": [
+          30,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1218400937188088",
+    "added": "2026-12-21",
+    "url": "https://www.facebook.com/marketplace/item/1218400937188088/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter 75947 Hagrid's Hut: Buckbeak's Rescue (complete, with box and instructions)",
+    "location": "Ridgefield, CT",
+    "miles": 17,
+    "listed": "Listed 15 hours ago",
+    "asking": 40,
+    "checked": "2026-12-21",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 107% of the estimated value. Complete with box and all six minifigures, but used copies sell for about $30 on BrickLink.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Box, instructions, bagged pieces and the six minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 30,
+      "high": 45
+    },
+    "verdict": "Fair",
+    "summary": "Complete 75947 Hagrid's Hut with box, instructions and all six minifigures. BrickLink used sales average about $30, so $40 is a little over value.",
+    "items": [
+      {
+        "what": "75947 Hagrid's Hut: Buckbeak's Rescue (complete, box, instructions)",
+        "value": [
+          30,
+          45
+        ],
+        "note": "BrickLink used avg $30 (32 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-1963699917929681",
+    "added": "2026-12-21",
+    "url": "https://www.facebook.com/marketplace/item/1963699917929681/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO DC Batman 76240 Batmobile Tumbler (built, complete with minifigures)",
+    "location": "Trumbull, CT",
+    "miles": 17,
+    "listed": "Listed 13 hours ago",
+    "asking": 200,
+    "checked": "2026-12-21",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 105% of the estimated value. Complete built Tumbler with Batman and Joker; used copies sell for about $189 on BrickLink.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built Tumbler with its stand, Batman and Joker"
+      }
+    ],
+    "estimate": {
+      "low": 170,
+      "high": 210
+    },
+    "verdict": "Fair",
+    "summary": "Built 76240 Tumbler said to be complete with its Batman and Joker minifigures and the stand (same seller as the Star Wars bulk lot). BrickLink used sales average about $189, so $200 is a fair price, not a deal.",
+    "items": [
+      {
+        "what": "76240 Batmobile Tumbler (built, with minifigures)",
+        "value": [
+          170,
+          210
+        ],
+        "note": "BrickLink used avg $189 (16 sales)"
+      }
+    ]
+  },
+  {
     "id": "fb-1200251065664291",
     "added": "2026-12-20",
     "url": "https://www.facebook.com/marketplace/item/1200251065664291/",
