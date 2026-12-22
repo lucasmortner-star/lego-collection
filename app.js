@@ -576,7 +576,7 @@
       'HARRY POTTER': { label: 'Harry Potter',                   icon: '⚡',           color: '#7B3F00', order: 2 },
       'MARVEL':       { label: 'Marvel',                         icon: '🛡️', color: '#ED1D24', order: 3 },
       'LOTR':         { label: 'Lord of the Rings / The Hobbit', icon: '💍',     color: '#C9A84C', order: 4 },
-      'SW GEONOSIS FIGS': { label: 'Star Wars minifigs: Battle of Geonosis', icon: '⚔️', color: '#C68E4E', order: 1.5, unit: 'fig', totals: true },
+      'SW GEONOSIS FIGS': { label: 'Star Wars minifigs: Battle of Geonosis', icon: '⚔️', color: '#C68E4E', order: 1.5, unit: 'fig' },
     };
     const DEFAULT_CAT = { label: 'Other', icon: '', color: '#888', order: 99 };
 
@@ -644,13 +644,13 @@
         </div>`;
       }).join('');
 
-      // Optional totals row under a group (e.g. a batch of minifigs bought together)
-      if (meta.totals) {
+      // Totals row under each group: new and used
+      {
         const newTotal = sorted.reduce((a, i) => a + (i.retail || 0), 0);
         const usedTotal = sorted.reduce((a, i) => a + (i.used || 0), 0);
         const count = sorted.reduce((a, i) => a + (meta.unit ? (i.qty || 1) : 1), 0);
         html += `<div class="wl-cat-total">
-          <span class="wl-cat-total-label">Total for all ${count} ${meta.unit || 'set'}${count === 1 ? '' : 's'}</span>
+          <span class="wl-cat-total-label">${meta.label} total &middot; ${count} ${meta.unit || 'set'}${count === 1 ? '' : 's'}</span>
           <span class="wl-cat-total-val"><span class="wl-cat-total-tag">New</span> ${fmt(newTotal)}</span>
           <span class="wl-cat-total-val"><span class="wl-cat-total-tag">Used</span> ${fmt(usedTotal)}</span>
         </div>`;
