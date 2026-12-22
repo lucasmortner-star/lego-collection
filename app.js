@@ -576,7 +576,7 @@
       'HARRY POTTER': { label: 'Harry Potter',                   icon: '⚡',           color: '#7B3F00', order: 2 },
       'MARVEL':       { label: 'Marvel',                         icon: '🛡️', color: '#ED1D24', order: 3 },
       'LOTR':         { label: 'Lord of the Rings / The Hobbit', icon: '💍',     color: '#C9A84C', order: 4 },
-      'SW GEONOSIS FIGS': { label: 'Star Wars minifigs: Battle of Geonosis', icon: '⚔️', color: '#C68E4E', order: 1.5, unit: 'fig' },
+      'SW GEONOSIS FIGS': { label: 'Star Wars: Battle of Geonosis', icon: '⚔️', color: '#C68E4E', order: 1.5 },
     };
     const DEFAULT_CAT = { label: 'Other', icon: '', color: '#888', order: 99 };
 
@@ -595,6 +595,13 @@
       return oa - ob;
     });
 
+    // "3 sets · 22 figs": counts include quantities, minifigs (type M) counted separately
+    const countLabel = list => {
+      const n = (fig) => list.filter(i => (i.type === 'M') === fig).reduce((a, i) => a + (i.qty || 1), 0);
+      const sets = n(false), figs = n(true);
+      return [sets ? `${sets} set${sets === 1 ? '' : 's'}` : '', figs ? `${figs} fig${figs === 1 ? '' : 's'}` : ''].filter(Boolean).join(' &middot; ');
+    };
+
     // Within each category, sort by priority: High → Medium → Low
     const priorityOrder = { 'High': 0, 'Medium': 1, 'Low': 2 };
 
@@ -609,7 +616,7 @@
 
       html += `<div class="wl-category-header">
         <h2><span class="wl-cat-icon" style="color:${meta.color}">${meta.icon}</span> ${meta.label}</h2>
-        <span class="wl-cat-count">${(n => `${n} ${meta.unit || 'set'}${n === 1 ? '' : 's'}`)(sorted.reduce((a, i) => a + (i.qty || 1), 0))}</span>
+        <span class="wl-cat-count">${countLabel(sorted)}</span>
         <div class="wl-cat-line"></div>
       </div>`;
 
@@ -648,9 +655,8 @@
       {
         const newTotal = sorted.reduce((a, i) => a + (i.retail || 0), 0);
         const usedTotal = sorted.reduce((a, i) => a + (i.used || 0), 0);
-        const count = sorted.reduce((a, i) => a + (i.qty || 1), 0);
         html += `<div class="wl-cat-total">
-          <span class="wl-cat-total-label">${meta.label} total &middot; ${count} ${meta.unit || 'set'}${count === 1 ? '' : 's'}</span>
+          <span class="wl-cat-total-label">${meta.label} total &middot; ${countLabel(sorted)}</span>
           <span class="wl-cat-total-val"><span class="wl-cat-total-tag">New</span> ${fmt(newTotal)}</span>
           <span class="wl-cat-total-val"><span class="wl-cat-total-tag">Used</span> ${fmt(usedTotal)}</span>
         </div>`;
