@@ -609,7 +609,7 @@
 
       html += `<div class="wl-category-header">
         <h2><span class="wl-cat-icon" style="color:${meta.color}">${meta.icon}</span> ${meta.label}</h2>
-        <span class="wl-cat-count">${(n => `${n} ${meta.unit || 'set'}${n === 1 ? '' : 's'}`)(sorted.reduce((a, i) => a + (meta.unit ? (i.qty || 1) : 1), 0))}</span>
+        <span class="wl-cat-count">${(n => `${n} ${meta.unit || 'set'}${n === 1 ? '' : 's'}`)(sorted.reduce((a, i) => a + (i.qty || 1), 0))}</span>
         <div class="wl-cat-line"></div>
       </div>`;
 
@@ -648,7 +648,7 @@
       {
         const newTotal = sorted.reduce((a, i) => a + (i.retail || 0), 0);
         const usedTotal = sorted.reduce((a, i) => a + (i.used || 0), 0);
-        const count = sorted.reduce((a, i) => a + (meta.unit ? (i.qty || 1) : 1), 0);
+        const count = sorted.reduce((a, i) => a + (i.qty || 1), 0);
         html += `<div class="wl-cat-total">
           <span class="wl-cat-total-label">${meta.label} total &middot; ${count} ${meta.unit || 'set'}${count === 1 ? '' : 's'}</span>
           <span class="wl-cat-total-val"><span class="wl-cat-total-tag">New</span> ${fmt(newTotal)}</span>
