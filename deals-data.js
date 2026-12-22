@@ -15,6 +15,411 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1733173041749507",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/1733173041749507/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Brick Bank 10251 (built; listed as \"Lego Building\")",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 8 hours ago",
+    "asking": 150,
+    "checked": "2026-12-22",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "10251 Brick Bank, built"
+      }
+    ],
+    "estimate": {
+      "low": 270,
+      "high": 370
+    },
+    "verdict": "Deal",
+    "offer": 130,
+    "summary": "Built Brick Bank (10251), a retired modular building that looks complete from the outside. Used copies average $372 on BrickLink; the estimate is lower because only one possible minifigure is visible and no instructions are mentioned. The listing has no description and one photo, the seller has 3.5 stars from 6 ratings, and these buildings are often copied by clone brands, so check for the LEGO name on the studs and ask about minifigures, instructions and missing parts. Same seller has three more modulars.",
+    "items": [
+      {
+        "what": "10251 Brick Bank (built)",
+        "value": [
+          270,
+          370
+        ],
+        "note": "BrickLink used avg $372 (45 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-3037028116638491",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/3037028116638491/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Grand Emporium 10211 (built; listed as \"Lego Building\")",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 8 hours ago",
+    "asking": 150,
+    "checked": "2026-12-22",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "10211 Grand Emporium, built"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Close-up: window washer figure, flags and awnings in place"
+      }
+    ],
+    "estimate": {
+      "low": 230,
+      "high": 305
+    },
+    "verdict": "Deal",
+    "offer": 130,
+    "summary": "Built Grand Emporium (10211), a retired 2010 modular building, with the window washer figure, flags and awnings in place. Used copies average $306 on BrickLink; the estimate allows for unseen minifigures and no instructions mentioned. The listing has no description and one photo, the seller has 3.5 stars from 6 ratings, and these buildings are often copied by clone brands, so check for the LEGO name on the studs and ask about minifigures, instructions and missing parts.",
+    "items": [
+      {
+        "what": "10211 Grand Emporium (built)",
+        "value": [
+          230,
+          305
+        ],
+        "note": "BrickLink used avg $306 (37 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-1742991947211906",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/1742991947211906/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Parisian Restaurant 10243 (built; listed as \"Lego Building\")",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 8 hours ago",
+    "asking": 100,
+    "checked": "2026-12-22",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "10243 Parisian Restaurant, built"
+      }
+    ],
+    "estimate": {
+      "low": 150,
+      "high": 200
+    },
+    "verdict": "Deal",
+    "offer": 85,
+    "summary": "Built Parisian Restaurant (10243), a retired modular building that looks complete from the front. Used copies average $204 on BrickLink; no minifigures are visible and no instructions are mentioned, so the estimate is lower. The listing has no description and one photo, the seller has 3.5 stars from 6 ratings, and these buildings are often copied by clone brands, so check for the LEGO name on the studs and ask about minifigures, instructions and missing parts.",
+    "items": [
+      {
+        "what": "10243 Parisian Restaurant (built)",
+        "value": [
+          150,
+          200
+        ],
+        "note": "BrickLink used avg $204 (44 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-2471730176983733",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/2471730176983733/",
+    "source": "Facebook Marketplace",
+    "title": "Pile of LEGO instruction books only (Star Wars, Technic, City, Mindstorms)",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 18 hours ago",
+    "asking": 20,
+    "checked": "2026-12-22",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Instruction books including 7660, 8095 and Technic 8294"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "More books: 8088 ARC-170, 75154 TIE Striker, 7669, 8095"
+      }
+    ],
+    "estimate": {
+      "low": 30,
+      "high": 55
+    },
+    "verdict": "Deal",
+    "offer": 15,
+    "summary": "Instruction books only, no bricks. About ten Star Wars books are visible (8088 ARC-170, 8095, 7669, 7660, 75154 TIE Striker, a Clone Turbo Tank and others) plus City, Technic and Mindstorms. Most sell for $2–3 each used and the ARC-170 book about $9, so it is cheap for the pile but only worth it if you want the books or don't mind selling them one by one.",
+    "items": [
+      {
+        "what": "8088 ARC-170 Starfighter book",
+        "value": [
+          7,
+          10
+        ],
+        "note": "BrickLink used avg $8.58"
+      },
+      {
+        "what": "Other Star Wars books (about 9 visible)",
+        "value": [
+          17,
+          30
+        ],
+        "note": "8095, 7669 and 75154 average $2–2.50 each"
+      },
+      {
+        "what": "City and Mindstorms books",
+        "value": [
+          6,
+          15
+        ],
+        "note": "rough guess; Technic books not counted"
+      }
+    ]
+  },
+  {
+    "id": "fb-1729942372254043",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/1729942372254043/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Assembly Square 10255 (built; listed as \"Lego Building\")",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 8 hours ago",
+    "asking": 200,
+    "checked": "2026-12-22",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 107% of the estimated value. Used copies average about $210 complete, and no minifigures or instructions are confirmed. Only worth adding as part of a bundle with the seller's other buildings.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "10255 Assembly Square, built"
+      }
+    ],
+    "estimate": {
+      "low": 165,
+      "high": 210
+    },
+    "verdict": "Pass",
+    "summary": "Built Assembly Square (10255) that looks complete from the front. Used copies average $210 on BrickLink, so $200 without confirmed minifigures or instructions is full price. Same seller as the Brick Bank, Grand Emporium and Parisian Restaurant.",
+    "items": [
+      {
+        "what": "10255 Assembly Square (built)",
+        "value": [
+          165,
+          210
+        ],
+        "note": "BrickLink used avg $210 (44 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-1877590666765585",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/1877590666765585/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Millennium Falcon 75105 (built, no minifigures shown)",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 8 hours ago",
+    "asking": 75,
+    "checked": "2026-12-22",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 150% of the estimated value. Used copies average about $79 with the minifigures, and none are shown here.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Millennium Falcon, probably 75105 (The Force Awakens)"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 60
+    },
+    "verdict": "Pass",
+    "summary": "Built Millennium Falcon, probably 75105 from The Force Awakens (rectangular dish). The seller says all pieces are included, but no minifigures appear in either photo. Used copies average $79 complete, so $75 is too much without the figures.",
+    "items": [
+      {
+        "what": "75105 Millennium Falcon (built, no minifigures shown)",
+        "value": [
+          40,
+          60
+        ],
+        "note": "probably; BrickLink used avg $79 (39 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-1933363471361641",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/1933363471361641/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter 76423 Hogwarts Express & Hogsmeade Station (sealed)",
+    "location": "New Haven, CT",
+    "miles": 30,
+    "listed": "Listed 15 hours ago",
+    "asking": 100,
+    "checked": "2026-12-22",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 87% of the estimated value. New copies sell for about $116, so there is little room for resale, and you already own this set.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "76423, sealed box"
+      }
+    ],
+    "estimate": {
+      "low": 105,
+      "high": 125
+    },
+    "verdict": "Fair",
+    "summary": "Sealed Hogwarts Express & Hogsmeade Station (76423) from a highly rated seller. New copies average about $116 on BrickLink, and the family already has this set.",
+    "items": [
+      {
+        "what": "76423 Hogwarts Express & Hogsmeade Station (sealed)",
+        "value": [
+          105,
+          125
+        ],
+        "note": "BrickLink new avg $116 (38 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-1846409493312297",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/1846409493312297/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Pirates lot: 8 minifigures and 2 rowboats (from 70411 and 70412)",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed a day ago",
+    "asking": 65,
+    "checked": "2026-12-22",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 130% of the estimated value. The two complete sets these came from average about $74 and $49 used, so $65 for just the figures and boats is high.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Eight 2015 Pirates figures, two rowboats and accessories"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 60
+    },
+    "verdict": "Pass",
+    "summary": "Eight 2015 Pirates minifigures (Governor, two bluecoat soldiers, a woman in a blue coat, four pirates), two rowboats, chests and weapons from Soldiers Fort 70412 and Treasure Island 70411. The figures look clean, but the complete used sets average only $74 and $49.",
+    "items": [
+      {
+        "what": "8 Pirates minifigures",
+        "value": [
+          32,
+          46
+        ],
+        "note": "estimated from the used set prices"
+      },
+      {
+        "what": "2 rowboats, chests, weapons, gems",
+        "value": [
+          8,
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1259545849853254",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/1259545849853254/",
+    "source": "Facebook Marketplace",
+    "title": "3 lb of loose LEGO in a white bin",
+    "location": "Wilton, CT",
+    "miles": 22,
+    "listed": "Listed 20 hours ago",
+    "asking": 35,
+    "checked": "2026-12-22",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 250% of the estimated value. That is nearly $12 per pound for ordinary mixed bricks worth $3–5 per pound.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The bin of mixed bricks"
+      }
+    ],
+    "estimate": {
+      "low": 10,
+      "high": 18
+    },
+    "verdict": "Pass",
+    "summary": "About 3 lb of mixed loose bricks, wheels and plates with a small red car. No minifigures or recognizable sets visible.",
+    "items": [
+      {
+        "what": "About 3 lb mixed bricks",
+        "value": [
+          10,
+          18
+        ],
+        "note": "at $3–5/lb"
+      }
+    ]
+  },
+  {
+    "id": "fb-2673245073190226",
+    "added": "2026-12-22",
+    "url": "https://www.facebook.com/marketplace/item/2673245073190226/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Republic Frigate 7964 (in bags, 2 of 5 minifigures)",
+    "location": "Wilton, CT",
+    "miles": 22,
+    "listed": "Listing date not shown",
+    "asking": 175,
+    "checked": "2026-12-22",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 167% of the estimated value. The two most valuable minifigures, Commander Wolffe and the Wolfpack clone, are missing, and they make up most of this set's value.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "7964 in four bags, with Quinlan Vos and Eeth Koth"
+      }
+    ],
+    "estimate": {
+      "low": 80,
+      "high": 130
+    },
+    "verdict": "Pass",
+    "summary": "Republic Frigate (7964, 2011) taken apart in four bags and \"mostly complete\", with no box or instructions. Complete used copies average $308, but most of that is the missing Commander Wolffe ($162) and Wolfpack clone ($80). The two included figures look like Quinlan Vos and Eeth Koth, about $49 together.",
+    "items": [
+      {
+        "what": "Quinlan Vos and Eeth Koth minifigures",
+        "value": [
+          40,
+          50
+        ],
+        "note": "BrickLink used avg $15 and $34"
+      },
+      {
+        "what": "7964 bricks, mostly complete",
+        "value": [
+          40,
+          80
+        ],
+        "note": "missing Wolffe, Wolfpack clone and Yoda"
+      }
+    ]
+  },
+  {
     "id": "fb-1706514784460211",
     "added": "2026-12-21",
     "url": "https://www.facebook.com/marketplace/item/1706514784460211/",
