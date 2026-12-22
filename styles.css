@@ -3269,3 +3269,19 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .dl-act-form .dl-act-passed:hover { background: #991b1b; border-color: #991b1b; }
 
 .dl-added { font-weight: 600; color: var(--text-primary); }
+
+/* Totals row under a wishlist group (Battle of Geonosis minifigs) */
+.wl-cat-total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 24px;
+  margin: 4px 0 8px;
+  padding: 14px 18px;
+  border: 1px dashed var(--border, #ddd);
+  border-radius: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.wl-cat-total-label { font-weight: 700; margin-right: auto; }
+.wl-cat-total-val { font-size: 20px; font-weight: 700; color: var(--text-primary); }
+.wl-cat-total-tag { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--text-muted); margin-right: 4px; }
