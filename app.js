@@ -576,6 +576,7 @@
       'HARRY POTTER': { label: 'Harry Potter',                   icon: '⚡',           color: '#7B3F00', order: 2 },
       'MARVEL':       { label: 'Marvel',                         icon: '🛡️', color: '#ED1D24', order: 3 },
       'LOTR':         { label: 'Lord of the Rings / The Hobbit', icon: '💍',     color: '#C9A84C', order: 4 },
+      'SW GEONOSIS FIGS': { label: 'Star Wars minifigs: Battle of Geonosis', icon: '⚔️', color: '#C68E4E', order: 1.5, unit: 'fig' },
     };
     const DEFAULT_CAT = { label: 'Other', icon: '', color: '#888', order: 99 };
 
@@ -608,7 +609,7 @@
 
       html += `<div class="wl-category-header">
         <h2><span class="wl-cat-icon" style="color:${meta.color}">${meta.icon}</span> ${meta.label}</h2>
-        <span class="wl-cat-count">${sorted.length} set${sorted.length === 1 ? '' : 's'}</span>
+        <span class="wl-cat-count">${(n => `${n} ${meta.unit || 'set'}${n === 1 ? '' : 's'}`)(sorted.reduce((a, i) => a + (meta.unit ? (i.qty || 1) : 1), 0))}</span>
         <div class="wl-cat-line"></div>
       </div>`;
 
@@ -617,12 +618,14 @@
         const piecesStr = item.pieces ? `${item.pieces.toLocaleString()} pcs` : '';
         const notesHtml = item.notes ? `<div class="wl-card-notes">${item.notes}</div>` : '';
 
-        return `<div class="wl-card ph-clickable" data-set="${item.setNumber}" title="Show price history">
+        const isFig = item.type === 'M';
+        const blUrl = `https://www.bricklink.com/v2/catalog/catalogitem.page?M=${item.setNumber}#T=P`;
+        return `<div class="wl-card${isFig ? '' : ' ph-clickable'}"${isFig ? '' : ` data-set="${item.setNumber}" title="Show price history"`}>
           <div class="wl-priority-bar ${prioClass}"></div>
-          <div class="row-thumb wl-thumb"><img src="${item.image || `https://images.brickset.com/sets/images/${setCatalogId(item.setNumber) || String(item.setNumber).replace(/-.*/, '') + '-1'}.jpg`}" alt="" loading="lazy" onerror="if(!this.dataset.bl){this.dataset.bl=1;this.src='https://img.bricklink.com/ItemImage/SN/0/${setCatalogId(item.setNumber) || String(item.setNumber).replace(/-.*/, '') + '-1'}.png'}else{this.style.visibility='hidden'}"></div>
+          <div class="row-thumb wl-thumb"><img src="${isFig ? `https://img.bricklink.com/ItemImage/MN/0/${item.setNumber}.png` : item.image || `https://images.brickset.com/sets/images/${setCatalogId(item.setNumber) || String(item.setNumber).replace(/-.*/, '') + '-1'}.jpg`}" alt="" loading="lazy" onerror="if(!this.dataset.bl){this.dataset.bl=1;this.src='https://img.bricklink.com/ItemImage/SN/0/${setCatalogId(item.setNumber) || String(item.setNumber).replace(/-.*/, '') + '-1'}.png'}else{this.style.visibility='hidden'}"></div>
           <div class="wl-card-body">
             <div class="wl-card-header">
-              <span class="wl-card-name">${item.name}</span>${retiringBadge(item.setNumber)}
+              <span class="wl-card-name">${item.name}${item.qty > 1 ? ` <strong>&times;${item.qty}</strong>` : ''}</span>${retiringBadge(item.setNumber)}
               <span class="wl-card-set-num">${item.setNumber}</span>
             </div>
             <div class="wl-card-meta">
@@ -635,7 +638,7 @@
           <div class="wl-card-right">
             <span class="wl-card-price">${item.retail > 0 ? fmt(item.retail) : 'TBD'}</span>
             ${item.used > 0 ? `<span class="wl-card-used">Used ${fmt(item.used)}</span>` : ''}
-            <span class="ph-hint">Price history</span>
+            ${isFig ? `<a class="ph-hint" href="${blUrl}" target="_blank" rel="noopener">BrickLink &#8599;</a>` : '<span class="ph-hint">Price history</span>'}
             <span class="wl-priority-badge ${prioClass}">${item.priority || 'Medium'}</span>
           </div>
         </div>`;
