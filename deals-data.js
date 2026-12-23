@@ -15,6 +15,263 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1848892493087269",
+    "added": "2026-12-23",
+    "url": "https://www.facebook.com/marketplace/item/1848892493087269/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Creator 3-in-1 Monster Burger Truck 31104 (new in box)",
+    "location": "Bethlehem, CT",
+    "miles": 20,
+    "listed": "Listed 3 hours ago",
+    "asking": 25,
+    "checked": "2026-12-23",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "31104 Monster Burger Truck, boxed"
+      }
+    ],
+    "estimate": {
+      "low": 29,
+      "high": 42
+    },
+    "verdict": "Fair",
+    "offer": 20,
+    "summary": "Retired Creator 3-in-1 set, listed as new; the one photo shows only the front of the box, so ask if it is still sealed. Used copies average about $29 on BrickLink and new ones about $42. $25 is a fair price rather than a steal, and 20 miles is a long drive for one small set. The same seller also has the Lunar Roving Vehicle (60348) for $20, so a bundle would make more sense.",
+    "items": [
+      {
+        "what": "31104 Monster Burger Truck (new)",
+        "value": [
+          29,
+          42
+        ],
+        "note": "BrickLink avg: used $29, new $42"
+      }
+    ]
+  },
+  {
+    "id": "fb-1910142466653067",
+    "added": "2026-12-23",
+    "url": "https://www.facebook.com/marketplace/item/1910142466653067/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO City Lunar Roving Vehicle 60348 (new in box)",
+    "location": "Bethlehem, CT",
+    "miles": 20,
+    "listed": "Listed 3 hours ago",
+    "asking": 20,
+    "checked": "2026-12-23",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "60348 Lunar Roving Vehicle, boxed"
+      }
+    ],
+    "estimate": {
+      "low": 18,
+      "high": 31
+    },
+    "verdict": "Fair",
+    "offer": 15,
+    "summary": "City space set with three astronauts, listed as new; the one photo shows only the front of the box, so ask if it is sealed. Used copies average about $18 on BrickLink and new ones about $31. City is not our usual theme and has low resale, so it only makes sense bundled with the same seller's Monster Burger Truck.",
+    "items": [
+      {
+        "what": "60348 Lunar Roving Vehicle (new)",
+        "value": [
+          18,
+          31
+        ],
+        "note": "BrickLink avg: used $18, new $31"
+      }
+    ]
+  },
+  {
+    "id": "fb-1884246202917418",
+    "added": "2026-12-23",
+    "url": "https://www.facebook.com/marketplace/item/1884246202917418/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Santa's Post Office 10339 (partly built, with box and instructions)",
+    "location": "Hamden, CT",
+    "miles": 28,
+    "listed": "Listed 14 hours ago",
+    "asking": 95,
+    "checked": "2026-12-23",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 86% of the estimated value. Fair price, but not far enough under value for a 28-mile drive. Around $65 would be a deal.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "10339 Santa's Post Office, partly built in front of its box"
+      }
+    ],
+    "estimate": {
+      "low": 100,
+      "high": 120
+    },
+    "verdict": "Fair",
+    "summary": "Winter Village set from 2024, partly built. The seller says all pieces, instructions and stickers are included, but no minifigures are visible in the two photos and the box is torn. Used copies average about $116 on BrickLink, so $95 is fair but not a bargain.",
+    "items": [
+      {
+        "what": "10339 Santa's Post Office (partly built, said to be complete)",
+        "value": [
+          100,
+          120
+        ],
+        "note": "BrickLink used avg $116 (10 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-2235364877057017",
+    "added": "2026-12-23",
+    "url": "https://www.facebook.com/marketplace/item/2235364877057017/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Pokémon Arcanine 72160 (new, unopened)",
+    "location": "New Milford, CT",
+    "miles": 14,
+    "listed": "Listed 18 hours ago",
+    "asking": 85,
+    "checked": "2026-12-23",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 102% of the estimated value. New copies already sell for about $81, and it is still in stores.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "72160 Arcanine, boxed"
+      }
+    ],
+    "estimate": {
+      "low": 74,
+      "high": 92
+    },
+    "verdict": "Pass",
+    "summary": "Unopened 2026 Pokémon set that is still sold in stores for $110. New copies average about $81 on BrickLink, so $85 is no saving over buying online.",
+    "items": [
+      {
+        "what": "72160 Arcanine (new)",
+        "value": [
+          74,
+          92
+        ],
+        "note": "BrickLink new avg $81; no used sales yet"
+      }
+    ]
+  },
+  {
+    "id": "fb-1192412187106859",
+    "added": "2026-12-23",
+    "url": "https://www.facebook.com/marketplace/item/1192412187106859/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Speed Champions Corvette C8.R and 1968 Corvette 76903 (new in box)",
+    "location": "Bethlehem, CT",
+    "miles": 20,
+    "listed": "Listed 3 hours ago",
+    "asking": 40,
+    "checked": "2026-12-23",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 114% of the estimated value. Close to the full new price, and we would build it, so the used price of about $24 matters more.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "76903 Corvette two-pack, boxed"
+      }
+    ],
+    "estimate": {
+      "low": 24,
+      "high": 46
+    },
+    "verdict": "Pass",
+    "summary": "Retired Speed Champions two-pack, listed as new. Used copies average about $24 on BrickLink and new ones about $47, so $40 is close to the full new price.",
+    "items": [
+      {
+        "what": "76903 Corvette C8.R and 1968 Corvette (new)",
+        "value": [
+          24,
+          46
+        ],
+        "note": "BrickLink avg: used $24, new $47"
+      }
+    ]
+  },
+  {
+    "id": "fb-1226541389707257",
+    "added": "2026-12-23",
+    "url": "https://www.facebook.com/marketplace/item/1226541389707257/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Icons Wildflower Bouquet 10313 (new, sealed)",
+    "location": "Trumbull, CT",
+    "miles": 17,
+    "listed": "Listed 22 hours ago",
+    "asking": 40,
+    "checked": "2026-12-23",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 123% of the estimated value. It is priced at the going rate for a new one.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "10313 Wildflower Bouquet, sealed box"
+      }
+    ],
+    "estimate": {
+      "low": 25,
+      "high": 40
+    },
+    "verdict": "Pass",
+    "summary": "Sealed Botanical Collection set. Used copies average about $25 on BrickLink and new ones about $40, so the asking price is the going rate for a new one. Not our usual theme.",
+    "items": [
+      {
+        "what": "10313 Wildflower Bouquet (sealed)",
+        "value": [
+          25,
+          40
+        ],
+        "note": "BrickLink avg: used $25, new $40"
+      }
+    ]
+  },
+  {
+    "id": "eb-117574753647",
+    "added": "2026-12-23",
+    "url": "https://www.ebay.com/itm/117574753647",
+    "source": "eBay (local pickup)",
+    "title": "Vintage 1970s LEGO bricks in set 190 box (auction, looks like a relist)",
+    "location": "Brewster, NY",
+    "miles": 20,
+    "listed": "Auction ends Tue Dec 29 9:23am, current bid $50 (no bids yet)",
+    "asking": 50,
+    "checked": "2026-12-23",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 80% of the estimated value. This looks like the same Brewster lot we passed on before, at the same opening bid.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Three trays of 1970s bricks in the 190 box"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 80
+    },
+    "verdict": "Pass",
+    "summary": "A worn, taped 1970s box for set 190 filled with loose vintage bricks from different sets, plus a baseplate, wheels and windows. It appears to be the same lot already passed on twice. No bids at the $50 opening price.",
+    "items": [
+      {
+        "what": "Loose 1970s bricks, baseplate and worn 190 box",
+        "value": [
+          45,
+          80
+        ],
+        "note": "mixed, not a complete 190"
+      }
+    ]
+  },
+  {
     "id": "fb-1733173041749507",
     "added": "2026-12-22",
     "url": "https://www.facebook.com/marketplace/item/1733173041749507/",
@@ -3696,37 +3953,6 @@ const DEALS = [
         ],
         "note": "can't tell how many maxifigs"
       }
-    ]
-  },
-  {
-    "id": "fb-2391649121394020",
-    "added": "2026-12-08",
-    "title": "LEGO Lot Bundle (relisted variety lot: 30+ minifigures, Speed Champions, Batmobile, Ninjago)",
-    "url": "https://www.facebook.com/marketplace/item/2391649121394020/",
-    "source": "Facebook Marketplace",
-    "location": "Naugatuck, CT",
-    "miles": 17,
-    "listed": "Listed 13 hours ago",
-    "asking": 125,
-    "checked": "2026-12-08",
-    "status": "New",
-    "photos": [
-      { "src": "01.jpg", "caption": "The whole lot: minifigures on a baseplate, Speed Champions cars, Batmobile Tumbler, a box of bagged parts and the Doc Ock mech" },
-      { "src": "02.jpg", "caption": "Minifigures: Joker, Harley Quinn, Riddler, Two-Face, Stormtrooper, Homer Simpson, Alice, Mickey, Ninjago and more" },
-      { "src": "03.jpg", "caption": "Speed Champions instructions for 76918 McLaren Solus GT & F1 LM and 76921 Audi S1 e-tron, with the McLaren bags 3–4 still sealed" },
-      { "src": "04.jpg", "caption": "Ninjago extras: Lloyd's gold mech, Jay's blue dragon, golden ninja and other Ninjago figures" }
-    ],
-    "estimate": { "low": 195, "high": 280 },
-    "verdict": "Deal",
-    "offer": 100,
-    "summary": "This is the same Naugatuck seller as the $80 variety lot from 12/6 (fb-1134573822820864). They deleted that post after a buyer didn't show up and relisted at $125 with more added. Since then they've added the 76918 McLaren Solus GT & F1 LM pair (one car started, two bags still sealed, with instructions), two Ninjago mechs and about six more Ninjago figures. The 30+ minifigures (DC villains, Stormtrooper, Simpsons, Disney) still carry most of the value. At $125 it's about 52% of the used value, so still a Deal, but it was a better buy at $80.",
-    "items": [
-      { "what": "30+ minifigures (Joker, Harley Quinn, Riddler, Two-Face, Stormtrooper, Homer, Alice, Mickey, Ninjago)", "value": [90, 120], "note": "about $3–4 each; a few collectible-series figures" },
-      { "what": "Speed Champions: 76918 McLaren Solus GT & F1 LM (part built, bags 3–4 sealed), 76921 Audi S1 e-tron, blue McLaren Elva, BMW pair", "value": [50, 70], "note": "instructions included; completeness unknown" },
-      { "what": "Batmobile Tumbler and a second black Batmobile", "value": [20, 35], "note": "probably 76239 plus one other" },
-      { "what": "Doc Ock mech (76198, bagged with instructions)", "value": [8, 12], "note": "probably" },
-      { "what": "Ninjago: Lloyd's gold mech, Jay's dragon and about 6 figures (golden ninja, Jay, Cole)", "value": [25, 40], "note": "probably 71781 and 71760 EVO sets, partial" },
-      { "what": "Box of loose and bagged parts", "value": [5, 10], "note": "" }
     ]
   },
   {
