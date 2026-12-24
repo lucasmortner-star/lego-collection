@@ -1632,7 +1632,10 @@ const DEALS = [
     "miles": 32,
     "listed": "Listed 15 hours ago",
     "asking": 25,
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-24",
+    "passedBy": "Alex",
+    "passReason": "Friends",
     "photos": [
       {
         "src": "01.jpg",
