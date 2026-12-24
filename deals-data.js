@@ -15,6 +15,430 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1544030654249462",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/1544030654249462/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO minifigure lot (about 65) with a bin of bricks and Star Wars 75079 Shadow Troopers",
+    "location": "North Haven, CT",
+    "miles": 32,
+    "listed": "Listed 2 days ago",
+    "asking": 200,
+    "checked": "2026-12-24",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All the minifigures laid out"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Close-up: camo clones, Ninjago, City and R2-D2"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Close-up: more of the minifigures"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "75079 Shadow Troopers in bags with the manual"
+      }
+    ],
+    "estimate": {
+      "low": 190,
+      "high": 290
+    },
+    "verdict": "Fair",
+    "offer": 130,
+    "summary": "About 65 minifigures, a loose bin the seller calls 4 gallons, and set 75079 Shadow Troopers in bags with its box and manual. The figures are mostly City police and crooks and Ninjago ninja, with some Star Wars clones and an R2-D2. The title says \"vintage\", but nearly everything looks 2010s. $200 is close to what it is worth, and North Haven is just outside our usual 20-mile circle, so it only makes sense at around $130. The seller wrote \"last day\", so it may be gone soon.",
+    "items": [
+      {
+        "what": "75079 Shadow Troopers (in bags, box and manual, said to be complete)",
+        "value": [
+          18,
+          25
+        ],
+        "note": "BrickLink used average $20"
+      },
+      {
+        "what": "Star Wars figures: brown-camo clone troopers, a clone with green markings, R2-D2 and others",
+        "value": [
+          50,
+          80
+        ],
+        "note": "rough count from blurry photos; the camo clones are probably from 75089"
+      },
+      {
+        "what": "Ninjago figures (about 10, several Jays)",
+        "value": [
+          25,
+          40
+        ],
+        "note": "resale only"
+      },
+      {
+        "what": "Collectible, Chima and other figures (Patrick Star, a grey wizard that may be Gandalf)",
+        "value": [
+          35,
+          50
+        ],
+        "note": "can't confirm versions"
+      },
+      {
+        "what": "City and other common figures (about 25), plus loose figure parts",
+        "value": [
+          27,
+          40
+        ],
+        "note": ""
+      },
+      {
+        "what": "Loose bricks, 4 gallon bin",
+        "value": [
+          35,
+          55
+        ],
+        "note": "weight not given; guessed 10 to 12 lb"
+      }
+    ]
+  },
+  {
+    "id": "fb-1403439898393715",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/1403439898393715/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Pokémon Venusaur, Charizard and Blastoise 72153 (new, unopened)",
+    "location": "Ansonia, CT",
+    "miles": 20,
+    "listed": "Listed recently (no time shown)",
+    "asking": 450,
+    "checked": "2026-12-24",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "72153 box (back) in its shipping carton"
+      }
+    ],
+    "estimate": {
+      "low": 500,
+      "high": 600
+    },
+    "verdict": "Fair",
+    "offer": 350,
+    "summary": "The big Pokémon display set, listed as new and unopened. New copies average about $548 on BrickLink over 10 sales, so $450 is a real saving but not a steal. There is only one photo, of the back of the box in its shipping carton, so check the seals before paying. The seller says it is a final price drop, cash only, and comes down after Christmas if unsold.",
+    "items": [
+      {
+        "what": "72153 Venusaur, Charizard and Blastoise (new)",
+        "value": [
+          500,
+          600
+        ],
+        "note": "BrickLink new average $548 (sales ran from $210 to $750)"
+      }
+    ]
+  },
+  {
+    "id": "fb-4766551186911876",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/4766551186911876/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter Hogwarts Express Book Nook 76450 (new in box)",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed about an hour ago",
+    "asking": 56,
+    "checked": "2026-12-24",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "76450 box front"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Close-up of the set number"
+      }
+    ],
+    "estimate": {
+      "low": 65,
+      "high": 90
+    },
+    "verdict": "Fair",
+    "offer": 45,
+    "summary": "Listed as brand new, with two photos of the front of the box, so ask whether the seals are intact. New copies average about $76 on BrickLink. That makes $56 a decent price but not a deal, and Norwalk is a 25-mile drive for one set. It would be worth it at around $45.",
+    "items": [
+      {
+        "what": "76450 Book Nook: Hogwarts Express (new)",
+        "value": [
+          65,
+          90
+        ],
+        "note": "BrickLink average: new $76, used $55"
+      }
+    ]
+  },
+  {
+    "id": "fb-29539943865664621",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/29539943865664621/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Animal Crossing Creative Houses 77057 (new)",
+    "location": "Bethel, CT",
+    "miles": 9,
+    "listed": "Listed 15 hours ago",
+    "asking": 38,
+    "checked": "2026-12-24",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "77057 (stock photo from the listing)"
+      }
+    ],
+    "estimate": {
+      "low": 50,
+      "high": 70
+    },
+    "verdict": "Fair",
+    "offer": 30,
+    "summary": "Not our usual theme, low resale: Animal Crossing with lots of Friends-colour pieces (pink, magenta and teal). New copies average about $69 on BrickLink, but we value it lower because it is slow to resell. It is sold by a warehouse store in Bethel, and the photo we looked at is a stock picture, so check the actual box. The price is good if someone in the family wants it, but it is not one to buy for resale.",
+    "items": [
+      {
+        "what": "77057 Creative Houses: Seasons of Fun (new)",
+        "value": [
+          50,
+          70
+        ],
+        "note": "BrickLink new average $69 from 6 sales; valued lower for the theme"
+      }
+    ]
+  },
+  {
+    "id": "fb-2208495873209638",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/2208495873209638/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars UCS Millennium Falcon 75192 (built, with minifigures and plaque)",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 13 hours ago",
+    "asking": 480,
+    "checked": "2026-12-24",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 92% of the estimated value. A fair price for a used UCS Falcon, but not a deal. It would be worth another look at around $330.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Built 75192 with plaque and figures"
+      }
+    ],
+    "estimate": {
+      "low": 480,
+      "high": 560
+    },
+    "verdict": "Fair",
+    "offer": 330,
+    "summary": "The big UCS Falcon, built, with the display plaque and what looks like most of the figures: Chewbacca, both Hans, Leia, Finn or Rey, BB-8, C-3PO, a porg and a mynock. No box or manuals are mentioned. Used copies average about $512 on BrickLink, so $480 is a fair price but not a deal.",
+    "items": [
+      {
+        "what": "75192 UCS Millennium Falcon (built, no box or manuals mentioned)",
+        "value": [
+          480,
+          560
+        ],
+        "note": "BrickLink used average $512 from 40 sales"
+      }
+    ]
+  },
+  {
+    "id": "fb-1541110667935944",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/1541110667935944/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Ninjago The Old Town 15th Anniversary 71861 (half built)",
+    "location": "Waterbury, CT",
+    "miles": 22,
+    "listed": "Listed 13 hours ago",
+    "asking": 200,
+    "checked": "2026-12-24",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 91% of the estimated value. Close to full used value, there's no photo of the real set, and Ninjago isn't a theme we go after.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Screenshot of the LEGO store page used in the listing"
+      }
+    ],
+    "estimate": {
+      "low": 200,
+      "high": 240
+    },
+    "verdict": "Fair",
+    "offer": 130,
+    "summary": "The seller built about half and says everything is still there, including all the minifigures. The first photo is only a screenshot of the LEGO store page, not the actual set. Used copies average about $237 on BrickLink from just 3 sales, and a half-built set without real photos is worth a little less.",
+    "items": [
+      {
+        "what": "71861 The Old Town 15th Anniversary (half built, said to be complete)",
+        "value": [
+          200,
+          240
+        ],
+        "note": "BrickLink average: used $237, new $287"
+      }
+    ]
+  },
+  {
+    "id": "fb-1891821598632628",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/1891821598632628/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Marvel Hulk vs. Red Hulk 76078 (new, sealed)",
+    "location": "Norwalk, CT",
+    "miles": 25,
+    "listed": "Listed 51 minutes ago",
+    "asking": 150,
+    "checked": "2026-12-24",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 107% of the estimated value. That is slightly more than recent sealed sales, which average $143.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "76078 box front"
+      }
+    ],
+    "estimate": {
+      "low": 120,
+      "high": 160
+    },
+    "verdict": "Pass",
+    "summary": "A retired Marvel set with Hulk, Red Hulk, She-Hulk and Red She-Hulk. The seller says the seals are intact and the box is in great shape. New copies average about $143 on BrickLink, so $150 is full price.",
+    "items": [
+      {
+        "what": "76078 Hulk vs. Red Hulk (sealed)",
+        "value": [
+          120,
+          160
+        ],
+        "note": "BrickLink average: new $143, used $97"
+      }
+    ]
+  },
+  {
+    "id": "fb-1889189442428427",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/1889189442428427/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Tenoo Jedi Temple 75358 (new in box)",
+    "location": "Bridgeport, CT",
+    "miles": 20,
+    "listed": "Listed a day ago",
+    "asking": 20,
+    "checked": "2026-12-24",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 118% of the estimated value. New copies sell for about $17, so there is no saving and it is a 20-mile drive.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "75358 box, front and back"
+      }
+    ],
+    "estimate": {
+      "low": 14,
+      "high": 20
+    },
+    "verdict": "Pass",
+    "summary": "A small 4+ Star Wars set with Yoda, Lys Solay and Kai Brightstar. The box has some corner wear. New copies average about $17 on BrickLink.",
+    "items": [
+      {
+        "what": "75358 Tenoo Jedi Temple (new)",
+        "value": [
+          14,
+          20
+        ],
+        "note": "BrickLink new average $17 from 29 sales"
+      }
+    ]
+  },
+  {
+    "id": "fb-2091142291577740",
+    "added": "2026-12-24",
+    "url": "https://www.facebook.com/marketplace/item/2091142291577740/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Icons Back to the Future DeLorean 10300 (new, sealed)",
+    "location": "Wolcott, CT",
+    "miles": 27,
+    "listed": "Listed 19 hours ago",
+    "asking": 150,
+    "checked": "2026-12-24",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 105% of the estimated value. The price is firm and above the average sealed sale of $137.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "10300 box (stock photos from the listing)"
+      }
+    ],
+    "estimate": {
+      "low": 125,
+      "high": 160
+    },
+    "verdict": "Pass",
+    "summary": "Listed as factory sealed and priced firm at $150. The photos are stock pictures, not the actual box. New copies average about $137 on BrickLink and used ones about $98.",
+    "items": [
+      {
+        "what": "10300 DeLorean Time Machine (sealed)",
+        "value": [
+          125,
+          160
+        ],
+        "note": "BrickLink average: new $137, used $98"
+      }
+    ]
+  },
+  {
+    "id": "eb-377756245549",
+    "added": "2026-12-24",
+    "url": "https://www.ebay.com/itm/377756245549",
+    "source": "eBay (local pickup)",
+    "title": "LEGO Star Wars Imperial Assault Carrier 75106 (sealed)",
+    "location": "Branford, CT",
+    "miles": 38,
+    "listed": "Listed 1 day ago (Buy It Now or best offer)",
+    "asking": 315,
+    "checked": "2026-12-24",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 115% of the estimated value. Sealed copies sell for about $275 on average, and we would build it, so a used one at about $139 makes more sense.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "75106 box front"
+      }
+    ],
+    "estimate": {
+      "low": 250,
+      "high": 300
+    },
+    "verdict": "Pass",
+    "summary": "A retired Star Wars Rebels set. The seller says it is sealed with every piece present, though eBay lists the condition as \"New (Other)\". New copies average about $275 on BrickLink and used ones about $139.",
+    "items": [
+      {
+        "what": "75106 Imperial Assault Carrier (sealed)",
+        "value": [
+          250,
+          300
+        ],
+        "note": "BrickLink average: new $275, used $139"
+      }
+    ]
+  },
+  {
     "id": "fb-1848892493087269",
     "added": "2026-12-23",
     "url": "https://www.facebook.com/marketplace/item/1848892493087269/",
