@@ -7,22 +7,21 @@
 //   worthTrip: true/false, note: "why it's worth a trip, or not", checked: "2026-11-27" }
 const SALES = [
   {
-    id: "ridgefield-lego-collection-auction",
+    id: "wilton-estate-lego-shelves",
     type: "Auction",
-    name: "Incredible Collection of Lego's (Bluebird Estate Sales online auction, 40 lots)",
+    name: "Wine, Comfort & Wilton Charm (Executive Estate Auctions online auction, 165 lots)",
     source: "estatesales.net",
-    url: "https://www.auctionninja.com/bluebird-estate-sales/sales/details/legos-65.html",
-    miles: 15,
-    town: "Ridgefield, CT",
-    address: "Pickup: Fletchers Storage Facility, 241 Ethan Allen Hwy (Route 7), Ridgefield, CT 06877",
+    url: "https://www.estatesales.net/CT/Wilton/06897/5195622",
+    miles: 19,
+    town: "Wilton, CT",
     days: [
-      { date: "2026-12-17", hours: "bidding closes from ~7:15pm (lots close one by one)" },
-      { date: "2026-12-20", hours: "pickup 10am–1pm" }
+      { date: "2027-01-18", hours: "bidding starts closing at 7pm" },
+      { date: "2027-01-20", hours: "pickup 3–8pm" }
     ],
-    lego: "A whole LEGO-only estate auction (listed on estatesales.net, bidding on AuctionNinja): a grandfather's built display sets, photographed built then taken apart, sold as-is and not piece-counted; the seller says the multi-level buildings hide minifigs and accessories. Lots include Creator Expert modulars (lots 1–3, 6–8: Town Hall, Pet Shop, Fire Brigade, Bookshop, Detective's Office, Downtown Diner, Police Station, Theater/Museum, with streetscapes), Ninjago City Gardens–style builds (10, 11), Destiny's Bounty (9), Ninjago Movie lot (14), Battle for Ninjago City + Monastery (16), Marvel Sanctum Sanctorum 76218 (12), Ideas Home Alone 21330 (13), Ideas D&D Red Dragon's Tale (15), Star Wars Imperial Light Cruiser + Luke's X-Wing (21), V-19 Torrent (29), Architecture Notre-Dame (26), Apollo 11 Lunar Lander 10266 (31), NASA Shuttle Discovery (23), plus City trains, space, Speed Champions and emergency lots. Skip: Technic Liebherr 42100 (lot 20) and the City & Technic vehicle lot (33); the two Friends lots (18, 19) are low interest. Current bids this morning (12h left): modular lots $53–201, Sanctum $62, Home Alone $95, Star Wars lot $57, Notre-Dame $75, many City/space lots still $5–10.",
-    photo: "sales/ridgefield-lego-collection-auction/01.jpg",
-    worthTrip: true,
-    note: "ONLINE ONLY: bid on AuctionNinja (needs an account; card only), bidding ends TONIGHT Thu Dec 17 from ~7:15pm. 18% buyer's premium on top of the hammer price. Pickup only, Sun Dec 20 10am–1pm in Ridgefield (~15 mi). This morning's bids are early and will jump in the last hour; the sleepers are the $5–10 City train/space/Speed Champions lots and possibly Star Wars lot 21. The retired modulars hold resale value but will likely go near market price. Set a max per lot with the 18% included, and remember the sets aren't inventoried.",
-    checked: "2026-12-17"
+    lego: "The LEGO is only in the background of the photos and is NOT listed for sale. Photos 96–99 show two metal shelves holding what looks like a mostly built Star Wars Death Star playset, an X-wing, a couple of built vehicles, a Minecraft-looking fortress (skip) and loose part-built sets and pieces. None of the 165 lot titles mentions LEGO; the photos belong to lots 53 and 54, which are the empty shelving units.",
+    photo: "sales/wilton-estate-lego-shelves/01.jpg",
+    worthTrip: false,
+    note: "Don't bid on the shelves expecting LEGO: the shelf listing says \"No other item in the photo will be included!\" The only angle is asking the seller whether the family would sell the LEGO, especially the Death Star; the listing asks for questions by text to 631-974-9746. Online only on AuctionNinja, 25% buyer's premium, pickup in Wilton Wed Jan 20.",
+    checked: "2026-12-24"
   }
 ];
