@@ -880,7 +880,10 @@ const DEALS = [
     "listed": "Auction ends Sun Dec 27 9:05pm, current bid $21 (reserve not met)",
     "asking": 21,
     "checked": "2026-12-21",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-24",
+    "passedBy": "Alex",
+    "passReason": "Passed from the Possible Buys page.",
     "photos": [
       {
         "src": "01.jpg",
