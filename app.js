@@ -641,6 +641,17 @@
               ${item.wantedBy ? `<span>&middot; Wanted by: <strong>${item.wantedBy}</strong></span>` : ''}
             </div>
             ${notesHtml}
+            ${item.altBuild ? `<div class="wl-compare">
+              <a class="wl-compare-fig" href="https://brickset.com/sets/${String(item.setNumber).replace(/-.*/, '')}-1" target="_blank" rel="noopener">
+                <img src="https://images.brickset.com/sets/images/${String(item.setNumber).replace(/-.*/, '')}-1.jpg" alt="" loading="lazy">
+                <span>LEGO original</span>
+              </a>
+              <a class="wl-compare-fig" href="${item.altBuild.href}" target="_blank" rel="noopener">
+                <img src="${item.altBuild.image}" alt="" loading="lazy">
+                <span>${item.altBuild.label}</span>
+              </a>
+            </div>
+            <a class="wl-alt-link" href="${item.altBuild.href}" target="_blank" rel="noopener">${item.altBuild.linkText || 'Alternate build instructions'} &#8599;</a>` : ''}
           </div>
           <div class="wl-card-right">
             <span class="wl-card-price">${item.retail > 0 ? fmt(item.retail) : 'TBD'}</span>

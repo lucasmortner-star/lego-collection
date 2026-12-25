@@ -46,7 +46,7 @@ const WISHLIST_DATA = {
     // ===== HARRY POTTER =====
 
     // ===== MARVEL =====
-    { setNumber: "76210", name: "Hulkbuster", theme: "Marvel", category: "MARVEL", pieces: 4049, retail: 516, used: 368, priority: "Medium", notes: "Retired 2022 display set (Avengers: Age of Ultron), 4,049 pieces, comes with an Iron Man minifig. BrickLink 6-month sales (Dec 4): New ~$516 (30 sold), Used ~$368 (5 sold). Original MSRP $549.99" },
+    { setNumber: "76210", name: "Hulkbuster", theme: "Marvel", category: "MARVEL", pieces: 4049, retail: 516, used: 368, priority: "Medium", altBuild: { label: "Alternate build by Ransom_Fern", linkText: "Ransom_Fern's Mark 44 alternate build instructions (Rebrickable)", href: "https://rebrickable.com/mocs/MOC-149429/Ransom_Fern/76210-iron-man-mark-44-hulkbuster-alternate-build/#details", image: "images/moc-149429-hulkbuster.jpg" }, notes: "Retired 2022 display set (Avengers: Age of Ultron), 4,049 pieces, comes with an Iron Man minifig. Plan: build Ransom_Fern's alternate Mark 44 from the same pieces (MOC-149429, uses only this set). BrickLink 6-month sales (Dec 4): New ~$516 (30 sold), Used ~$368 (5 sold). Original MSRP $549.99" },
 
     // ===== LORD OF THE RINGS / THE HOBBIT =====
     { setNumber: "79006", name: "The Council of Elrond", theme: "Lord of the Rings", category: "LOTR", pieces: 243, retail: 191, used: 90, priority: "Low", notes: "Retired 2013 — BrickEconomy New ~$191, Used ~$90 (Nov 9; BrickLink refresh pending) (was $19.99 MSRP), Rivendell council scene" },
