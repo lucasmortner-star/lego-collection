@@ -25,7 +25,10 @@ const DEALS = [
     "listed": "Listed 19 hours ago",
     "asking": 123,
     "checked": "2026-12-25",
-    "status": "New",
+    "status": "Passed",
+    "statusChanged": "2026-12-25",
+    "passedBy": "Alex",
+    "passReason": "That's not the actual price. They just put 123",
     "photos": [
       {
         "src": "01.jpg",
