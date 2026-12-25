@@ -1,5 +1,9 @@
 // LEGO.com (US) launch and exit dates per set, from Brickset. Exit dates in the future are LEGO's expected retirement.
 const SET_DATES = {
+  "75419": {"launch":"2025-10-01"},
+  "76348": {"launch":"2026-10-04"},
+  "11388": {"launch":"2026-11-01"},
+  "21376": {"launch":"2026-03-01"},
   "10188": {"launch":"2008-09-01","exit":"2010-12-31"},
   "10236": {"launch":"2013-09-01","exit":"2016-12-31"},
   "10237": {"launch":"2013-07-01","exit":"2015-07-31"},
