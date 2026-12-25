@@ -939,7 +939,9 @@
       s.unable ? '<span class="tb-tag tb-tag-missing">Unable to complete</span>' : s.possible ? '<span class="tb-tag tb-tag-maybe">Not sure we have it</span>' : s.review ? '<span class="tb-tag tb-tag-old">Needs review</span>' : s.needsParts ? '<span class="tb-tag tb-tag-missing">Needs parts</span>' : s.rebuild ? '<span class="tb-tag tb-tag-old">Rebuild</span>' : '',
       missing ? `<span class="tb-tag tb-tag-missing">${missing} missing</span>` : '',
       s.checked ? `<span class="tb-tag tb-tag-checked">${s.checkedFull ? '&#10003; ' : ''}${checkedLabel(s)}</span>` : '',
-      s.builtBy && s.builtBy.length ? `<span class="tb-tag">${s.builtBy.join(' & ')}</span>` : ''
+      s.builtBy && s.builtBy.length ? `<span class="tb-tag">${s.builtBy.join(' & ')}</span>` : '',
+      // plannedBy: who will build it. Move it to builtBy once it's built (builtBy earns credit on the Builders page)
+      s.plannedBy && s.plannedBy.length ? `<span class="tb-tag">For ${s.plannedBy.join(' & ')}</span>` : ''
     ].join('');
     const instr = instructionsUrl(s);
     return `<div class="tb-card ph-clickable" data-set="${s.setNumber}">
