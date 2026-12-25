@@ -15,6 +15,357 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1782101270143599",
+    "added": "2026-12-25",
+    "url": "https://www.facebook.com/marketplace/item/1782101270143599/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars 75435 Separatist MTT, 75413 Republic Juggernaut, Fortnite 77076 Durrr Burger and a Bo-Katan promo (new in packaging)",
+    "location": "Hamden, CT",
+    "miles": 28,
+    "listed": "Listed 19 hours ago",
+    "asking": 123,
+    "checked": "2026-12-25",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "75413 Republic Juggernaut and 75435 Battle of Felucia Separatist MTT"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "75435 Battle of Felucia Separatist MTT"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "77076 Durrr Burger Restaurant"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "Bo-Katan Best Buy exclusive bag"
+      }
+    ],
+    "estimate": {
+      "low": 215,
+      "high": 310
+    },
+    "verdict": "Deal",
+    "offer": 110,
+    "summary": "Four new LEGO items: two large Star Wars sets, the Fortnite Durrr Burger and a small Best Buy Bo-Katan build. The description says the lot includes all four, and at $123 that is less than half of what they are worth, with the two Star Wars sets making up most of it. Be careful, though: $123 looks like a made-up placeholder price, the seller writes \"send me offers\", the account dates from 2024, and the photos show more than one copy of some items. Ask first whether $123 really buys all four, and check the box seals before paying.",
+    "items": [
+      {
+        "what": "75435 Battle of Felucia Separatist MTT (new in box)",
+        "value": [
+          97,
+          133
+        ],
+        "note": "BrickLink average $97 used, $133 new"
+      },
+      {
+        "what": "75413 Republic Juggernaut (new in box)",
+        "value": [
+          88,
+          122
+        ],
+        "note": "BrickLink average $88 used, $122 new"
+      },
+      {
+        "what": "77076 Durrr Burger Restaurant (new in box)",
+        "value": [
+          25,
+          40
+        ],
+        "note": "BrickLink new average $36, from only 5 sales"
+      },
+      {
+        "what": "5010391 Best Buy exclusive Bo-Katan (sealed bag, 133 pieces)",
+        "value": [
+          5,
+          15
+        ],
+        "note": "rough guess, no sales price looked up"
+      }
+    ]
+  },
+  {
+    "id": "fb-2320328661877820",
+    "added": "2026-12-25",
+    "url": "https://www.facebook.com/marketplace/item/2320328661877820/",
+    "source": "Facebook Marketplace",
+    "title": "Three bins of mixed LEGO with Star Wars 75354 Coruscant Guard Gunship (in numbered bags)",
+    "location": "Redding, CT",
+    "miles": 10,
+    "listed": "Listed 14 hours ago",
+    "asking": 300,
+    "checked": "2026-12-25",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 140% of the estimated value. Too much for unsorted bins with an unchecked gunship. It would be worth another look at around $120, since Redding is close and the seller takes offers.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "One of the bins, with the 75354 bags and box"
+      }
+    ],
+    "estimate": {
+      "low": 160,
+      "high": 270
+    },
+    "verdict": "Pass",
+    "offer": 120,
+    "summary": "Three storage bins of mixed older LEGO, plus the 75354 Coruscant Guard Gunship with its box, manual and numbered bags. The gunship is the main value, but the seller has not checked that it is complete and its minifigures can't be seen in the photos. The bins hold castle wall pieces, big wheels, plates, Technic and a few loose figures, with some K'NEX and Monopoly cards mixed in. There are very few built sets to identify. The seller is open to offers and it is close by.",
+    "items": [
+      {
+        "what": "75354 Coruscant Guard Gunship (box, manual, numbered bags, not checked)",
+        "value": [
+          60,
+          95
+        ],
+        "note": "BrickLink used average $87; minifigures not seen"
+      },
+      {
+        "what": "About 25 to 30 lb of loose LEGO in three bins",
+        "value": [
+          85,
+          145
+        ],
+        "note": "weight guessed from photos; some other brands and Technic mixed in"
+      },
+      {
+        "what": "Loose minifigures and figure parts",
+        "value": [
+          15,
+          30
+        ],
+        "note": "only a handful visible"
+      }
+    ]
+  },
+  {
+    "id": "fb-1717882956682065",
+    "added": "2026-12-25",
+    "url": "https://www.facebook.com/marketplace/item/1717882956682065/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO minifigure lot: Jack Skellington, Garmadon, Parademon, a castle knight, a horse and two others",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 8 hours ago",
+    "asking": 65,
+    "checked": "2026-12-25",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 137% of the estimated value. The seller prices these at about BrickLink averages, and Cheshire is a long drive for a few figures.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All seven items, one photo each"
+      }
+    ],
+    "estimate": {
+      "low": 30,
+      "high": 65
+    },
+    "verdict": "Pass",
+    "summary": "Six minifigures and a black horse with armour, sold one by one or $60 for all (the listing price is $65). Jack Skellington is the best of them, but there are two versions with different prices and the photo doesn't settle which one this is. The green and blue figure is from Minecraft, so it isn't counted. The seller says the prices are close to BrickLink averages, which leaves no room for a deal.",
+    "items": [
+      {
+        "what": "Jack Skellington",
+        "value": [
+          10,
+          28
+        ],
+        "note": "the Ideas version averages $28 used; can't tell which version this is"
+      },
+      {
+        "what": "Lord Garmadon (Ninjago)",
+        "value": [
+          5,
+          9
+        ],
+        "note": "estimate"
+      },
+      {
+        "what": "Parademon with extended wings (sh0431)",
+        "value": [
+          3,
+          4
+        ],
+        "note": "BrickLink used average $3"
+      },
+      {
+        "what": "Castle knight with gold helmet",
+        "value": [
+          4,
+          8
+        ],
+        "note": "probably from a collectible series"
+      },
+      {
+        "what": "Black horse with armour",
+        "value": [
+          5,
+          10
+        ],
+        "note": "estimate"
+      },
+      {
+        "what": "All-black figure with grey torso print",
+        "value": [
+          3,
+          6
+        ],
+        "note": "not identified"
+      }
+    ]
+  },
+  {
+    "id": "fb-3066732657017171",
+    "added": "2026-12-25",
+    "url": "https://www.facebook.com/marketplace/item/3066732657017171/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Wampa figure",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 8 hours ago",
+    "asking": 50,
+    "checked": "2026-12-25",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 152% of the estimated value. Used Wampas average about $33 on BrickLink.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The Wampa"
+      }
+    ],
+    "estimate": {
+      "low": 28,
+      "high": 38
+    },
+    "verdict": "Pass",
+    "summary": "Just the Wampa creature from the Hoth sets, complete with both horns and arms. Used ones average about $33 on BrickLink, so $50 is well over the going rate.",
+    "items": [
+      {
+        "what": "Wampa, white (as in 8089 Hoth Wampa Cave)",
+        "value": [
+          28,
+          38
+        ],
+        "note": "BrickLink used average $33 from 95 sales"
+      }
+    ]
+  },
+  {
+    "id": "fb-1696152465321300",
+    "added": "2026-12-25",
+    "url": "https://www.facebook.com/marketplace/item/1696152465321300/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Dewback creature",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 8 hours ago",
+    "asking": 30,
+    "checked": "2026-12-25",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 107% of the estimated value. Full price for a single creature, and a long drive for it.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The Dewback with its reins"
+      }
+    ],
+    "estimate": {
+      "low": 24,
+      "high": 32
+    },
+    "verdict": "Fair",
+    "summary": "A sand green Dewback with a brown bridle. The seller says it came from a Jabba set, but it matches the one in 4501 Mos Eisley Cantina. It looks in good shape. Used ones average about $28 on BrickLink, so this is full price for one creature.",
+    "items": [
+      {
+        "what": "Dewback, sand green, long tail (as in 4501 Mos Eisley Cantina)",
+        "value": [
+          24,
+          32
+        ],
+        "note": "BrickLink used average $28 from 21 sales"
+      }
+    ]
+  },
+  {
+    "id": "fb-1910221036825196",
+    "added": "2026-12-25",
+    "url": "https://www.facebook.com/marketplace/item/1910221036825196/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Jurassic World 75919 Indominus Rex Breakout (open damaged box, no manual)",
+    "location": "Wolcott, CT",
+    "miles": 27,
+    "listed": "Listed 19 hours ago",
+    "asking": 500,
+    "checked": "2026-12-25",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 164% of the estimated value. That is more than sealed copies sell for, and this one is open with no manual.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The damaged 75919 box"
+      }
+    ],
+    "estimate": {
+      "low": 230,
+      "high": 380
+    },
+    "verdict": "Pass",
+    "summary": "The big 2015 Jurassic World set with the Indominus rex. The seller says the contents are all new, but the box is open and damaged, there is no manual, and the only photo shows the outside of the box. Sealed copies average about $439 on BrickLink and used ones about $234, so $500 is more than even a sealed one.",
+    "items": [
+      {
+        "what": "75919 Indominus Rex Breakout (open box, no manual, contents not shown)",
+        "value": [
+          230,
+          380
+        ],
+        "note": "BrickLink average $234 used, $439 new"
+      }
+    ]
+  },
+  {
+    "id": "fb-1880093956395857",
+    "added": "2026-12-25",
+    "url": "https://www.facebook.com/marketplace/item/1880093956395857/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Icons Bookstore Book Nook 11379 (new, unopened)",
+    "location": "Newtown, CT",
+    "miles": 2,
+    "listed": "Listed a day ago",
+    "asking": 120,
+    "checked": "2026-12-25",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 94% of the estimated value. It is $30 under retail and right in town, but the price is firm and close to what new copies sell for.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The unopened 11379 box"
+      }
+    ],
+    "estimate": {
+      "low": 115,
+      "high": 140
+    },
+    "verdict": "Fair",
+    "summary": "A new, unopened Bookstore Book Nook with light wear on the box. It retails for $149.99, and new copies have averaged about $129 on BrickLink. The price is firm and cash only. It is right in Newtown, so it is a fair way to save $30 off retail, but not a deal.",
+    "items": [
+      {
+        "what": "11379 Bookstore Book Nook (new)",
+        "value": [
+          115,
+          140
+        ],
+        "note": "BrickLink new average $129, from only 4 sales; retail $149.99"
+      }
+    ]
+  },
+  {
     "id": "fb-1544030654249462",
     "added": "2026-12-24",
     "url": "https://www.facebook.com/marketplace/item/1544030654249462/",
