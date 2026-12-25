@@ -605,6 +605,35 @@
     // Within each category, sort by priority: High → Medium → Low
     const priorityOrder = { 'High': 0, 'Medium': 1, 'Low': 2 };
 
+    // Collapsed theme groups are remembered on this device
+    const WL_COLLAPSE_KEY = 'wlCollapsedCats';
+    let collapsedWl = [];
+    try { collapsedWl = JSON.parse(localStorage.getItem(WL_COLLAPSE_KEY) || '[]'); } catch (e) { /* storage unavailable */ }
+    if (!grid.dataset.collapseBound) {
+      grid.dataset.collapseBound = '1';
+      const toggle = header => {
+        const cat = header.dataset.wlCat;
+        let list = [];
+        try { list = JSON.parse(localStorage.getItem(WL_COLLAPSE_KEY) || '[]'); } catch (e) {}
+        const nowCollapsed = !header.classList.contains('collapsed');
+        list = list.filter(c => c !== cat);
+        if (nowCollapsed) list.push(cat);
+        try { localStorage.setItem(WL_COLLAPSE_KEY, JSON.stringify(list)); } catch (e) {}
+        header.classList.toggle('collapsed', nowCollapsed);
+        header.setAttribute('aria-expanded', String(!nowCollapsed));
+        const items = header.nextElementSibling;
+        if (items && items.classList.contains('wl-cat-items')) items.classList.toggle('collapsed', nowCollapsed);
+      };
+      grid.addEventListener('click', e => {
+        const h = e.target.closest('.wl-category-header[data-wl-cat]');
+        if (h) toggle(h);
+      });
+      grid.addEventListener('keydown', e => {
+        const h = e.target.closest('.wl-category-header[data-wl-cat]');
+        if (h && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(h); }
+      });
+    }
+
     let html = '';
     catKeys.forEach(catKey => {
       const meta = WL_CATEGORIES[catKey] || DEFAULT_CAT;
@@ -614,13 +643,15 @@
         return pa - pb;
       });
 
-      html += `<div class="wl-category-header">
+      const isCollapsed = collapsedWl.includes(catKey);
+      html += `<div class="wl-category-header${isCollapsed ? ' collapsed' : ''}" data-wl-cat="${catKey}" role="button" tabindex="0" aria-expanded="${!isCollapsed}" title="${isCollapsed ? 'Show' : 'Hide'} ${meta.label}">
+        <span class="wl-cat-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         <h2><span class="wl-cat-icon" style="color:${meta.color}">${meta.icon}</span> ${meta.label}</h2>
         <span class="wl-cat-count">${countLabel(sorted)}</span>
         <div class="wl-cat-line"></div>
       </div>`;
 
-      html += sorted.map(item => {
+      html += `<div class="wl-cat-items${isCollapsed ? ' collapsed' : ''}">` + sorted.map(item => {
         const prioClass = (item.priority || 'Medium').toLowerCase();
         const piecesStr = item.pieces ? `${item.pieces.toLocaleString()} pcs` : '';
         const notesHtml = item.notes ? `<div class="wl-card-notes">${item.notes}</div>` : '';
@@ -660,9 +691,9 @@
             <span class="wl-priority-badge ${prioClass}">${item.priority || 'Medium'}</span>
           </div>
         </div>`;
-      }).join('');
+      }).join('') + `</div>`;
 
-      // Totals row under each group: new and used
+      // Totals row under each group: new and used (stays visible when the group is collapsed)
       {
         const newTotal = sorted.reduce((a, i) => a + (i.retail || 0), 0);
         const usedTotal = sorted.reduce((a, i) => a + (i.used || 0), 0);

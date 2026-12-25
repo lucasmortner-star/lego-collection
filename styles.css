@@ -3313,3 +3313,12 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .wl-compare-fig:hover { border-color: var(--text-muted); }
 .wl-alt-link { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; }
 @media (max-width: 600px) { .wl-compare-fig img { height: 120px; } }
+
+/* Collapsible wishlist theme groups */
+.wl-category-header[data-wl-cat] { cursor: pointer; user-select: none; }
+.wl-category-header[data-wl-cat]:hover h2 { opacity: .8; }
+.wl-category-header[data-wl-cat]:focus-visible { outline: 2px solid var(--border); outline-offset: 4px; border-radius: 6px; }
+.wl-cat-chevron { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 6px; background: var(--bg-secondary); border: 1px solid var(--border); font-size: 13px; line-height: 1; color: var(--text-primary); transition: transform .15s ease; flex-shrink: 0; }
+.wl-category-header.collapsed .wl-cat-chevron { transform: rotate(-90deg); }
+.wl-cat-items { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.wl-cat-items.collapsed { display: none; }
