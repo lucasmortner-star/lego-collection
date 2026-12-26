@@ -1060,18 +1060,20 @@
         <div class="mf-stat-sub">logged on these sets</div>
       </div>`;
     const bySize = list => list.slice().sort((a, b) => (b.pieces || 0) - (a.pieces || 0));
+    // Possible and unable sets: most valuable first
+    const byValue = list => list.slice().sort((a, b) => tbValue(b) - tbValue(a) || (b.pieces || 0) - (a.pieces || 0));
     // Possible builds that came from a minifig clue (clue: "<id>") go in a folder per clue, closed until clicked
     const clues = LEGO_DATA.possibleClues || [];
     const groupBody = g => {
       if (!g.extra) return `<div class="tb-grid">${bySize(g.list).map(toBuildCard).join('')}</div>`;
       const loose = g.list.filter(s => !s.clue || !clues.some(c => c.id === s.clue));
       const folders = clues.map(c => ({ c, list: g.list.filter(s => s.clue === c.id) })).filter(f => f.list.length);
-      return (loose.length ? `<div class="tb-grid">${bySize(loose).map(toBuildCard).join('')}</div>` : '') +
+      return (loose.length ? `<div class="tb-grid">${byValue(loose).map(toBuildCard).join('')}</div>` : '') +
         (folders.length ? `<h4 class="tb-folders-title">From minifigs we have</h4>` : '') +
         folders.map(f => `<details class="tb-folder">
           <summary><span class="tb-folder-icon">&#128193;</span><span class="tb-folder-title">${f.c.title}</span><span class="tb-folder-count">${f.list.length} sets</span></summary>
           <p class="tb-folder-have">${f.c.have}</p>
-          <div class="tb-grid">${f.list.map(toBuildCard).join('')}</div>
+          <div class="tb-grid">${byValue(f.list).map(toBuildCard).join('')}</div>
         </details>`).join('');
     };
     document.getElementById('tbBoard').innerHTML = groups.filter(g => g.list.length).map(g => `
