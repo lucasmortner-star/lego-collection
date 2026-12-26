@@ -8901,7 +8901,7 @@ const DEALS = [
       { src: "18-hagrids-hut.jpg", caption: "Hogwarts, Hagrid's Hut, London Escape" },
       { src: "19-table-minifigs.jpg", caption: "Table minifigs and Hagrid's Hut" },
       { src: "20-cantina-planes.jpg", caption: "Cantina, planes, Racers car" },
-      { src: "23-plates.jpg", caption: "Plates: Harry Potter, Hobbit, castle knights, skeletons" },
+      { src: "23-plates.jpg", caption: "Bowls: we only bought the Harry Potter one (top right)" },
       { src: "25-7256-box.jpg", caption: "7256 box (contents not shown)" },
       { src: "26-loose-figs-matched.jpg", caption: "Best loose minifigs matched to BrickLink" }
     ],
@@ -9204,7 +9204,7 @@ const DEALS = [
     boughtOn: "2026-12-26",
     lot: "fb-2026-12-26",
     photos: [],
-    summary: "Everything from the Shelton seller except the Lord of the Rings bowl, for $425: the big set lot, the minifigures, the X-wing and the Razor Crest lot."
+    summary: "From the Shelton seller for $425: the big set lot, the minifigures, the Harry Potter bowl, the X-wing and the Razor Crest lot. Not bought: the Lord of the Rings, skeleton and castle bowls."
   },
   {
     id: "fb-2026-11-25",
