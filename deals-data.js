@@ -8875,12 +8875,12 @@ const DEALS = [
     checked: "2026-12-26",
     status: "Considering",
     sellerSays: "Huge lot of various Lego sets. Pirates of the Caribbean, Star Wars, Ninjago and a lot more. Includes some minifigures but not all. Any offers will be considered, looking to get rid of ASAP to clear up space.",
-    estimate: { low: 840, high: 1150, complete: 1450 },
+    estimate: { low: 520, high: 645, complete: 890 },
     verdict: "Deal",
-    verdictNote: "The seller's Dec 26 photos add an X-wing, a Razor Crest, the Batman Funhouse, Hagrid's Hut and a lot of minifigs. $220 is about 20–26% of what's shown. Confirm that everything in the photos is included.",
+    verdictNote: "$220 is about 35–40% of what's on the table. The seller has separate listings for the minifig boards ($175), the X-wing ($20) and the Razor Crest lot ($80), so those aren't part of this price. The Batman Funhouse, the plates of loose minifigs and the 7256 box aren't in any listing we've seen, so ask about them.",
     offer: 220,
     maxPay: 220,
-    message: "These look great, thanks! Just to confirm, is everything in the photos included for $220 (the minifigs, X-wing, drawers and bin too)? If so, I'll take it and can pick up in Shelton whenever is good for you.",
+    message: "Thanks for all the photos! I saw you have a few separate listings too. Would you do $400 for everything in the photos: the big lot, the minifigures, the X-wing, the Razor Crest lot, and the Batman set and loose figures in the drawers? I can pick it all up in one trip.",
     photos: [
       { src: "01-table.jpg", caption: "The whole lot" },
       { src: "02-hogwarts-side.jpg", caption: "Hogwarts, Fight for the Dagger, Swamp Speeder, Small Cottage" },
@@ -8896,31 +8896,15 @@ const DEALS = [
       { src: "12-london-building.jpg", caption: "London Escape building" },
       { src: "13-swamp-speeder.jpg", caption: "Republic Swamp Speeder" },
       { src: "14-cantina-sarlacc.jpg", caption: "Mos Eisley Cantina and the Sarlacc pit" },
-      { src: "15-x-wing.jpg", caption: "X-wing with Luke, Jek Porkins and R2-D2" },
-      { src: "16-razor-crest.jpg", caption: "The Razor Crest, partly apart, plus an unidentified base" },
       { src: "17-funhouse.jpg", caption: "Batman Funhouse Escape with Joker and Harley" },
       { src: "18-hagrids-hut.jpg", caption: "Hogwarts, Hagrid's Hut, London Escape" },
       { src: "19-table-minifigs.jpg", caption: "Table minifigs and Hagrid's Hut" },
       { src: "20-cantina-planes.jpg", caption: "Cantina, planes, Racers car" },
-      { src: "21-minifig-board.jpg", caption: "Minifig board: Indiana Jones, Harry Potter, heroes" },
-      { src: "22-atlantis-board.jpg", caption: "Atlantis divers, Lotso, chili costumes" },
       { src: "23-plates.jpg", caption: "Plates: Harry Potter, Hobbit, castle knights, skeletons" },
-      { src: "24-bulk-bin.jpg", caption: "Bin of loose parts" },
       { src: "25-7256-box.jpg", caption: "7256 box (contents not shown)" }
     ],
     checklistImage: "minifig-checklist.jpg",
     sets: [
-      { setNumber: "9493", name: "X-wing Starfighter", theme: "Star Wars", year: 2012, used: 39, asShown: [30, 40], sure: true,
-        note: "Built and looks close to complete.",
-        figs: [["sw0295", "Luke Skywalker", true], ["sw0372", "Jek Porkins", true], ["sw0217", "R2-D2", true], ["sw0373", "R5-D8"]] },
-      { setNumber: "6857", name: "The Dynamic Duo Funhouse Escape", theme: "Super Heroes", year: 2012, used: 86, asShown: [40, 55], sure: true,
-        note: "Most of the funhouse is in a drawer. Track, roller coaster car and motorcycle not seen. Robin is in pieces, and the Batman is a different version.",
-        figs: [["sh0005", "The Joker", true], ["sh0024", "Harley Quinn", true], ["sh0011", "Robin"], ["sh0025", "Batman"], ["sh0008", "The Riddler"]] },
-      { setNumber: "75292", name: "The Razor Crest", theme: "Star Wars", year: 2020, used: 86, asShown: [30, 45], sure: true,
-        note: "Hull is mostly together with one engine off. The second engine and the minifigs aren't in the photos.",
-        figs: [["sw1057", "The Mandalorian"], ["sw1113", "Grogu"], ["sw1114", "Greef Karga"], ["sw1115", "IG-11"], ["sw1116", "Scout Trooper"]] },
-      { setNumber: "7256", name: "Jedi Starfighter & Vulture Droid", theme: "Star Wars", year: 2005, used: 51, asShown: [5, 45], sure: true,
-        note: "Only the worn box is shown. Ask if the set is inside.", figs: [] },
       { setNumber: "4738", name: "Hagrid's Hut", theme: "Harry Potter", year: 2010, used: 26, asShown: [18, 25], sure: true,
         note: "Gray stone hut with the green lower roof. The big spider isn't in the photos.",
         figs: [["hp111", "Rubeus Hagrid", true], ["hp112", "Ron Weasley", true], ["hp095", "Hermione Granger", true], ["hp094", "Harry Potter"]] },
@@ -8962,18 +8946,6 @@ const DEALS = [
         figs: [] }
     ],
     otherFigs: [
-      { name: "Indiana Jones x4 or more, plus one in the white tuxedo jacket (wrong legs)", from: "2008–09 sets, $5–18 each" },
-      { name: "Cairo Swordsman, Cairo Thug, Irina Spalko, German Soldier", from: "Indiana Jones sets, $3–7 each" },
-      { name: "Bellatrix Lestrange and Molly Weasley", from: "4840 The Burrow, about $17 and $8" },
-      { name: "Scarlet Witch", from: "Marvel minifig series, about $12" },
-      { name: "Iron Man (Mark 42) and Batman with wings", from: "Super Heroes sets, $7–8 each" },
-      { name: "About 10 Atlantis divers", from: "about $1.50 each" },
-      { name: "6 chili costumes, 4 trophy winners, other series figures", from: "collectible minifig series" },
-      { name: "Lotso, Patrick, Steve, Aurora", from: "various" },
-      { name: "Gandalf (no hat), Bilbo x3 and other Hobbit figures", from: "The Hobbit / Lord of the Rings" },
-      { name: "3 dragon-shield knights, a bull knight and a gold-armor king", from: "Castle" },
-      { name: "Bowl of Harry Potter figures: students, Dobby, two more Hagrids", from: "various" },
-      { name: "Bowl of skeletons", from: "mostly loose parts" },
       { name: "Dastan, shirtless", from: "7570 The Ostrich Race" },
       { name: "Seso (different helmet)", from: "7570 The Ostrich Race" },
       { name: "Sheikh Amar? (no turban)", from: "7570 The Ostrich Race" },
@@ -8991,18 +8963,131 @@ const DEALS = [
       { what: "Blue Racers car", value: [5, 15] },
       { what: "Red biplane and white seaplane", value: [10, 20] },
       { what: "White-and-blue and tan arched Prince of Persia pieces, tan obelisk with gold head", value: [10, 25] },
-      { what: "Red hot rod with two figures", value: [5, 10] },
-      { what: "Bin of loose and half-built parts", value: [25, 45] },
-      { what: "Black-framed base with dark orange tiles, bagged pieces, red and white fighter in the gold box", value: [0, 0] }
+      { what: "Red hot rod with two figures", value: [5, 10] }
     ],
-    minifigValue: [250, 380],
+    minifigValue: [60, 100],
     checklist: [
-      "Confirm the boards of minifigs, X-wing, drawers and bin are all included for $220.",
-      "Ask if the 7256 set is inside its box.",
-      "Look for the Razor Crest's second engine and minifigs (Mandalorian, Grogu, IG-11).",
-      "Look for Robin's body, the Riddler, and the Funhouse track and motorcycle.",
+      "Ask what's included: the Batman Funhouse (6857), the plates of loose minifigs and the 7256 box aren't in any listing we've seen.",
+      "Make sure the Skull Truck, The Mill and the London Escape are mostly complete. They hold the most value.",
       "Look for the London Escape cart with the white horse, and the missing Ninjago and Pirates figures."
     ]
+  }
+  ,
+  {
+    id: "fb-1056761413671090",
+    added: "2026-12-26",
+    title: "Lego 9493 X-wing Starfighter",
+    url: "https://www.facebook.com/marketplace/item/1056761413671090/",
+    source: "Facebook Marketplace",
+    location: "Shelton, CT", miles: 16,
+    asking: 20, askingWas: 30,
+    condition: "Used - like new",
+    listed: "Listed about 18 weeks before we looked. Same seller as the $220 lot.",
+    checked: "2026-12-26",
+    status: "Considering",
+    sellerSays: "Lego starwars set 9493 x wing star fighter",
+    estimate: { low: 30, high: 40, complete: 39 },
+    verdict: "Deal",
+    verdictNote: "$20 is about half of what it sells for used ($39). Looks nearly complete, with Luke, Jek Porkins and R2-D2.",
+    offer: 20,
+    maxPay: 20,
+    photos: [
+      { src: "15-x-wing.jpg", caption: "X-wing with Luke, Jek Porkins and R2-D2" }
+    ],
+    sets: [
+      { setNumber: "9493", name: "X-wing Starfighter", theme: "Star Wars", year: 2012, used: 39, asShown: [30, 40], sure: true,
+        note: "Built and looks close to complete.",
+        figs: [["sw0295", "Luke Skywalker", true], ["sw0372", "Jek Porkins", true], ["sw0217", "R2-D2", true], ["sw0373", "R5-D8"]] }
+    ],
+    otherFigs: [
+
+    ],
+    unidentified: [
+
+    ],
+    minifigValue: [12, 14],
+    checklist: ["Check for R5-D8 and the stickers."]
+  }
+  ,
+  {
+    id: "fb-2407390979752975",
+    added: "2026-12-26",
+    title: "Lego minifigures 50+",
+    url: "https://www.facebook.com/marketplace/item/2407390979752975/",
+    source: "Facebook Marketplace",
+    location: "Shelton, CT", miles: 16,
+    asking: 175,
+    condition: "Used - Good",
+    listed: "Listed about 18 weeks before we looked. Same seller as the $220 lot.",
+    checked: "2026-12-26",
+    status: "Considering",
+    sellerSays: "Lot of random Lego minifigures looking to sell all together. Includes some rare and expensive figures. Will consider offers but no lowball.",
+    estimate: { low: 200, high: 270, complete: 270 },
+    verdict: "Fair",
+    verdictNote: "$175 is about 75% of value, so it is only worth it as part of a bundle. Best figures: tan-shirt Indiana Jones, Bellatrix, Scarlet Witch.",
+    offer: 120,
+    maxPay: 140,
+    photos: [
+      { src: "21-minifig-board.jpg", caption: "Indiana Jones, Harry Potter, heroes, series figures" },
+      { src: "22-atlantis-board.jpg", caption: "Atlantis divers, Lotso, chili costumes" }
+    ],
+    sets: [
+
+    ],
+    otherFigs: [
+      { name: "Indiana Jones x4 or more, plus one in the white tuxedo jacket (wrong legs)", from: "2008–09 sets, $5–18 each" },
+      { name: "Cairo Swordsman, Cairo Thug, Irina Spalko, German Soldier", from: "Indiana Jones sets, $3–7 each" },
+      { name: "Bellatrix Lestrange and Molly Weasley", from: "4840 The Burrow, about $17 and $8" },
+      { name: "Scarlet Witch", from: "Marvel minifig series, about $12" },
+      { name: "Iron Man (Mark 42) and Batman with wings", from: "Super Heroes sets, $7–8 each" },
+      { name: "About 10 Atlantis divers", from: "about $1.50 each" },
+      { name: "6 chili costumes, 4 trophy winners, other series figures", from: "collectible minifig series" },
+      { name: "Lotso, Patrick, Steve, Aurora", from: "various" }
+    ],
+    unidentified: [
+
+    ],
+    minifigValue: [200, 270],
+    checklist: ["Check the faces, capes and cracked arms on the Indiana Jones and Harry Potter figures."]
+  }
+  ,
+  {
+    id: "fb-2050324619181156",
+    added: "2026-12-26",
+    title: "Giant Lego lot (Star Wars, Marvel, Minecraft)",
+    url: "https://www.facebook.com/marketplace/item/2050324619181156/",
+    source: "Facebook Marketplace",
+    location: "Shelton, CT", miles: 16,
+    asking: 80, askingWas: 100,
+    condition: "Used - Good",
+    listed: "Listed about 18 weeks before we looked. Same seller as the $220 lot.",
+    checked: "2026-12-26",
+    status: "Considering",
+    sellerSays: "Huge lot of Legos with some nearly complete sets like the Razor Crest. No minifigures. Sets should be complete. Majority Star Wars.",
+    estimate: { low: 100, high: 150, complete: 205 },
+    verdict: "Fair",
+    verdictNote: "$80 is about 65% of value. We already have the 2026 Razor Crest, so this is mostly resale and parts.",
+    offer: 60,
+    maxPay: 80,
+    photos: [
+      { src: "16-razor-crest.jpg", caption: "Razor Crest and the Trash Compactor base" },
+      { src: "24-bulk-bin.jpg", caption: "Bin of loose parts" }
+    ],
+    sets: [
+      { setNumber: "75292", name: "The Razor Crest", theme: "Star Wars", year: 2020, used: 86, asShown: [45, 60], sure: true,
+        note: "Both engines show in the listing photos; one is off in the newest photo. No minifigs.",
+        figs: [["sw1057", "The Mandalorian"], ["sw1113", "Grogu"], ["sw1114", "Greef Karga"], ["sw1115", "IG-11"], ["sw1116", "Scout Trooper"]] },
+      { setNumber: "75339", name: "Death Star Trash Compactor Diorama", theme: "Star Wars", year: 2022, used: 61, asShown: [15, 30], sure: false,
+        note: "Black base with a Star Wars nameplate and the matching dark orange and gray floor. Walls not seen assembled. No minifigs.", figs: [] }
+    ],
+    otherFigs: [
+
+    ],
+    unidentified: [
+      { what: "Loose and half-built parts, some Minecraft", value: [40, 60] }
+    ],
+    minifigValue: [0, 0],
+    checklist: ["Check that both Razor Crest engines are there.", "Look for the Trash Compactor walls."]
   }
   ,
   {
