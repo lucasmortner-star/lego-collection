@@ -8877,7 +8877,7 @@ const DEALS = [
     sellerSays: "Huge lot of various Lego sets. Pirates of the Caribbean, Star Wars, Ninjago and a lot more. Includes some minifigures but not all. Any offers will be considered, looking to get rid of ASAP to clear up space.",
     estimate: { low: 520, high: 645, complete: 890 },
     verdict: "Deal",
-    verdictNote: "$220 is about 35–40% of what's on the table. The seller has separate listings for the minifig boards ($175), the X-wing ($20) and the Razor Crest lot ($80), so those aren't part of this price. The Batman Funhouse, the plates of loose minifigs and the 7256 box aren't in any listing we've seen, so ask about them.",
+    verdictNote: "$220 is about 35–40% of what's on the table. The seller has separate listings for the minifig boards ($175), the X-wing ($20) and the Razor Crest lot ($80), so those aren't part of this price. The Batman Funhouse, the plates of loose minifigs and the 7256 box aren't in any listing we've seen, so ask about them. The loose minifigs alone are worth about $200–315 (not counted in the estimate), led by Gloin and probably Oin from The Hobbit.",
     offer: 220,
     maxPay: 220,
     message: "Thanks for all the photos! I saw you have a few separate listings too. Would you do $400 for everything in the photos: the big lot, the minifigures, the X-wing, the Razor Crest lot, and the Batman set and loose figures in the drawers? I can pick it all up in one trip.",
@@ -8901,7 +8901,8 @@ const DEALS = [
       { src: "19-table-minifigs.jpg", caption: "Table minifigs and Hagrid's Hut" },
       { src: "20-cantina-planes.jpg", caption: "Cantina, planes, Racers car" },
       { src: "23-plates.jpg", caption: "Plates: Harry Potter, Hobbit, castle knights, skeletons" },
-      { src: "25-7256-box.jpg", caption: "7256 box (contents not shown)" }
+      { src: "25-7256-box.jpg", caption: "7256 box (contents not shown)" },
+      { src: "26-loose-figs-matched.jpg", caption: "Best loose minifigs matched to BrickLink" }
     ],
     checklistImage: "minifig-checklist.jpg",
     sets: [
@@ -8967,6 +8968,7 @@ const DEALS = [
     ],
     minifigValue: [60, 100],
     checklist: [
+      "Loose plate, if included: check that Gloin (~$48) and Oin (~$58) are there with hair, beards and Oin's cape, plus the two Mirkwood elves and the Lion King.",
       "Ask what's included: the Batman Funhouse (6857), the plates of loose minifigs and the 7256 box aren't in any listing we've seen.",
       "Make sure the Skull Truck, The Mill and the London Escape are mostly complete. They hold the most value.",
       "Look for the London Escape cart with the white horse, and the missing Ninjago and Pirates figures."
