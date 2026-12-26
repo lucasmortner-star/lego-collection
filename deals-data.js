@@ -8904,7 +8904,8 @@ const DEALS = [
       { src: "23-plates.jpg", caption: "Bowls: we only bought the Harry Potter one (top right)" },
       { src: "25-7256-box.jpg", caption: "7256 box (contents not shown)" },
       { src: "26-loose-figs-matched.jpg", caption: "Best loose minifigs matched to BrickLink" },
-      { src: "34-batch1-matches.jpg", caption: "Sets matched from our own photos, December 26" }
+      { src: "34-batch1-matches.jpg", caption: "Sets matched from our own photos, December 26" },
+      { src: "35-batch2-matches.jpg", caption: "Second batch matched from our own photos" }
     ],
     checklistImage: "minifig-checklist.jpg",
     sets: [
@@ -8930,7 +8931,7 @@ const DEALS = [
         note: "Two green-roofed towers and the bridge.",
         figs: [["hp094", "Harry Potter", true], ["hp101", "Dementor", true], ["hp104", "Lucius Malfoy"], ["hp132", "Goyle"], ["hp129", "Neville"], ["hp131", "Prof. Sprout"], ["hp130", "Prof. Lupin"]] },
       { setNumber: "31026", name: "Bike Shop & Cafe", theme: "Creator", year: 2014, used: 64, asShown: [25, 35], sure: true,
-        note: "Only the white café building (left half). Its roof and the blue bike shop aren't in the photos. Not in our collection.",
+        note: "Only the bike shop half. The tan and blue cafe building isn't here. Not in our collection.",
         figs: [["twn211", "Man, black vest"], ["twn213", "Woman, blue shirt"], ["twn212", "Orange hoodie"]] },
       { setNumber: "8091", name: "Republic Swamp Speeder", theme: "Star Wars", year: 2010, used: 45, usedNote: "BrickEconomy", asShown: [20, 30], sure: true,
         note: "Round gray hover base with the big fan engine.",
