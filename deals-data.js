@@ -8877,10 +8877,10 @@ const DEALS = [
     sellerSays: "Huge lot of various Lego sets. Pirates of the Caribbean, Star Wars, Ninjago and a lot more. Includes some minifigures but not all. Any offers will be considered, looking to get rid of ASAP to clear up space.",
     estimate: { low: 500, high: 620, complete: 770 },
     verdict: "Deal",
-    verdictNote: "$220 is about 35–45% of what's there, even with most set minifigs missing. Offer $180, happy at $200–220. Don't lose it over $40.",
-    offer: 180,
+    verdictNote: "$220 is about 35–45% of what's there, even with most set minifigs missing. Paying the $220 asking price is fine. Seller replied Dec 26 and is sending more photos.",
+    offer: 220,
     maxPay: 220,
-    message: "Hi, is this still available? I can pick up in Shelton this week. Would you take $180 cash for everything?",
+    message: "Sounds great, thanks! $220 works for me. I can pick up in Shelton whenever is good for you.",
     photos: [
       { src: "01-table.jpg", caption: "The whole lot" },
       { src: "02-hogwarts-side.jpg", caption: "Hogwarts, Fight for the Dagger, Swamp Speeder, Small Cottage" },
