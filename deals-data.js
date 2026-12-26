@@ -8905,7 +8905,8 @@ const DEALS = [
       { src: "25-7256-box.jpg", caption: "7256 box (contents not shown)" },
       { src: "26-loose-figs-matched.jpg", caption: "Best loose minifigs matched to BrickLink" },
       { src: "34-batch1-matches.jpg", caption: "Sets matched from our own photos, December 26" },
-      { src: "35-batch2-matches.jpg", caption: "Second batch matched from our own photos" }
+      { src: "35-batch2-matches.jpg", caption: "Second batch matched from our own photos" },
+      { src: "36-landspeeder-goat-boat.jpg", caption: "Landspeeder engine covers and Goat Boat hull pieces" }
     ],
     checklistImage: "minifig-checklist.jpg",
     sets: [
