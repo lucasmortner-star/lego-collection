@@ -15,6 +15,331 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1921877499247338",
+    "added": "2026-12-27",
+    "url": "https://www.facebook.com/marketplace/item/1921877499247338/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter Diagon Alley 75978 (built, with instructions) plus a drawer of extra minifigures",
+    "location": "Bristol, CT",
+    "miles": 32,
+    "listed": "Listed 17 hours ago",
+    "asking": 275,
+    "checked": "2026-12-27",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Quality Quidditch Supplies, the Daily Prophet, Ollivanders and Scribbulus, with figures along the front"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Florean Fortescue's, Flourish & Blotts and Weasleys' Wizard Wheezes"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Drawer of extra Harry Potter figures, with a blue Ford Anglia"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "Inside the joke shop and Flourish & Blotts"
+      }
+    ],
+    "estimate": {
+      "low": 355,
+      "high": 445
+    },
+    "verdict": "Fair",
+    "offer": 240,
+    "summary": "The big Diagon Alley set (75978), built and displayed, with instructions but no box. There are well over the 14 figures it came with: more stand on the street and roofs, and a drawer holds roughly 15 to 20 others plus a small blue Ford Anglia. Used copies of the set alone average $344 on BrickLink, so $275 is about 69% of what this looks worth: close to a deal, and it would be one at about $240. It is very dusty, some lamps, signs and chimneys look loose, and nobody has said it is complete, so ask about missing pieces and whether the whole drawer is included. The same seller also lists the Monster Book ($30) and a Harry Potter figure pack ($25), so one offer for everything could work.",
+    "items": [
+      {
+        "what": "75978 Diagon Alley (built, instructions, no box, dusty)",
+        "value": [
+          300,
+          345
+        ],
+        "note": "BrickLink used average $344, range $210 to $437; lower end allows for missing small parts"
+      },
+      {
+        "what": "Extra Harry Potter minifigures, roughly 15 to 20",
+        "value": [
+          45,
+          80
+        ],
+        "note": "count and names are estimates from the photos; some repeat or are missing parts"
+      },
+      {
+        "what": "Blue Ford Anglia and small accessories",
+        "value": [
+          10,
+          20
+        ],
+        "note": "can't tell which set the car is from"
+      }
+    ]
+  },
+  {
+    "id": "fb-29689977803988851",
+    "added": "2026-12-27",
+    "url": "https://www.facebook.com/marketplace/item/29689977803988851/",
+    "source": "Facebook Marketplace",
+    "title": "Bin of loose LEGO with instruction books",
+    "location": "Carmel, NY",
+    "miles": 28,
+    "listed": "Listed 13 hours ago",
+    "asking": 50,
+    "checked": "2026-12-27",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The bin from above"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Side view, showing how full it is"
+      }
+    ],
+    "estimate": {
+      "low": 50,
+      "high": 85
+    },
+    "verdict": "Fair",
+    "offer": 35,
+    "summary": "A clear storage bin about half full of loose LEGO, probably 10 to 14 lb. The colours are good (tan, greys, white, dark red, brown), with several baseplates, crane arms, curved windscreens and what look like City Space rocket parts, and hardly any Friends colours. The seller says the instruction books are still there, but they aren't pictured, so the sets can't be named. Only two or three minifigures are visible. At about 74% of value it is fair; ask for photos of the books first, because the right sets would change the answer.",
+    "items": [
+      {
+        "what": "Loose LEGO, about 10 to 14 lb",
+        "value": [
+          42,
+          65
+        ],
+        "note": "weight guessed from photos"
+      },
+      {
+        "what": "Baseplates, including a printed or tiled red one",
+        "value": [
+          5,
+          10
+        ],
+        "note": "at least four large plates"
+      },
+      {
+        "what": "Instruction books and a few minifigures",
+        "value": [
+          3,
+          10
+        ],
+        "note": "books not pictured"
+      }
+    ]
+  },
+  {
+    "id": "fb-4544239739157893",
+    "added": "2026-12-27",
+    "url": "https://www.facebook.com/marketplace/item/4544239739157893/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter Bricktober minifigure pack 5005254 (opened, with box)",
+    "location": "Bristol, CT",
+    "miles": 32,
+    "listed": "Listed 14 hours ago",
+    "asking": 25,
+    "checked": "2026-12-27",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 86% of the estimated value. Fair, but too small for a 32-mile drive. Only worth adding if you buy the Diagon Alley set from the same seller.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The four figures in their opened box"
+      }
+    ],
+    "estimate": {
+      "low": 24,
+      "high": 34
+    },
+    "verdict": "Fair",
+    "offer": 15,
+    "summary": "The 2018 Bricktober pack of four Harry Potter figures, opened and played with but still in its box. New ones average $32 on BrickLink; the only recent used sale was $35. A fair price, but not worth a 32-mile drive by itself. Same seller as the Diagon Alley set, so ask for it to be thrown in.",
+    "items": [
+      {
+        "what": "5005254 Harry Potter minifigure pack (opened)",
+        "value": [
+          24,
+          34
+        ],
+        "note": "BrickLink new average $32; one used sale at $35"
+      }
+    ]
+  },
+  {
+    "id": "fb-1733627335077998",
+    "added": "2026-12-27",
+    "url": "https://www.facebook.com/marketplace/item/1733627335077998/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Harry Potter Monster Book of Monsters 30628 (built, one cracked piece)",
+    "location": "Bristol, CT",
+    "miles": 32,
+    "listed": "Listed 14 hours ago",
+    "asking": 30,
+    "checked": "2026-12-27",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 214% of the estimated value. Used ones average about $15, and this one has a cracked piece.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The Monster Book, the loose cracked piece and the minifigure"
+      }
+    ],
+    "estimate": {
+      "low": 10,
+      "high": 18
+    },
+    "verdict": "Pass",
+    "offer": 10,
+    "summary": "The promotional Monster Book of Monsters, built, with its minifigure and instructions. One piece is cracked. Used copies average about $15 on BrickLink, so $30 is roughly double. Same seller as the Diagon Alley set, so it could be a throw-in.",
+    "items": [
+      {
+        "what": "30628 Monster Book of Monsters (built, one cracked piece)",
+        "value": [
+          10,
+          18
+        ],
+        "note": "BrickLink used average $15"
+      }
+    ]
+  },
+  {
+    "id": "fb-1145731188288411",
+    "added": "2026-12-27",
+    "url": "https://www.facebook.com/marketplace/item/1145731188288411/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Droideka 75381 (new, unopened)",
+    "location": "South Salem, NY",
+    "miles": 25,
+    "listed": "Listed 13 hours ago",
+    "asking": 45,
+    "checked": "2026-12-27",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 112% of the estimated value. That is close to the normal new price, and used ones average $31.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Back of the unopened box"
+      }
+    ],
+    "estimate": {
+      "low": 31,
+      "high": 49
+    },
+    "verdict": "Pass",
+    "offer": 25,
+    "summary": "An unopened Droideka with a small scratch on one corner of the box. New ones average $49 on BrickLink and used ones $31, so $45 is an ordinary price with little saving.",
+    "items": [
+      {
+        "what": "75381 Droideka (new, unopened)",
+        "value": [
+          31,
+          49
+        ],
+        "note": "BrickLink average $31 used, $49 new"
+      }
+    ]
+  },
+  {
+    "id": "fb-1818049192641187",
+    "added": "2026-12-27",
+    "url": "https://www.facebook.com/marketplace/item/1818049192641187/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Icons Wildflower Bouquet 10313 (new in box; listed as \"Lego Set\")",
+    "location": "Hamden, CT",
+    "miles": 30,
+    "listed": "Listed 19 hours ago",
+    "asking": 50,
+    "checked": "2026-12-27",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 154% of the estimated value. New ones average $40 on BrickLink, so it is over the going rate.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The Wildflower Bouquet box"
+      }
+    ],
+    "estimate": {
+      "low": 25,
+      "high": 40
+    },
+    "verdict": "Pass",
+    "summary": "The Wildflower Bouquet, listed as new with one photo of the box. New ones average $40 on BrickLink and used ones $25. Not our usual theme.",
+    "items": [
+      {
+        "what": "10313 Wildflower Bouquet (new in box)",
+        "value": [
+          25,
+          40
+        ],
+        "note": "BrickLink average $25 used, $40 new"
+      }
+    ]
+  },
+  {
+    "id": "fb-1450884127116891",
+    "added": "2026-12-27",
+    "url": "https://www.facebook.com/marketplace/item/1450884127116891/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Lamborghini Countach 10337, Snoopy's Doghouse 21368 (both new) and Floating Sea Otters (built)",
+    "location": "Norwalk, CT",
+    "miles": 23,
+    "listed": "Listed 21 hours ago",
+    "asking": 350,
+    "checked": "2026-12-27",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 157% of the estimated value. Well over the going rate even for the two new sets. The seller will split the lot, but these aren't our usual themes.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The three boxes: Countach, Snoopy's Doghouse and the sea otters"
+      }
+    ],
+    "estimate": {
+      "low": 185,
+      "high": 260
+    },
+    "verdict": "Pass",
+    "offer": 130,
+    "summary": "Three adult display sets: a new Lamborghini Countach and a new Snoopy's Doghouse, plus the Ideas sea otters, already opened and built, with a torn box. The Countach box is creased. New copies average $154 for the car and $58 for Snoopy, so $350 is well over value. The seller will split them and says prices are negotiable.",
+    "items": [
+      {
+        "what": "10337 Lamborghini Countach (new, creased box)",
+        "value": [
+          110,
+          154
+        ],
+        "note": "BrickLink average $110 used, $154 new"
+      },
+      {
+        "what": "21368 Snoopy's Doghouse (new)",
+        "value": [
+          44,
+          58
+        ],
+        "note": "BrickLink new average $58; one used sale at $44"
+      },
+      {
+        "what": "LEGO Ideas Floating Sea Otters (opened, built)",
+        "value": [
+          31,
+          48
+        ],
+        "note": "rough guess, no sales price looked up; otters themselves not pictured"
+      }
+    ]
+  },
+  {
     "id": "fb-1782101270143599",
     "added": "2026-12-25",
     "url": "https://www.facebook.com/marketplace/item/1782101270143599/",
