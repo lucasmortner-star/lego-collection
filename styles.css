@@ -2958,6 +2958,11 @@ html, body { max-width: 100%; overflow-x: hidden; }
 
 /* Set popup: minifigures that came in the set */
 .sf-wrap { margin-top: 18px; }
+.sp-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.sp-box { flex: 1 1 180px; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; background: var(--bg-secondary); }
+.sp-box span, .sp-box small { display: block; font-size: 12px; color: var(--text-secondary); }
+.sp-box b { display: block; font-size: 20px; color: var(--text-primary); }
+.sf-note.sp-note { margin-bottom: 18px; }
 .sf-totals { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 12px; font-size: 13px; color: var(--text-secondary); }
 .sf-totals b { color: var(--text-primary); }
 .sf-title { font-weight: 700; margin-bottom: 8px; }
