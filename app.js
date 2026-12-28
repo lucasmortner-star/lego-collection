@@ -1747,7 +1747,8 @@
     return possibleSets.filter(s => s.lot === lotId && !s.clue).reduce((t, s) => {
       (lists[s.setNumber] || []).filter(f => (s.figsFound || []).includes(f[0])).forEach(f => { t.n += f[1]; t.value += (figValue(f[0]) || 0) * f[1]; });
       return t;
-    }, { n: 0, value: 0 });
+    // looseFigs: figures from the lot whose set isn't on the list (e.g. the Dragon Knight from Outpost Attack)
+    }, (LEGO_DATA.lots[lotId].looseFigs || []).reduce((t, id) => ({ n: t.n + 1, value: t.value + (figValue(id) || 0) }), { n: 0, value: 0 }));
   }
 
   // Sets from a bulk purchase: used price if the set is complete, and with only the minifigs we have.
