@@ -978,7 +978,7 @@
     const missing = (s.missing || []).reduce((a, m) => a + (m.qty || 1), 0);
     const tags = [
       lotStamp(s),
-      s.unable ? '<span class="tb-tag tb-tag-missing">Unable to complete</span>' : s.possible ? '<span class="tb-tag tb-tag-maybe">Not sure we have it</span>' : s.review ? '<span class="tb-tag tb-tag-old">Needs review</span>' : s.needsParts ? '<span class="tb-tag tb-tag-missing">Needs parts</span>' : s.rebuild ? '<span class="tb-tag tb-tag-old">Rebuild</span>' : '',
+      s.unable ? '<span class="tb-tag tb-tag-missing">Unable to complete</span>' : s.possible ? '<span class="tb-tag tb-tag-maybe">Not sure we have it</span>' : s.review ? '<span class="tb-tag tb-tag-old">Needs review</span>' : s.needsParts ? '<span class="tb-tag tb-tag-missing">Needs parts</span>' : s.condition === 'Built/Displayed' ? '<span class="tb-tag tb-tag-checked">&#10003; Built</span>' : s.rebuild ? '<span class="tb-tag tb-tag-old">Rebuild</span>' : '',
       missing ? `<span class="tb-tag tb-tag-missing">${missing} missing</span>` : '',
       s.checked ? `<span class="tb-tag tb-tag-checked">${s.checkedFull ? '&#10003; ' : ''}${checkedLabel(s)}</span>` : '',
       s.builtBy && s.builtBy.length ? `<span class="tb-tag">${s.builtBy.join(' & ')}</span>` : '',
@@ -1019,7 +1019,9 @@
       { title: 'Old sets to review', note: 'Older sets to go through piece by piece, so we know what is missing before rebuilding', list: sets.filter(s => s.review || (s.condition === 'To Build' && s.rebuild && !s.needsParts)) },
       { title: 'Possible builds', note: 'Sets we might have the pieces for. Not counted in the collection until we know.', list: possibleSets.filter(s => !s.unable), extra: true },
       // Only shown when a lot is picked (e.g. the Nov 25 purchase), never in the All sets view
-      { title: 'Unable to complete', note: 'Too many missing pieces to be worth building, either after trying or from going through the instructions.', list: possibleSets.filter(s => s.unable), extra: true, lotOnly: true }
+      { title: 'Unable to complete', note: 'Too many missing pieces to be worth building, either after trying or from going through the instructions.', list: possibleSets.filter(s => s.unable), extra: true, lotOnly: true },
+      // Finished sets from the picked lot, shown first
+      { title: 'Completed', note: 'Built sets from this purchase. Their value counts in the collection.', list: sets.filter(s => s.lot && s.condition === 'Built/Displayed' && !s.needsParts && !s.review), extra: true, lotOnly: true, done: true }
     ];
     // Filter buttons: All, plus one per bought lot that has something on this page
     const everything = allGroups.filter(g => !g.lotOnly).reduce((a, g) => a.concat(g.list), []);
@@ -1059,12 +1061,34 @@
         <div class="mf-stat-value">${missing}</div>
         <div class="mf-stat-sub">logged on these sets</div>
       </div>`;
+    // One lot picked: show what it has turned into so far (same numbers as its card on Possible Buys)
+    if (tbLot !== 'all') {
+      const lot = LEGO_DATA.lots[tbLot];
+      const sum = list => list.reduce((t, s) => t + tbValue(s), 0);
+      const plural = n => `${n} set${n === 1 ? '' : 's'}`;
+      const done = groups.find(g => g.done).list;
+      const owned = sets.filter(inLot);
+      const maybe = possibleSets.filter(s => inLot(s) && !s.unable && !s.clue);
+      const sold = (lot.sold || []).reduce((t, x) => t + (x.price || 0), 0);
+      const back = sum(owned) + sold - (lot.paid || 0);
+      const stat = (label, value, sub, cls = '') => `<div class="mf-stat-card">
+        <div class="mf-stat-label">${label}</div>
+        <div class="mf-stat-value ${cls}">${value}</div>
+        <div class="mf-stat-sub">${sub}</div>
+      </div>`;
+      document.getElementById('tbStats').innerHTML =
+        stat('Completed', fmt(sum(done)), `${plural(done.length)} built`, 'accent') +
+        stat('Confirmed Value', fmt(sum(owned)), `${plural(owned.length)} we have, built or not`) +
+        stat('Possible Sets', fmt(sum(maybe)), `${plural(maybe.length)}, not counted yet`) +
+        (typeof lot.paid === 'number' ? stat(back >= 0 ? 'Ahead By' : 'Still To Earn Back', fmt(Math.abs(back)), `paid ${fmt(lot.paid)}${sold ? `, sold ${fmt(sold)}` : ''}`) : '');
+    }
     const bySize = list => list.slice().sort((a, b) => (b.pieces || 0) - (a.pieces || 0));
     // Possible and unable sets: most valuable first
     const byValue = list => list.slice().sort((a, b) => tbValue(b) - tbValue(a) || (b.pieces || 0) - (a.pieces || 0));
     // Possible builds that came from a minifig clue (clue: "<id>") go in a folder per clue, closed until clicked
     const clues = LEGO_DATA.possibleClues || [];
     const groupBody = g => {
+      if (g.done) return `<div class="tb-grid">${byValue(g.list).map(toBuildCard).join('')}</div>`;
       if (!g.extra) return `<div class="tb-grid">${bySize(g.list).map(toBuildCard).join('')}</div>`;
       const loose = g.list.filter(s => !s.clue || !clues.some(c => c.id === s.clue));
       const folders = clues.map(c => ({ c, list: g.list.filter(s => s.clue === c.id) })).filter(f => f.list.length);
@@ -1076,9 +1100,9 @@
           <div class="tb-grid">${byValue(f.list).map(toBuildCard).join('')}</div>
         </details>`).join('');
     };
-    document.getElementById('tbBoard').innerHTML = groups.filter(g => g.list.length).map(g => `
+    document.getElementById('tbBoard').innerHTML = groups.filter(g => g.list.length).sort((a, b) => (b.done ? 1 : 0) - (a.done ? 1 : 0)).map(g => `
       <section class="tb-group">
-        <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${(v => v ? (g.lotOnly ? ` About ${fmt(v)} used if they were complete.` : g.extra ? ` About ${fmt(v)} used if we have them all.` : ` Worth about ${fmt(v)}.`) : '')(g.list.reduce((t, s) => t + tbValue(s), 0))}</p></div>
+        <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${(v => v ? (g.done ? ` Worth about ${fmt(v)} used.` : g.lotOnly ? ` About ${fmt(v)} used if they were complete.` : g.extra ? ` About ${fmt(v)} used if we have them all.` : ` Worth about ${fmt(v)}.`) : '')(g.list.reduce((t, s) => t + tbValue(s), 0))}</p></div>
         ${groupBody(g)}
       </section>`).join('') || '<p class="tb-empty">Nothing to build right now.</p>';
   }
