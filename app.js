@@ -1130,6 +1130,8 @@
     'Dark Red': 59, 'Dark Bluish Gray': 85, 'Light Bluish Gray': 86, 'Reddish Brown': 88, 'Light Nougat': 90 };
   // Ballpark price of one piece (PART_PRICES in part-prices.js, keyed "part|colorId"), or null if unknown
   // Ballpark cost of a missing list from part-prices.js: { total, priced pieces, unpriced pieces }
+  // What the set is worth used with nothing missing
+  const completeValue = s => s.valueUsed || s.currentValue || 0;
   function missingCost(list) {
     let total = 0, unpriced = 0;
     (list || []).forEach(m => { const each = partPrice(m); if (each != null) total += each * (m.qty || 1); else unpriced += m.qty || 1; });
@@ -1244,7 +1246,7 @@
         <div class="ms-set-head ph-clickable" data-set="${s.setNumber}">
           <img src="https://images.brickset.com/sets/images/${setCatalogId(s.setNumber) || img + '-1'}.jpg" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
           <div><div class="ms-set-name">${s.name}</div><div class="tb-meta">${s.setNumber} &middot; ${s.year} &middot; ${n} missing &middot; ${s.condition}${s.checked ? ` &middot; ${checkedLabel(s)}` : ''}</div></div>
-          ${(c => c.total ? `<div class="ms-set-cost"><span>Cost to replace</span><b>${costLabel(c, true)}</b></div>` : '')(missingCost(shown))}
+          <div class="ms-set-cost">${(c => c.total ? `<span>Cost to replace</span><b>${costLabel(c, true)}</b>` : '')(missingCost(shown))}${completeValue(s) ? `<span>Value when complete</span><b class="ms-complete">${fmt(completeValue(s))}</b>` : ''}</div>
         </div>
         ${shown.length > 1 ? missingSortBar() : ''}
         <div class="mp-grid">${shown.map((m, i) => missingCardHtml(m, i)).join('')}</div>
@@ -1717,7 +1719,7 @@
       ${setImageHtml(item.setNumber, item.name)}
       ${setLinksHtml(item.setNumber, item.year, item.instructionsPdf, item)}
       ${chart ? `<div class="ph-stats">${stats}${paidHtml}</div>${chart}` : '<p class="ph-empty">No price history recorded for this set yet. It will start building the next time prices are checked.</p>'}
-      ${isOwned ? missingPiecesHtml(item.missing) : ''}
+      ${isOwned ? missingPiecesHtml(item.missing, completeValue(item)) : ''}
       ${setMinifigsHtml(item)}
       <p class="ph-footnote">Prices are BrickLink's average sold price over the last 6 months. The dashed line carries the last known price forward to today.${exitDate ? ' Retirement is the date the set left LEGO.com in the US, per Brickset; future dates are LEGO\'s expected retirement.' : ''}${hasEstimates ? ' Hollow dots are BrickEconomy estimates, used while BrickLink data was unavailable.' : ''} Some jumps reflect changes in how values were calculated, such as the Oct 2026 Brickify refresh, rather than market moves.</p>
     </div>`;
@@ -1889,14 +1891,14 @@
   }
 
   // Missing pieces recorded in data.js as missing: [{ qty, part, color, name, note }]
-  function missingPiecesHtml(missing) {
+  function missingPiecesHtml(missing, complete) {
     const list = Array.isArray(missing) ? missing : [];
     if (!list.length) return '<p class="ph-missing-none">No missing pieces recorded.</p><button class="ph-pick-btn" type="button">Choose missing pieces from the parts list</button><div class="ph-picker"></div>';
     const total = list.reduce((a, m) => a + (m.qty || 1), 0);
     const rows = list.map((m, i) => missingCardHtml(m, i)).join('');
     return `<div class="ph-missing mp-sortable">
       <div class="ph-missing-title">Missing pieces (${total})</div>
-      ${(c => `<div class="ph-missing-cost"><span>Cost to replace</span><b>${costLabel(c) || 'not priced yet'}</b><small>BrickLink average sold price per piece, shipping extra</small></div>`)(missingCost(list))}
+      ${(c => `<div class="ph-missing-cost"><span>Cost to replace</span><b>${costLabel(c) || 'not priced yet'}</b>${complete ? `<span class="ph-complete">Value when complete</span><b class="ms-complete">${fmt(complete)}</b>` : ''}<small>BrickLink average sold price per piece, shipping extra</small></div>`)(missingCost(list))}
       ${list.length > 1 ? missingSortBar() : ''}
       <div class="mp-grid">${rows}</div>
     </div>

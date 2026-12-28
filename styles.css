@@ -3192,7 +3192,10 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .ph-missing-cost small { flex-basis: 100%; font-size: 11px; color: var(--text-muted); }
 .ms-set-cost { margin-left: auto; text-align: right; }
 .ms-set-cost span { display: block; font-size: 11px; color: var(--text-secondary); }
-.ms-set-cost b { font-size: 18px; font-weight: 800; color: #15803d; }
+.ms-set-cost b { display: block; font-size: 18px; font-weight: 800; color: #15803d; }
+.ms-set-cost b + span { margin-top: 6px; }
+.ms-set-cost b.ms-complete, .ph-missing-cost b.ms-complete { color: var(--text-primary); }
+.ph-missing-cost .ph-complete { margin-left: 14px; }
 .mp-sortbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 12px; font-size: 13px; font-weight: 600; color: var(--text-secondary); }
 .mp-sort-btn { font: inherit; font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-secondary); color: var(--text-secondary); cursor: pointer; }
 .mp-sort-btn:hover { border-color: var(--border-hover); }
