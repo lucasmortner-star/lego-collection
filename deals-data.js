@@ -9253,7 +9253,7 @@ const DEALS = [
         note: "Tan tower with the gold dome and red awning.",
         figs: [["pop001", "Alamut Merchant"], ["pop002", "Asoka", true], ["pop004", "Dastan (scabbard)"], ["pop003", "Princess Tamina"]] },
       { setNumber: "2504", name: "Spinjitzu Dojo", theme: "Ninjago", year: 2011, used: 67, asShown: [35, 45], sure: true,
-        note: "Taken apart, in a Ziploc bag.",
+        note: "Not received: it was in the listing photos but wasn't in the lot we picked up. Taken apart, in a Ziploc bag.",
         figs: [["njo0002", "Sensei Wu"], ["njo0001", "Zane"], ["njo0003", "Nuckal"]] },
       { setNumber: "4867", name: "Hogwarts", theme: "Harry Potter", year: 2011, used: 65, usedNote: "only 2 recent sales ($43); likely $60–90", asShown: [40, 60], sure: true,
         note: "Two green-roofed towers and the bridge.",

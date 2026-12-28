@@ -1070,7 +1070,8 @@
       const owned = sets.filter(inLot);
       const maybe = possibleSets.filter(s => inLot(s) && !s.unable && !s.clue);
       const sold = (lot.sold || []).reduce((t, x) => t + (x.price || 0), 0);
-      const back = sum(owned) + sold - (lot.paid || 0);
+      const figs = lotFigs(tbLot);
+      const back = sum(owned) + figs.value + sold - (lot.paid || 0);
       const stat = (label, value, sub, cls = '') => `<div class="mf-stat-card">
         <div class="mf-stat-label">${label}</div>
         <div class="mf-stat-value ${cls}">${value}</div>
@@ -1078,7 +1079,7 @@
       </div>`;
       document.getElementById('tbStats').innerHTML =
         stat('Completed', fmt(sum(done)), `${plural(done.length)} built`, 'accent') +
-        stat('Confirmed Value', fmt(sum(owned)), `${plural(owned.length)} we have, built or not`) +
+        stat('Confirmed Value', fmt(sum(owned) + figs.value), figs.n ? `${plural(owned.length)} ${fmt(sum(owned))} + ${figs.n} minifigs ${fmt(figs.value)}` : `${plural(owned.length)} we have, built or not`) +
         stat('Possible Sets', fmt(sum(maybe)), `${plural(maybe.length)}, not counted yet`) +
         (typeof lot.paid === 'number' ? stat(back >= 0 ? 'Ahead By' : 'Still To Earn Back', fmt(Math.abs(back)), `paid ${fmt(lot.paid)}${sold ? `, sold ${fmt(sold)}` : ''}`) : '');
     }
@@ -1725,6 +1726,30 @@
     });
   }
 
+  // Used value of one minifig by BrickLink id, or null if we don't have a price
+  function figValue(id) {
+    const f = ALL_MINIFIGS.find(m => m.id === id);
+    if (f && f.currentValue) return f.currentValue;
+    // Figs we no longer have aren't in the minifig lists; use the missing-pieces price instead
+    const p = typeof PART_PRICES !== 'undefined' ? PART_PRICES[id + '|0'] : null;
+    if (typeof p === 'number') return p;
+    // Figs from wishlist sets we don't own
+    const w = typeof SET_MINIFIG_VALUES !== 'undefined' ? SET_MINIFIG_VALUES[id] : null;
+    return typeof w === 'number' ? w : null;
+  }
+
+  // Minifigs we have (figsFound) from a lot's sets that aren't confirmed yet: { n, value }.
+  // Only for lots marked countFigs. Once a set moves into the collection its figures are part of
+  // the set's own value, so they drop out of here and are never counted twice.
+  function lotFigs(lotId) {
+    if (!((LEGO_DATA.lots || {})[lotId] || {}).countFigs) return { n: 0, value: 0 };
+    const lists = typeof SET_MINIFIG_LISTS !== 'undefined' ? SET_MINIFIG_LISTS : {};
+    return possibleSets.filter(s => s.lot === lotId && !s.clue).reduce((t, s) => {
+      (lists[s.setNumber] || []).filter(f => (s.figsFound || []).includes(f[0])).forEach(f => { t.n += f[1]; t.value += (figValue(f[0]) || 0) * f[1]; });
+      return t;
+    }, { n: 0, value: 0 });
+  }
+
   // Every minifig that came in the set (set-minifig-lists.js, from BrickLink), with picture, value
   // and whether it's missing or missing parts according to the set's missing list
   function setMinifigsHtml(item) {
@@ -1733,16 +1758,7 @@
     if (!figs) return '';
     // [] in the list: BrickLink confirms the set came without minifigures
     if (!figs.length) return '<div class="sf-wrap"><div class="sf-title">Minifigures</div><p class="sf-note">This set didn\'t come with any minifigures.</p></div>';
-    const valueOf = id => {
-      const f = ALL_MINIFIGS.find(m => m.id === id);
-      if (f && f.currentValue) return f.currentValue;
-      // Figs we no longer have aren't in the minifig lists; use the missing-pieces price instead
-      const p = typeof PART_PRICES !== 'undefined' ? PART_PRICES[id + '|0'] : null;
-      if (typeof p === 'number') return p;
-      // Figs from wishlist sets we don't own
-      const w = typeof SET_MINIFIG_VALUES !== 'undefined' ? SET_MINIFIG_VALUES[id] : null;
-      return typeof w === 'number' ? w : null;
-    };
+    const valueOf = figValue;
     const missing = item.missing || [];
     const total = figs.reduce((a, f) => a + f[1], 0);
     const cards = figs.map(([id, qty, name]) => {
@@ -2425,7 +2441,8 @@
       const val = s => s.currentValue || s.valueUsed || 0;
       const sum = (list, f) => list.reduce((t, s) => t + f(s), 0);
       const haveV = sum(owned, val), maybeV = sum(maybe, val), soldV = sum(sold, x => x.price || 0);
-      const back = haveV + soldV - paid;
+      const figs = lotFigs(d.lot);
+      const back = haveV + figs.value + soldV - paid;
       const row = (s, status) => {
         const miss = (s.missing || []).reduce((t, m) => t + (m.qty || 1), 0);
         return `<tr><td><b>${esc(s.name)}</b><br><span class="dl-lot-num">${s.setNumber} &middot; ${s.year}</span></td>
@@ -2441,11 +2458,12 @@
           <div class="dl-lot-stats">
             <div><span>Paid</span><b>${fmt(paid)}</b></div>
             <div><span>Sets we have (${owned.length})</span><b>${fmt(haveV)}</b></div>
+            ${figs.n ? `<div><span>Minifigs we have (${figs.n})</span><b>${fmt(figs.value)}</b></div>` : ''}
             <div><span>Possible sets (${maybe.length})</span><b>${fmt(maybeV)}</b></div>
             <div><span>Sold (${sold.length})</span><b>${fmt(soldV)}</b></div>
             <div><span>Ahead by</span><b class="${back >= 0 ? 'dl-lot-up' : 'dl-lot-down'}">${back >= 0 ? '' : '−'}${fmt(Math.abs(back))}</b></div>
           </div>
-          <p class="dl-lot-note">"Ahead by" is what the sets we have are worth plus what we've sold them for, minus what we paid. Possible sets count once we confirm them. Values are complete-set used prices, so sets with missing pieces are worth less until they're finished.</p>
+          <p class="dl-lot-note">"Ahead by" is what the sets we have are worth${figs.n ? ' plus the minifigs we have from possible sets' : ''} plus what we've sold them for, minus what we paid. Possible sets count once we confirm them. Values are complete-set used prices, so sets with missing pieces are worth less until they're finished.</p>
           <table class="dl-lot-table"><thead><tr><th>Set</th><th>Status</th><th>Value</th></tr></thead><tbody>
             ${owned.sort((a, b) => val(b) - val(a)).map(s => row(s, statusOf(s))).join('')}
             ${maybe.sort((a, b) => val(b) - val(a)).map(s => row(s, '<span class="dl-pill">Possible</span>')).join('')}
