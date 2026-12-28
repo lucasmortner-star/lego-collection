@@ -2958,6 +2958,8 @@ html, body { max-width: 100%; overflow-x: hidden; }
 
 /* Set popup: minifigures that came in the set */
 .sf-wrap { margin-top: 18px; }
+.sf-totals { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 12px; font-size: 13px; color: var(--text-secondary); }
+.sf-totals b { color: var(--text-primary); }
 .sf-title { font-weight: 700; margin-bottom: 8px; }
 .sf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
 .sf-card { position: relative; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 8px; background: var(--bg-secondary); text-align: center; }

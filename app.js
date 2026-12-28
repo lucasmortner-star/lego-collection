@@ -1730,7 +1730,9 @@
   function setMinifigsHtml(item) {
     const lists = typeof SET_MINIFIG_LISTS !== 'undefined' ? SET_MINIFIG_LISTS : {};
     const figs = lists[item.setNumber];
-    if (!figs || !figs.length) return '';
+    if (!figs) return '';
+    // [] in the list: BrickLink confirms the set came without minifigures
+    if (!figs.length) return '<div class="sf-wrap"><div class="sf-title">Minifigures</div><p class="sf-note">This set didn\'t come with any minifigures.</p></div>';
     const valueOf = id => {
       const f = ALL_MINIFIGS.find(m => m.id === id);
       if (f && f.currentValue) return f.currentValue;
@@ -1759,7 +1761,7 @@
       // figsFound: [ids] on a possible build for figures we've found (fully or in part) in the bins
       const found = (item.figsFound || []).includes(id) && !whole.length
         ? `<span class="sf-status sf-have">Found</span>`
-        : '';
+        : item.possible && item.figsFound && !whole.length ? `<span class="sf-status sf-parts">Not found yet</span>` : '';
       const [title, detail] = name.split(/ - (.+)/);
       const val = valueOf(id);
       return `<div class="sf-card${whole.length ? ' sf-card-gone' : ''}">
@@ -1771,8 +1773,22 @@
         ${found}${status}${extra}
       </div>`;
     }).join('');
+    // Total value of the set's figures, and of the ones we have when some are missing.
+    // Possible builds count the figures in figsFound; owned sets count everything not logged as missing.
+    const goneQty = id => missing.filter(m => m.missingFig === id || (m.type === 'M' && m.part === id)).reduce((a, m) => a + (m.qty || 1), 0);
+    const haveQty = ([id, qty]) => item.possible ? ((item.figsFound || []).includes(id) ? qty : 0) : Math.max(0, qty - goneQty(id));
+    const worth = n => figs.reduce((a, f) => a + (valueOf(f[0]) || 0) * n(f), 0);
+    const allWorth = worth(f => f[1]);
+    const haveN = figs.reduce((a, f) => a + haveQty(f), 0);
+    const showHave = haveN < total && (!item.possible || item.figsFound);
+    const unpriced = figs.filter(f => !valueOf(f[0])).length;
+    const totals = allWorth ? `<div class="sf-totals">
+        <span>${total === 1 ? 'Minifigure' : `All ${total} minifigures`} <b>${fmtFull(allWorth)}${unpriced ? '+' : ''}</b></span>
+        ${showHave ? `<span>We have ${haveN} of ${total} <b>${fmtFull(worth(haveQty))}</b></span><span>Missing <b>${fmtFull(allWorth - worth(haveQty))}</b></span>` : ''}
+      </div>` : '';
     return `<div class="sf-wrap">
       <div class="sf-title">Minifigures (${total})</div>
+      ${totals}
       <div class="sf-grid">${cards}</div>
       <p class="sf-note">From BrickLink's list for this set. Values are recent used sales on BrickLink (some from BrickEconomy).</p>
     </div>`;
