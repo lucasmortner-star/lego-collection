@@ -15,6 +15,333 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1130862209981800",
+    "added": "2026-12-28",
+    "url": "https://www.facebook.com/marketplace/item/1130862209981800/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Ideas Gremlins Gizmo 21361 (listed as new)",
+    "location": "West Haven, CT",
+    "miles": 28,
+    "listed": "Listed a day ago",
+    "asking": 50,
+    "checked": "2026-12-28",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box, with some creasing at the top right"
+      }
+    ],
+    "estimate": {
+      "low": 62,
+      "high": 100
+    },
+    "verdict": "Deal",
+    "offer": 45,
+    "summary": "LEGO Ideas Gizmo from Gremlins, 1,125 pieces, described as \"new never used\". The two recent BrickLink sales of new ones were $85 and $118, and sellers currently ask $83 and up. At $50 it is about 62% of value. There is only one photo, of the front of a slightly creased box, so ask for a picture of the seals before driving. It is not one of our usual themes.",
+    "items": [
+      {
+        "what": "21361 Gizmo (listed as new)",
+        "value": [
+          62,
+          100
+        ],
+        "note": "BrickLink new average $101 from only 2 sales; no used sales, and used copies are listed at about $62"
+      }
+    ]
+  },
+  {
+    "id": "fb-1832769717946750",
+    "added": "2026-12-28",
+    "url": "https://www.facebook.com/marketplace/item/1832769717946750/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Hobbit and Lord of the Rings minifigure lot (19 figures)",
+    "location": "Carmel, NY",
+    "miles": 28,
+    "listed": "Listed 21 hours ago",
+    "asking": 300,
+    "checked": "2026-12-28",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Most of the lot from above"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Dwalin, Radagast, Azog, Bofur, Bombur, Balin and Beorn"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Backs of the four Gundabad Orcs and the Necromancer"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "The same seven from the other side"
+      }
+    ],
+    "estimate": {
+      "low": 370,
+      "high": 450
+    },
+    "verdict": "Fair",
+    "offer": 240,
+    "summary": "Real standout figures: Radagast (about $107 used), Azog ($50) and the four dwarves from An Unexpected Gathering (about $28 to $33 each), plus Beorn, the Necromancer, Gandalf, two Bilbos, Frodo, Sam, Gollum and four Gundabad Orcs. The seller says 17 figures but the photos show 19, one without a head. BrickLink used averages add up to about $437 if everything is complete. At $300 it is about 73% of value, so fair rather than a deal; around $240 would make it one. Sam appears to have no cape and Dwalin's cape looks frayed, so check the details.",
+    "items": [
+      {
+        "what": "Radagast the Brown, with hat and staff",
+        "value": [
+          90,
+          107
+        ],
+        "note": "BrickLink used average $107; recent sales ran from $55 to $150"
+      },
+      {
+        "what": "Azog",
+        "value": [
+          42,
+          50
+        ],
+        "note": "used average $50"
+      },
+      {
+        "what": "Balin, Dwalin, Bofur and Bombur",
+        "value": [
+          105,
+          124
+        ],
+        "note": "used averages $31, $33, $31 and $28; Dwalin's cape looks frayed"
+      },
+      {
+        "what": "Four Gundabad Orcs (two with hair, two bald)",
+        "value": [
+          56,
+          66
+        ],
+        "note": "used averages $12 to $20 each"
+      },
+      {
+        "what": "Beorn and the Necromancer",
+        "value": [
+          23,
+          27
+        ],
+        "note": "used averages $16 and $11"
+      },
+      {
+        "what": "Gandalf, Bilbo (two), Frodo, Sam and Gollum",
+        "value": [
+          52,
+          72
+        ],
+        "note": "used averages $7 to $17 each; Sam appears to have no cape"
+      },
+      {
+        "what": "Headless hobbit-style body",
+        "value": [
+          2,
+          4
+        ],
+        "note": "can't tell which character"
+      }
+    ]
+  },
+  {
+    "id": "fb-1338013871822537",
+    "added": "2026-12-28",
+    "url": "https://www.facebook.com/marketplace/item/1338013871822537/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Friends Heartlake City Amusement Pier 41375 (built, with instructions)",
+    "location": "Kent, CT",
+    "miles": 30,
+    "listed": "Listed 3 hours ago",
+    "asking": 45,
+    "checked": "2026-12-28",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The whole set with both instruction books"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Pirate ship and roller coaster entrance"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Five mini-dolls inside the coaster loop"
+      }
+    ],
+    "estimate": {
+      "low": 50,
+      "high": 70
+    },
+    "verdict": "Fair",
+    "offer": 35,
+    "summary": "The 1,251-piece Friends pier: pirate ship, roller coaster, swing ride, stalls, five mini-dolls and both instruction books. It looks complete or close to it, though the seller does not say so. Not our usual theme, low resale, and it is full of Friends colours (purple, pink, teal). Used ones average $66 on BrickLink, valued a little lower here for the theme. About 75% of value and a 30-mile drive.",
+    "items": [
+      {
+        "what": "41375 Heartlake City Amusement Pier (built, with instructions)",
+        "value": [
+          50,
+          70
+        ],
+        "note": "BrickLink used average $66 from 7 sales; completeness not confirmed"
+      }
+    ]
+  },
+  {
+    "id": "fb-1716685553485003",
+    "added": "2026-12-28",
+    "url": "https://www.facebook.com/marketplace/item/1716685553485003/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Luke's Landspeeder 75420 (new, unopened)",
+    "location": "Westport, CT",
+    "miles": 24,
+    "listed": "Listed 22 hours ago",
+    "asking": 20,
+    "checked": "2026-12-28",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Back of the box"
+      }
+    ],
+    "estimate": {
+      "low": 24,
+      "high": 30
+    },
+    "verdict": "Fair",
+    "offer": 15,
+    "summary": "A small Smart Play compatible set with Luke, a Jawa and a Gonk droid, described as never opened. The Smart Brick is not included. About 74% of value, which is a fair price, but the saving is only a few dollars for a 24-mile drive. Only worth it if you're already in Westport.",
+    "items": [
+      {
+        "what": "75420 Luke's Landspeeder (new)",
+        "value": [
+          24,
+          30
+        ],
+        "note": "BrickLink new average $30 from 12 sales; one used sale at $24"
+      }
+    ]
+  },
+  {
+    "id": "fb-1941357377210598",
+    "added": "2026-12-28",
+    "url": "https://www.facebook.com/marketplace/item/1941357377210598/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Geonosis clone troopers (4 figures from 75089)",
+    "location": "Carmel, NY",
+    "miles": 28,
+    "listed": "Listed 22 hours ago",
+    "asking": 45,
+    "checked": "2026-12-28",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 110% of the estimated value. Slightly over the used price for the four figures. Only worth it bundled with the Hobbit and Lord of the Rings lot from the same seller.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The four troopers with blasters"
+      }
+    ],
+    "estimate": {
+      "low": 36,
+      "high": 46
+    },
+    "verdict": "Pass",
+    "summary": "The four Geonosis camouflage troopers from set 75089, two airborne and two regular, each with a blaster and in clean condition. They average about $10 each used on BrickLink, so $45 is slightly above value. Same seller as the Hobbit and Lord of the Rings lot, so ask for them to be thrown in if you buy that.",
+    "items": [
+      {
+        "what": "Two airborne troopers and two clone troopers",
+        "value": [
+          36,
+          46
+        ],
+        "note": "BrickLink used average about $10 each"
+      }
+    ]
+  },
+  {
+    "id": "fb-1769490794880707",
+    "added": "2026-12-28",
+    "url": "https://www.facebook.com/marketplace/item/1769490794880707/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Ideas Jaws 21350 (built, with box and instructions)",
+    "location": "Ansonia, CT",
+    "miles": 20,
+    "listed": "Listed 18 hours ago",
+    "asking": 160,
+    "checked": "2026-12-28",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 134% of the estimated value. New copies sell for less than this on BrickLink ($144 on average).",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The boat, shark, three figures and instruction book"
+      }
+    ],
+    "estimate": {
+      "low": 108,
+      "high": 130
+    },
+    "verdict": "Pass",
+    "summary": "Complete-looking Jaws set with the Orca, the shark, all three figures, instructions and box, only used for display. Used ones average $121 on BrickLink and even new ones average $144, so $160 is too much.",
+    "items": [
+      {
+        "what": "21350 Jaws (built, with box and instructions)",
+        "value": [
+          108,
+          130
+        ],
+        "note": "BrickLink average: used $121, new $144"
+      }
+    ]
+  },
+  {
+    "id": "fb-2483719675493135",
+    "added": "2026-12-28",
+    "url": "https://www.facebook.com/marketplace/item/2483719675493135/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Boba Fett's Throne Room 75326 (new, sealed)",
+    "location": "Wolcott, CT",
+    "miles": 26,
+    "listed": "Listed 23 hours ago",
+    "asking": 70,
+    "checked": "2026-12-28",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 130% of the estimated value. It costs about the same as the average new price on BrickLink, and used ones sell for around $40.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box"
+      }
+    ],
+    "estimate": {
+      "low": 40,
+      "high": 68
+    },
+    "verdict": "Pass",
+    "summary": "A sealed 732-piece set with seven figures. The $70 price is firm. It is below the original retail price, but new ones average $67 on BrickLink and used ones only $40.",
+    "items": [
+      {
+        "what": "75326 Boba Fett's Throne Room (sealed)",
+        "value": [
+          40,
+          68
+        ],
+        "note": "BrickLink average: used $40, new $67"
+      }
+    ]
+  },
+  {
     "id": "fb-1921877499247338",
     "added": "2026-12-27",
     "url": "https://www.facebook.com/marketplace/item/1921877499247338/",
