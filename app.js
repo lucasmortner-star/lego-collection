@@ -1223,6 +1223,11 @@
         <div class="mf-stat-label">Minifigs</div>
         <div class="mf-stat-value">${allFigs.length}</div>
         <div class="mf-stat-sub">${allFigParts} parts missing</div>
+      </div>
+      <div class="mf-stat-card">
+        <div class="mf-stat-label">Cost To Replace</div>
+        <div class="mf-stat-value">${costRounded}</div>
+        <div class="mf-stat-sub">used on BrickLink, plus shipping${unpricedPieces ? ` &middot; ${unpricedPieces} not priced yet` : ''}</div>
       </div>`;
     if (!withMissing.length && !allFigs.length) {
       document.getElementById('msBoard').innerHTML = '<p class="tb-empty">No missing pieces logged. 🎉</p>';
