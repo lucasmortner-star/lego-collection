@@ -9545,7 +9545,7 @@ const DEALS = [
       { src: "08-planes-racer.jpg", caption: "Boba Fett's Throne Room, biplanes, Racers car" },
       { src: "09-dojo-bag.jpg", caption: "Spinjitzu Dojo in a bag" },
       { src: "10-minifig-closeup.jpg", caption: "Minifig close-up" },
-      { src: "11-london-carriage.jpg", caption: "London Escape carriage: Gibbs and King George's Officer, plus the bandana Jack Sparrow from The Cannibal Escape" },
+      { src: "11-london-carriage.jpg", caption: "London Escape carriage: Gibbs and King George's Officer, plus a bandana Jack Sparrow from a different set" },
       { src: "12-london-building.jpg", caption: "London Escape building" },
       { src: "13-swamp-speeder.jpg", caption: "Republic Swamp Speeder" },
       { src: "14-cantina-sarlacc.jpg", caption: "Boba Fett's Throne Room and the Sarlacc pit" },
