@@ -997,9 +997,11 @@
       <div class="tb-body">
         <div class="tb-name">${s.name}</div>
         <div class="tb-meta"><span class="tb-year">${s.year}</span> &middot; ${s.setNumber} &middot; ${(s.pieces || 0).toLocaleString()} pcs</div>
-        ${((v, now) => !v ? '' : now === null
+        ${((v, now, keep) => !v ? '' : keep
+          ? `<div class="tb-value">Used, complete: ~${fmt(v)}</div><div class="tb-value tb-now">Minifigs only (${keep.n}): ~${fmt(keep.value)}</div>`
+          : now === null
           ? `<div class="tb-value">~${fmt(v)}${s.possible ? ' used' : ''}</div>`
-          : `<div class="tb-value">Used, complete: ~${fmt(v)}</div><div class="tb-value tb-now">${(s.possible && !s.figsFound) || !figSummary(s).haveN ? 'Without minifigs' : 'Now, minifigs missing'}: ~${fmt(now)}</div>`)(tbValue(s), valueWithFigs(s))}
+          : `<div class="tb-value">Used, complete: ~${fmt(v)}</div><div class="tb-value tb-now">${(s.possible && !s.figsFound) || !figSummary(s).haveN ? 'Without minifigs' : 'Now, minifigs missing'}: ~${fmt(now)}</div>`)(tbValue(s), valueWithFigs(s), figsOnly(s))}
         <div class="tb-tags">${tags}</div>
         ${s.fit ? `<div class="tb-fit">&#129513; ${s.fit}${s.valueUsed && !s.possible ? ` &middot; ~${fmt(s.valueUsed)} used` : ''}</div>` : ''}
         ${instr ? `<a class="tb-link" href="${instr}" target="_blank" rel="noopener">${s.pdfLabel || (s.instructionsPdf ? 'Instructions + parts (PDF)' : 'Instructions')} &#8599;</a>` : ''}
@@ -1763,6 +1765,7 @@
     const lists = typeof SET_MINIFIG_LISTS !== 'undefined' ? SET_MINIFIG_LISTS : {};
     return possibleSets.filter(s => s.lot === lotId && !s.clue).reduce((t, s) => {
       (lists[s.setNumber] || []).filter(f => (s.figsFound || []).includes(f[0])).forEach(f => { t.n += f[1]; t.value += (figValue(f[0]) || 0) * f[1]; });
+      (s.figsKept || []).forEach(id => { t.n += 1; t.value += figValue(id) || 0; });
       return t;
     // looseFigs: figures from the lot whose set isn't on the list (e.g. the Dragon Knight from Outpost Attack)
     }, (LEGO_DATA.lots[lotId].looseFigs || []).reduce((t, id) => ({ n: t.n + 1, value: t.value + (figValue(id) || 0) }), { n: 0, value: 0 }));
@@ -1807,6 +1810,16 @@
     return f.known ? bricks + (full - bricks) * (f.haveWorth / f.allWorth) : bricks;
   }
 
+  // Sets we're not going to finish (unable / unlikely): the minifigures we're keeping, { n, value }, or null.
+  // figsKept: [ids] on the set for figures kept with it that aren't on its official list.
+  function figsOnly(item) {
+    if (!item.unable && !item.unlikely) return null;
+    const f = figSummary(item);
+    const kept = item.figsKept || [];
+    const n = (f && f.known ? f.haveN : 0) + kept.length;
+    return n ? { n, value: (f && f.known ? f.haveWorth : 0) + kept.reduce((t, id) => t + (figValue(id) || 0), 0) } : null;
+  }
+
   // Sets from a bulk purchase: used price if the set is complete, and with only the minifigs we have.
   // The missing figures' value comes off the complete price. Figures sold one by one can add up to more
   // than the set itself, so the bricks alone never go below a quarter of the complete price.
@@ -1816,12 +1829,15 @@
     const box = (label, value, sub) => `<div class="sp-box"><span>${label}</span><b>${fmt(value)}</b><small>${sub}</small></div>`;
     let boxes = box('Complete', full, f ? `with ${f.total === 1 ? 'its minifigure' : `all ${f.total} minifigures`}${f.known && !f.showHave ? (f.total === 1 ? ', which we have' : ', and we have them all') : ''}` : 'no minifigures in this set');
     const now = valueWithFigs(item);
-    if (now !== null) {
+    const keep = figsOnly(item);
+    if (keep) {
+      boxes += box('Minifigs only', keep.value, `the ${keep.n === 1 ? 'one' : keep.n} we're keeping`);
+    } else if (now !== null) {
       boxes += !f.known || !f.haveN
         ? box('Without minifigures', now, f.known ? 'none found yet' : 'not sure which ones we have')
         : box('With the minifigures we have', now, `${f.haveN} of ${f.total}${f.haveN === f.total ? ', some need parts' : ''}`);
     }
-    return `<div class="sf-title">Used price</div><div class="sp-row">${boxes}</div><p class="sf-note sp-note">Estimates. This assumes all the bricks are there.</p>`;
+    return `<div class="sf-title">Used price</div><div class="sp-row">${boxes}</div><p class="sf-note sp-note">Estimates. ${keep ? "We don't plan to finish this set, so only the minifigures count." : 'This assumes all the bricks are there.'}</p>`;
   }
 
   // Every minifig that came in the set (set-minifig-lists.js, from BrickLink), with picture, value
@@ -1873,7 +1889,13 @@
       ${setPriceHtml(item, figSummary(item))}
       <div class="sf-title">Minifigures (${total})</div>
       ${totals}
-      <div class="sf-grid">${cards}</div>
+      <div class="sf-grid">${cards}${(item.figsKept || []).map(id => `<div class="sf-card">
+        ${imgTag(minifigImgUrls(id))}
+        <div class="sf-name">${(item.figsKeptNames || {})[id] || id}</div>
+        <div class="sf-detail">From another set</div>
+        <div class="sf-meta"><a href="https://www.bricklink.com/v2/catalog/catalogitem.page?M=${encodeURIComponent(id)}" target="_blank" rel="noopener">${id}</a>${figValue(id) ? ` &middot; ${fmtFull(figValue(id))}` : ''}</div>
+        <span class="sf-status sf-have">Found</span>
+      </div>`).join('')}</div>
       <p class="sf-note">From BrickLink's list for this set. Values are recent used sales on BrickLink (some from BrickEconomy).</p>
     </div>`;
   }
@@ -2514,9 +2536,10 @@
       const back = haveV + figs.value + soldV - paid;
       const row = (s, status) => {
         const now = owned.includes(s) ? valueWithFigs(s) : null;
+        const keep = figsOnly(s);
         const miss = (s.missing || []).reduce((t, m) => t + (m.qty || 1), 0);
         return `<tr><td><b>${esc(s.name)}</b><br><span class="dl-lot-num">${s.setNumber} &middot; ${s.year}</span></td>
-          <td>${status}${miss ? `<br><span class="dl-lot-miss">${miss} missing</span>` : ''}</td><td class="dl-lot-val">${fmt(now === null ? val(s) : now)}${now === null ? '' : `<br><span class="dl-lot-num">${fmt(val(s))} complete</span>`}</td></tr>`;
+          <td>${status}${miss ? `<br><span class="dl-lot-miss">${miss} missing</span>` : ''}</td><td class="dl-lot-val">${fmt(keep ? keep.value : now === null ? val(s) : now)}${keep ? `<br><span class="dl-lot-num">minifigs only</span>` : now === null ? '' : `<br><span class="dl-lot-num">${fmt(val(s))} complete</span>`}</td></tr>`;
       };
       const statusOf = s => s.condition === 'Building' ? 'Building' : s.condition === 'Built/Displayed' ? 'Built' : s.condition === 'To Build' ? 'To build' : esc(s.condition || '');
       const clueHtml = clues.map(c => ({ c, list: clueSets.filter(s => s.clue === c.id) })).filter(x => x.list.length).map(x =>
