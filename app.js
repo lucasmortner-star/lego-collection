@@ -973,6 +973,12 @@
   // Value shown on To Build cards: our current value for sets we own, the used value for possible builds
   function tbValue(s) { return s.possible ? (s.valueUsed || 0) : (s.currentValue || s.valueUsed || 0); }
 
+  // What a set from a bulk purchase is worth right now: less any missing minifigures. Used for the purchase totals.
+  function nowValue(s) {
+    const v = valueWithFigs(s);
+    return v === null ? tbValue(s) : v;
+  }
+
   function toBuildCard(s) {
     const n = (String(s.setNumber).match(/^\d+/) || [''])[0];
     const missing = (s.missing || []).reduce((a, m) => a + (m.qty || 1), 0);
@@ -1073,16 +1079,17 @@
       const maybe = possibleSets.filter(s => inLot(s) && !s.unable && !s.clue);
       const sold = (lot.sold || []).reduce((t, x) => t + (x.price || 0), 0);
       const figs = lotFigs(tbLot);
-      const back = sum(owned) + figs.value + sold - (lot.paid || 0);
+      const sumNow = list => list.reduce((t, s) => t + nowValue(s), 0);
+      const back = sumNow(owned) + figs.value + sold - (lot.paid || 0);
       const stat = (label, value, sub, cls = '') => `<div class="mf-stat-card">
         <div class="mf-stat-label">${label}</div>
         <div class="mf-stat-value ${cls}">${value}</div>
         <div class="mf-stat-sub">${sub}</div>
       </div>`;
       document.getElementById('tbStats').innerHTML =
-        stat('Completed', fmt(sum(done)), `${plural(done.length)} built`, 'accent') +
-        stat('Confirmed Value', fmt(sum(owned) + figs.value), figs.n ? `${plural(owned.length)} ${fmt(sum(owned))} + ${figs.n} minifigs ${fmt(figs.value)}` : `${plural(owned.length)} we have, built or not`) +
-        stat('Possible Sets', fmt(sum(maybe)), `${plural(maybe.length)}, not counted yet`) +
+        stat('Completed', fmt(sumNow(done)), `${plural(done.length)} built`, 'accent') +
+        stat('Confirmed Value', fmt(sumNow(owned) + figs.value), figs.n ? `${plural(owned.length)} ${fmt(sumNow(owned))} + ${figs.n} minifigs ${fmt(figs.value)}` : `${plural(owned.length)} we have, built or not`) +
+        stat('Possible Sets', fmt(sum(maybe)), `${plural(maybe.length)} if complete, not counted yet`) +
         (typeof lot.paid === 'number' ? stat(back >= 0 ? 'Ahead By' : 'Still To Earn Back', fmt(Math.abs(back)), `paid ${fmt(lot.paid)}${sold ? `, sold ${fmt(sold)}` : ''}`) : '');
     }
     const bySize = list => list.slice().sort((a, b) => (b.pieces || 0) - (a.pieces || 0));
@@ -1105,7 +1112,7 @@
     };
     document.getElementById('tbBoard').innerHTML = groups.filter(g => g.list.length).sort((a, b) => (b.done ? 1 : 0) - (a.done ? 1 : 0)).map(g => `
       <section class="tb-group">
-        <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${(v => v ? (g.done ? ` Worth about ${fmt(v)} used.` : g.lotOnly ? ` About ${fmt(v)} used if they were complete.` : g.extra ? ` About ${fmt(v)} used if we have them all.` : ` Worth about ${fmt(v)}.`) : '')(g.list.reduce((t, s) => t + tbValue(s), 0))}</p></div>
+        <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${(v => v ? (g.done ? ` Worth about ${fmt(v)} used.` : g.lotOnly ? ` About ${fmt(v)} used if they were complete.` : g.extra ? ` About ${fmt(v)} used if we have them all.` : ` Worth about ${fmt(v)}.`) : '')(g.list.reduce((t, s) => t + (tbLot !== 'all' && !(g.extra && !g.done) ? nowValue(s) : tbValue(s)), 0))}</p></div>
         ${groupBody(g)}
       </section>`).join('') || '<p class="tb-empty">Nothing to build right now.</p>';
   }
@@ -2500,13 +2507,14 @@
       const sold = lot.sold || [];
       const val = s => s.currentValue || s.valueUsed || 0;
       const sum = (list, f) => list.reduce((t, s) => t + f(s), 0);
-      const haveV = sum(owned, val), maybeV = sum(maybe, val), soldV = sum(sold, x => x.price || 0);
+      const haveV = sum(owned, nowValue), maybeV = sum(maybe, val), soldV = sum(sold, x => x.price || 0);
       const figs = lotFigs(d.lot);
       const back = haveV + figs.value + soldV - paid;
       const row = (s, status) => {
+        const now = owned.includes(s) ? valueWithFigs(s) : null;
         const miss = (s.missing || []).reduce((t, m) => t + (m.qty || 1), 0);
         return `<tr><td><b>${esc(s.name)}</b><br><span class="dl-lot-num">${s.setNumber} &middot; ${s.year}</span></td>
-          <td>${status}${miss ? `<br><span class="dl-lot-miss">${miss} missing</span>` : ''}</td><td class="dl-lot-val">${fmt(val(s))}</td></tr>`;
+          <td>${status}${miss ? `<br><span class="dl-lot-miss">${miss} missing</span>` : ''}</td><td class="dl-lot-val">${fmt(now === null ? val(s) : now)}${now === null ? '' : `<br><span class="dl-lot-num">${fmt(val(s))} complete</span>`}</td></tr>`;
       };
       const statusOf = s => s.condition === 'Building' ? 'Building' : s.condition === 'Built/Displayed' ? 'Built' : s.condition === 'To Build' ? 'To build' : esc(s.condition || '');
       const clueHtml = clues.map(c => ({ c, list: clueSets.filter(s => s.clue === c.id) })).filter(x => x.list.length).map(x =>
@@ -2523,7 +2531,7 @@
             <div><span>Sold (${sold.length})</span><b>${fmt(soldV)}</b></div>
             <div><span>Ahead by</span><b class="${back >= 0 ? 'dl-lot-up' : 'dl-lot-down'}">${back >= 0 ? '' : '−'}${fmt(Math.abs(back))}</b></div>
           </div>
-          <p class="dl-lot-note">"Ahead by" is what the sets we have are worth${figs.n ? ' plus the minifigs we have from possible sets' : ''} plus what we've sold them for, minus what we paid. Possible sets count once we confirm them. Values are complete-set used prices, so sets with missing pieces are worth less until they're finished.</p>
+          <p class="dl-lot-note">"Ahead by" is what the sets we have are worth${figs.n ? ' plus the minifigs we have from possible sets' : ''} plus what we've sold them for, minus what we paid. Possible sets count once we confirm them. Values are used prices. Sets we have are counted without their missing minifigures, but missing bricks aren't taken off. Possible sets show the complete price.</p>
           <table class="dl-lot-table"><thead><tr><th>Set</th><th>Status</th><th>Value</th></tr></thead><tbody>
             ${owned.sort((a, b) => val(b) - val(a)).map(s => row(s, statusOf(s))).join('')}
             ${maybe.sort((a, b) => val(b) - val(a)).map(s => row(s, '<span class="dl-pill">Possible</span>')).join('')}
