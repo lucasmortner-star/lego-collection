@@ -15,6 +15,345 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-2641389249698671",
+    "added": "2026-12-29",
+    "url": "https://www.facebook.com/marketplace/item/2641389249698671/",
+    "source": "Facebook Marketplace",
+    "title": "40-quart bin of washed mixed LEGO ($50 each, several bins available)",
+    "location": "Pound Ridge, NY",
+    "miles": 30,
+    "listed": "Listed 16 hours ago",
+    "asking": 50,
+    "checked": "2026-12-29",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The open tub from above"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Side view, showing how full it is"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Label showing the 40-quart size"
+      }
+    ],
+    "estimate": {
+      "low": 70,
+      "high": 115
+    },
+    "verdict": "Deal",
+    "offer": 45,
+    "summary": "A 40-quart Sterilite tub filled close to the top with loose LEGO, probably 20 to 28 lb. The seller says it has been washed and that there are several tubs at $50 each. The colours are mostly useful (greys, tan, brown, black, white, red, blue, green) with plenty of plates and only a few pink pieces. No minifigures, built sets or instructions are visible, and one printed piece looks like it came from a Frozen set, so this is a parts bin rather than a treasure hunt. At roughly $2 a pound it is about 54% of value. Ask for the weight and photos of the other tubs, and ask about a price for two or more.",
+    "items": [
+      {
+        "what": "Loose LEGO, about 20 to 28 lb",
+        "value": [
+          70,
+          115
+        ],
+        "note": "weight guessed from the tub size and photos; about $3.50 to $4 a pound"
+      }
+    ]
+  },
+  {
+    "id": "fb-1962961924687178",
+    "added": "2026-12-29",
+    "url": "https://www.facebook.com/marketplace/item/1962961924687178/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Wicked Welcome to Emerald City 75684 (new)",
+    "location": "North Haven, CT",
+    "miles": 32,
+    "listed": "Listed 21 hours ago",
+    "asking": 40,
+    "checked": "2026-12-29",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box"
+      }
+    ],
+    "estimate": {
+      "low": 50,
+      "high": 80
+    },
+    "verdict": "Deal",
+    "offer": 40,
+    "summary": "Welcome to Emerald City (75684), 945 pieces, described as brand new. The seller says it was $100 originally and the $40 price is firm. BrickLink shows no recent sales; sellers there ask $50 and up for new ones, $87 on average. At $40 it is about 62% of value, but Wicked is not our usual theme and has low resale, so it only makes sense if someone wants to build it. The one photo shows just the front of the box, so ask to see the seals.",
+    "items": [
+      {
+        "what": "75684 Welcome to Emerald City (listed as new)",
+        "value": [
+          50,
+          80
+        ],
+        "note": "based on BrickLink asking prices, not sales, so less certain"
+      }
+    ]
+  },
+  {
+    "id": "fb-1961283865241451",
+    "added": "2026-12-29",
+    "url": "https://www.facebook.com/marketplace/item/1961283865241451/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Icons Transformers Bumblebee 10338 (new)",
+    "location": "Bethel, CT",
+    "miles": 9,
+    "listed": "Listing date not shown (tagged \"Just listed\")",
+    "asking": 60,
+    "checked": "2026-12-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 90% of the estimated value. It is close by in Bethel and a little under the new price, but not a bargain for a set we would open and build.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box"
+      }
+    ],
+    "estimate": {
+      "low": 56,
+      "high": 78
+    },
+    "verdict": "Fair",
+    "summary": "Transformers Bumblebee (10338), 950 pieces, described as brand new and never opened. BrickLink sales in the last six months average $78 new and $56 used. The one photo shows the front of the box, with a small dent on the right edge.",
+    "items": [
+      {
+        "what": "10338 Bumblebee (listed as new)",
+        "value": [
+          56,
+          78
+        ],
+        "note": "BrickLink used average to new average"
+      }
+    ]
+  },
+  {
+    "id": "fb-1735217398247534",
+    "added": "2026-12-29",
+    "url": "https://www.facebook.com/marketplace/item/1735217398247534/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Christmas Tree 40573 (used, with box)",
+    "location": "Newtown, CT",
+    "miles": 2,
+    "listed": "Listed 12 hours ago",
+    "asking": 30,
+    "checked": "2026-12-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 115% of the estimated value. Used copies average $26, and new ones only $35.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front and back of the box"
+      }
+    ],
+    "estimate": {
+      "low": 22,
+      "high": 30
+    },
+    "verdict": "Pass",
+    "summary": "The 2-in-1 Christmas Tree (40573), 784 pieces, listed as used in good condition. Only the front and back of the box are pictured, so there is no way to tell if it is complete. BrickLink used sales average $26.",
+    "items": [
+      {
+        "what": "40573 Christmas Tree (used)",
+        "value": [
+          22,
+          30
+        ],
+        "note": "BrickLink used average $26"
+      }
+    ]
+  },
+  {
+    "id": "cl-1voRAQqASgV5LVuYnDrcCq",
+    "added": "2026-12-29",
+    "url": "https://www.craigslist.org/view/d/cheshire-brand-new-lego-christmas-tree/1voRAQqASgV5LVuYnDrcCq",
+    "source": "Craigslist",
+    "title": "LEGO Christmas Tree 40573 (new, unopened)",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Posted about a month ago, refreshed Dec 27",
+    "asking": 30,
+    "checked": "2026-12-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 98% of the estimated value. A fair price for a new one, but not a bargain, and 30 miles away.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Product picture used in the listing"
+      }
+    ],
+    "estimate": {
+      "low": 26,
+      "high": 35
+    },
+    "verdict": "Pass",
+    "summary": "The 2-in-1 Christmas Tree (40573), 784 pieces, described as new and unopened. The photo is LEGO's own product picture, not the actual box. BrickLink sales average $35 new and $26 used.",
+    "items": [
+      {
+        "what": "40573 Christmas Tree (listed as new)",
+        "value": [
+          26,
+          35
+        ],
+        "note": "BrickLink used average to new average"
+      }
+    ]
+  },
+  {
+    "id": "fb-1746345487059255",
+    "added": "2026-12-29",
+    "url": "https://www.facebook.com/marketplace/item/1746345487059255/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Botanicals Japanese Maple 10348 (new)",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 20 hours ago",
+    "asking": 45,
+    "checked": "2026-12-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 129% of the estimated value. New ones have been selling for about $37.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The box"
+      }
+    ],
+    "estimate": {
+      "low": 33,
+      "high": 37
+    },
+    "verdict": "Pass",
+    "summary": "Japanese Maple bonsai (10348), 474 pieces, described as never opened. BrickLink sales average $37 new and $33 used.",
+    "items": [
+      {
+        "what": "10348 Japanese Maple (listed as new)",
+        "value": [
+          33,
+          37
+        ],
+        "note": "BrickLink used average (2 sales) to new average (13 sales)"
+      }
+    ]
+  },
+  {
+    "id": "fb-29314235318271881",
+    "added": "2026-12-29",
+    "url": "https://www.facebook.com/marketplace/item/29314235318271881/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Botanicals Hibiscus 10372 (new)",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 20 hours ago",
+    "asking": 45,
+    "checked": "2026-12-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 107% of the estimated value. Only slightly under the new price, and not one of our themes.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The box"
+      }
+    ],
+    "estimate": {
+      "low": 33,
+      "high": 51
+    },
+    "verdict": "Pass",
+    "summary": "Hibiscus (10372), 660 pieces, described as never opened. The few BrickLink sales average $51 new and $33 used.",
+    "items": [
+      {
+        "what": "10372 Hibiscus (listed as new)",
+        "value": [
+          33,
+          51
+        ],
+        "note": "BrickLink used average (3 sales) to new average (4 sales)"
+      }
+    ]
+  },
+  {
+    "id": "eb-117586331228",
+    "added": "2026-12-29",
+    "url": "https://www.ebay.com/itm/117586331228",
+    "source": "eBay (local pickup)",
+    "title": "Vintage 1970s LEGO bricks in set 190 box (auction, looks like a relist)",
+    "location": "Brewster, NY",
+    "miles": 22,
+    "listed": "Auction ends about Fri Jan 8, 9:40am, opening bid $50 (no bids yet)",
+    "asking": 50,
+    "checked": "2026-12-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 80% of the estimated value. This looks like the same Brewster lot we have passed on before, at the same opening bid.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Three trays of 1970s bricks in the 190 box"
+      }
+    ],
+    "estimate": {
+      "low": 45,
+      "high": 80
+    },
+    "verdict": "Pass",
+    "summary": "A worn, taped 1970s box for set 190 filled with loose vintage bricks from different sets, plus a baseplate, wheels, windows and an instruction booklet for set 585 Police Headquarters. It looks like the same Brewster lot already passed on several times, again with no bids at $50.",
+    "items": [
+      {
+        "what": "Loose 1970s bricks, baseplate, 585 booklet and worn 190 box",
+        "value": [
+          45,
+          80
+        ],
+        "note": "mixed, not a complete 190"
+      }
+    ]
+  },
+  {
+    "id": "eb-168954610341",
+    "added": "2026-12-29",
+    "url": "https://www.ebay.com/itm/168954610341",
+    "source": "eBay (local pickup)",
+    "title": "13 lb of white LEGO bricks",
+    "location": "Ansonia, CT",
+    "miles": 20,
+    "listed": "Listed 13 hours ago (Buy It Now or best offer)",
+    "asking": 150,
+    "checked": "2026-12-29",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 231% of the estimated value. About $11.50 a pound for bricks that look partly yellowed.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The full box"
+      }
+    ],
+    "estimate": {
+      "low": 50,
+      "high": 80
+    },
+    "verdict": "Pass",
+    "summary": "A box of white bricks, about 13 lb, mostly long 1-wide bricks and 2x4s. Many look yellowed or grubby in the close-ups, and a few have brown spots. That works out to $11.50 a pound, when mixed loose LEGO is about $3 to $5.",
+    "items": [
+      {
+        "what": "White bricks, 13 lb",
+        "value": [
+          50,
+          80
+        ],
+        "note": "slightly above bulk price for a single colour, held back by the yellowing"
+      }
+    ]
+  },
+  {
     "id": "fb-1130862209981800",
     "added": "2026-12-28",
     "url": "https://www.facebook.com/marketplace/item/1130862209981800/",
