@@ -984,7 +984,7 @@
     const missing = (s.missing || []).reduce((a, m) => a + (m.qty || 1), 0);
     const tags = [
       lotStamp(s),
-      s.unable ? '<span class="tb-tag tb-tag-missing">Unable to complete</span>' : s.possible ? '<span class="tb-tag tb-tag-maybe">Not sure we have it</span>' : s.review ? '<span class="tb-tag tb-tag-old">Needs review</span>' : s.needsParts ? '<span class="tb-tag tb-tag-missing">Needs parts</span>' : s.condition === 'Built/Displayed' ? '<span class="tb-tag tb-tag-checked">&#10003; Built</span>' : s.rebuild ? '<span class="tb-tag tb-tag-old">Rebuild</span>' : '',
+      s.unable ? '<span class="tb-tag tb-tag-missing">Unable to complete</span>' : s.unlikely ? '<span class="tb-tag tb-tag-missing">Unlikely to complete</span>' : s.possible ? '<span class="tb-tag tb-tag-maybe">Not sure we have it</span>' : s.review ? '<span class="tb-tag tb-tag-old">Needs review</span>' : s.needsParts ? '<span class="tb-tag tb-tag-missing">Needs parts</span>' : s.condition === 'Built/Displayed' ? '<span class="tb-tag tb-tag-checked">&#10003; Built</span>' : s.rebuild ? '<span class="tb-tag tb-tag-old">Rebuild</span>' : '',
       missing ? `<span class="tb-tag tb-tag-missing">${missing} missing</span>` : '',
       s.checked ? `<span class="tb-tag tb-tag-checked">${s.checkedFull ? '&#10003; ' : ''}${checkedLabel(s)}</span>` : '',
       s.builtBy && s.builtBy.length ? `<span class="tb-tag">${s.builtBy.join(' & ')}</span>` : '',
@@ -1025,8 +1025,9 @@
       { title: 'On the way', note: 'Ordered, ready to build when they arrive', list: sets.filter(s => s.condition === 'On the Way') },
       { title: 'Fully Reviewed - Waiting on Parts', note: 'Checked piece by piece and almost done. Buy the missing pieces (see the Missing page) and finish them.', list: sets.filter(s => s.needsParts && !s.review) },
       { title: 'Old sets to review', note: 'Older sets to go through piece by piece, so we know what is missing before rebuilding', list: sets.filter(s => s.review || (s.condition === 'To Build' && s.rebuild && !s.needsParts)) },
-      { title: 'Possible builds', note: 'Sets we might have the pieces for. Not counted in the collection until we know.', list: possibleSets.filter(s => !s.unable), extra: true },
+      { title: 'Possible builds', note: 'Sets we might have the pieces for. Not counted in the collection until we know.', list: possibleSets.filter(s => !s.unable && !s.unlikely), extra: true },
       // Only shown when a lot is picked (e.g. the Nov 25 purchase), never in the All sets view
+      { title: 'Unlikely to complete', note: 'We have some of the pieces, but probably not enough to finish. Not counted as possible sets.', list: possibleSets.filter(s => s.unlikely && !s.unable), extra: true, lotOnly: true },
       { title: 'Unable to complete', note: 'Too many missing pieces to be worth building, either after trying or from going through the instructions.', list: possibleSets.filter(s => s.unable), extra: true, lotOnly: true },
       // Finished sets from the picked lot, shown first
       { title: 'Completed', note: 'Built sets from this purchase. Their value counts in the collection.', list: sets.filter(s => s.lot && s.condition === 'Built/Displayed' && !s.needsParts && !s.review), extra: true, lotOnly: true, done: true }
@@ -1076,7 +1077,7 @@
       const plural = n => `${n} set${n === 1 ? '' : 's'}`;
       const done = groups.find(g => g.done).list;
       const owned = sets.filter(inLot);
-      const maybe = possibleSets.filter(s => inLot(s) && !s.unable && !s.clue);
+      const maybe = possibleSets.filter(s => inLot(s) && !s.unable && !s.unlikely && !s.clue);
       const sold = (lot.sold || []).reduce((t, x) => t + (x.price || 0), 0);
       const figs = lotFigs(tbLot);
       const sumNow = list => list.reduce((t, s) => t + nowValue(s), 0);
@@ -2501,7 +2502,8 @@
       const paid = typeof lot.paid === 'number' ? lot.paid : d.asking;
       const clues = LEGO_DATA.possibleClues || [];
       const owned = sets.filter(s => s.lot === d.lot);
-      const maybe = possibleSets.filter(s => s.lot === d.lot && !s.clue && !s.unable);
+      const maybe = possibleSets.filter(s => s.lot === d.lot && !s.clue && !s.unable && !s.unlikely);
+      const unlikely = possibleSets.filter(s => s.lot === d.lot && s.unlikely && !s.unable);
       const unable = possibleSets.filter(s => s.lot === d.lot && s.unable);
       const clueSets = possibleSets.filter(s => s.lot === d.lot && s.clue);
       const sold = lot.sold || [];
@@ -2535,6 +2537,7 @@
           <table class="dl-lot-table"><thead><tr><th>Set</th><th>Status</th><th>Value</th></tr></thead><tbody>
             ${owned.sort((a, b) => val(b) - val(a)).map(s => row(s, statusOf(s))).join('')}
             ${maybe.sort((a, b) => val(b) - val(a)).map(s => row(s, '<span class="dl-pill">Possible</span>')).join('')}
+            ${unlikely.sort((a, b) => val(b) - val(a)).map(s => row(s, '<span class="dl-pill">Unlikely to complete</span>')).join('')}
             ${unable.sort((a, b) => val(b) - val(a)).map(s => row(s, '<span class="dl-pill">Unable to complete</span>')).join('')}
             ${clueHtml}
             ${sold.map(x => `<tr class="dl-lot-sold"><td><b>${esc(x.name || x.setNumber)}</b><br><span class="dl-lot-num">${esc(x.setNumber || '')}</span></td><td>Sold${x.on ? ' ' + fmtDay(parseDay(x.on)) : ''}${x.where ? ' &middot; ' + esc(x.where) : ''}</td><td class="dl-lot-val">${fmt(x.price || 0)}</td></tr>`).join('')}
