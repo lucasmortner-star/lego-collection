@@ -724,8 +724,47 @@
     return `https://img.bricklink.com/ItemImage/MN/0/${m.id}.png`;
   }
 
+  function needsText(parts) {
+    return parts.map(m => `${m.qty || 1}x ${m.name}${m.color ? ` (${m.color})` : ''}`).join(', ').replace(/"/g, '&quot;');
+  }
+
+  // Theme for figures that aren't in the minifig files, from the set's theme or the BrickLink id
+  function figFranchise(id, theme) {
+    if (theme === 'Batman') return 'DC';
+    const p = (id.match(/^[a-z]+/) || [''])[0];
+    if (p === 'sh') return ['sh0211', 'sh0219'].includes(id) ? 'DC' : 'Marvel';
+    return { sw: 'Star Wars', hp: 'Harry Potter', lor: 'Lord of the Rings', njo: 'Ninjago', coltlnm: 'Ninjago', min: 'Minecraft', tlm: 'The LEGO Movie', bat: 'DC',
+      cty: 'City', twn: 'City', trn: 'City', cop: 'City', air: 'City', hor: 'City', par: 'City', pln: 'City', oct: 'City', gen: 'City', soc: 'City', rac: 'City',
+      zip: 'City', ovr: 'City', s: 'City', rsq: 'City' }[p] || 'Castle & Other';
+  }
+
+  // Everything on the Minifigs page: the two minifig files, plus figures logged elsewhere, so nothing
+  // we have is left out: sets added since the files were built, bulk purchases (LEGO_DATA.lots with
+  // countFigs) and loose figures with missing parts. Kept apart from ALL_MINIFIGS, which holds full prices.
+  let mfPageList = null;
+  function minifigPageList() {
+    if (mfPageList) return mfPageList;
+    const list = ALL_MINIFIGS.map(m => ({ ...m }));
+    const logged = new Set(ALL_MINIFIGS.flatMap(m => m.fromSets || []));
+    const setCopies = {};
+    sets.filter(s => !logged.has(String(s.setNumber))).forEach(s => figsWeHave(s).forEach(f => {
+      const seen = setCopies[f.id];
+      if (seen) { seen.qty += f.qty; if (!seen.fromSets.includes(s.setNumber)) seen.fromSets.push(s.setNumber); return; }
+      list.push(setCopies[f.id] = { id: f.id, name: f.name, franchise: figFranchise(f.id, s.theme), currentValue: f.worth / f.qty, owned: true, qty: f.qty, fromSets: [s.setNumber], inSet: true, needs: f.parts });
+    }));
+    Object.keys(LEGO_DATA.lots || {}).forEach(id => lotFigs(id).list.forEach(f => list.push({
+      id: f.id, name: f.name, franchise: figFranchise(f.id, f.from && f.from.theme), currentValue: f.value / f.qty, owned: true, qty: f.qty, lot: id, needs: f.parts,
+      sourceText: f.from ? `From ${f.from.setNumber} ${f.from.name} (set not built)` : 'Loose figure'
+    })));
+    (typeof MISSING_MINIFIGS !== 'undefined' ? MISSING_MINIFIGS : []).forEach(f => {
+      const qty = f.copies || 1;
+      list.push({ id: f.id, name: f.name, franchise: figFranchise(f.id), currentValue: Math.max(0, (figValue(f.id) || 0) - missingCost(f.missing).total / qty), owned: true, qty, needs: f.missing, sourceText: 'Loose figure' });
+    });
+    return mfPageList = list;
+  }
+
   function getFilteredMinifigs() {
-    let items = ALL_MINIFIGS;
+    let items = minifigPageList();
 
     if (minifigsFranchiseFilter === '__bought') {
       items = items.filter(m => m.purchased);
@@ -735,6 +774,10 @@
 
     if (minifigsSetFilter === 'sets') {
       items = items.filter(m => (m.fromSets || []).length);
+    } else if (minifigsSetFilter === 'lots') {
+      items = items.filter(m => m.lot);
+    } else if (minifigsSetFilter === 'parts') {
+      items = items.filter(m => (m.needs || []).length || FIGS_MISSING_PARTS.has(m.id));
     } else if (minifigsSetFilter === 'loose') {
       items = items.filter(m => !(m.fromSets || []).length);
     }
@@ -749,6 +792,9 @@
       const q = minifigsSearch.toLowerCase();
       items = items.filter(m =>
         m.name.toLowerCase().includes(q) ||
+        (m.id || '').toLowerCase().includes(q) ||
+        (m.sourceText || '').toLowerCase().includes(q) ||
+        (m.fromSets || []).some(n => `${n} ${(sets.find(x => x.setNumber === n) || {}).name || ''}`.toLowerCase().includes(q)) ||
         (m.era || '').toLowerCase().includes(q) ||
         (m.source || '').toLowerCase().includes(q) ||
         (m.sourceSetName || '').toLowerCase().includes(q) ||
@@ -762,7 +808,7 @@
 
   function renderMinifigsStats() {
     const el = document.getElementById('mfStats');
-    const all = ALL_MINIFIGS;
+    const all = minifigPageList();
     const owned = all.filter(m => m.owned);
     const totalOwnedCopies = owned.reduce((a, m) => a + (m.qty || 1), 0);
     const totalValue = owned.reduce((a, m) => a + (m.currentValue || 0) * (m.qty || 1), 0);
@@ -817,7 +863,7 @@
   function renderMinifigsGrid() {
     const grid = document.getElementById('minifigsGrid');
     const empty = document.getElementById('minifigsEmpty');
-    const all = ALL_MINIFIGS;
+    const all = minifigPageList();
 
     if (all.length === 0) {
       grid.style.display = 'none';
@@ -886,9 +932,11 @@
         const rarityClass = (m.rarity || 'Common').toLowerCase().replace(/[^a-z]/g, '');
         const ownedClass = m.owned ? 'owned' : 'need';
         const qtyBadge = (m.qty && m.qty > 1) ? `<span class="mf-qty-badge">×${m.qty}</span>` : '';
-        const ownedBadge = FIGS_MISSING_PARTS.has(m.id) ? '<span class="mf-bought-badge mf-missing-badge" title="Missing parts, see the Missing page">⚠️ Missing parts</span>' : m.purchased ? '<span class="mf-bought-badge" title="Bought on its own, not from a set">🛒 Bought</span>' : m.noSet ? '<span class="mf-bought-badge mf-noset-badge" title="Not from a set we own">📭 Not from our sets</span>' : '';
+        const ownedBadge = (m.needs || []).length || FIGS_MISSING_PARTS.has(m.id) ? `<span class="mf-bought-badge mf-missing-badge" title="${(m.needs || []).length ? 'Missing: ' + needsText(m.needs) : 'Missing parts, see the Missing page'}">⚠️ Missing parts</span>` : m.purchased ? '<span class="mf-bought-badge" title="Bought on its own, not from a set">🛒 Bought</span>' : m.noSet ? '<span class="mf-bought-badge mf-noset-badge" title="Not from a set we own">📭 Not from our sets</span>' : '';
         const setLabel = (m.fromSets || []).map(n => { const st = sets.find(x => x.setNumber === n); return st ? `${n} ${st.name}` : n; }).join(', ');
-        const sourceLabel = m.inSet
+        const sourceLabel = m.sourceText
+          ? m.sourceText
+          : m.inSet
           ? `Came in ${setLabel}`
           : m.purchased
           ? `${m.purchased.from ? 'Bought on ' + m.purchased.from : 'Bought separately'}${m.purchased.bought ? ' · ' + fmtDay(parseDay(m.purchased.bought)) : ''}${typeof m.purchased.paid === 'number' ? ' · paid ' + fmtFull(m.purchased.paid) : ''}`
@@ -901,7 +949,7 @@
         const notesHtml = (ourSets.length && !m.inSet ? `<div class="mf-card-insets">📦 Also in our set${ourSets.length > 1 ? 's' : ''}: ${ourSets.join(', ')}</div>` : '') + (m.notes ? `<div class="mf-card-notes">${m.notes}</div>` : '');
 
         const imageBlock = imgUrl
-          ? `<img class="mf-card-image" src="${imgUrl}" alt="${m.name.replace(/"/g, '&quot;')}" data-alt="${m.image ? '' : minifigImgUrls(m.id).slice(1).join('|')}"
+          ? `<img class="mf-card-image" loading="lazy" src="${imgUrl}" alt="${m.name.replace(/"/g, '&quot;')}" data-alt="${m.image ? '' : minifigImgUrls(m.id).slice(1).join('|')}"
                  onerror="if(this.dataset.alt){nextImg(this)}else{this.style.display='none'; this.nextElementSibling.style.display='flex';}" />
              <div class="mf-card-image-placeholder" style="display:none;">⚔️</div>`
           : `<div class="mf-card-image-placeholder" style="display:flex;">⚔️</div>`;
@@ -919,10 +967,10 @@
               ${m.rarity ? `<span class="mf-rarity ${rarityClass}">${m.rarity}</span>` : ''}
               <span class="mf-era">${m.era || ''}</span>
             </div>
-            <div class="mf-card-source">${m.purchased || m.inSet || m.origin ? '' : 'From: '}${sourceLabel}${!m.purchased && m.year ? ` · ${m.year}` : ''}</div>
+            <div class="mf-card-source">${m.sourceText || m.purchased || m.inSet || m.origin ? '' : 'From: '}${sourceLabel}${!m.purchased && m.year ? ` · ${m.year}` : ''}</div>
             ${notesHtml}
             <div class="mf-card-footer">
-              <span class="mf-value">${fmt(m.currentValue || 0)}</span>
+              <span class="mf-value">${m.currentValue ? fmt(m.currentValue) : 'No price yet'}</span>
             </div>
           </div>
         </div>`;
@@ -1118,7 +1166,7 @@
     const figsHtml = !kept.n ? '' : `
       <section class="tb-group">
         <div class="tb-group-head"><h3>Minifigs Only <span>${kept.n}</span></h3><p>Minifigures we have from sets that aren't built. Their value counts. Worth about ${fmt(kept.value)} used.</p></div>
-        <div class="sf-grid tb-figs">${kept.list.slice().sort((a, b) => b.value * b.qty - a.value * a.qty).map(f => {
+        <div class="sf-grid tb-figs">${kept.list.slice().sort((a, b) => b.value - a.value).map(f => {
           const [title, detail] = f.name.split(/ - (.+)/);
           return `<div class="sf-card${f.from ? ' ph-clickable' : ''}"${f.from ? ` data-set="${f.from.setNumber}"` : ''}>
             ${f.qty > 1 ? `<span class="mp-qty">${f.qty}&times;</span>` : ''}
@@ -1126,7 +1174,8 @@
             <div class="sf-name">${title}</div>
             ${detail ? `<div class="sf-detail">${detail}</div>` : ''}
             <div class="sf-meta">${f.from ? f.from.name : 'Loose figure'}</div>
-            <div class="tb-value">${f.value ? `${fmtFull(f.value)}${f.qty > 1 ? ' each' : ''}` : 'No price yet'}</div>
+            <div class="tb-value">${f.value ? fmtFull(f.value) : 'No price yet'}</div>
+            ${f.parts.length ? `<span class="sf-status sf-parts" title="${needsText(f.parts)}">Missing parts</span>` : ''}
           </div>`;
         }).join('')}</div>
       </section>`;
@@ -1779,50 +1828,51 @@
   // Minifigs we have (figsFound) from a lot's sets that aren't confirmed yet: { n, value }.
   // Only for lots marked countFigs. Once a set moves into the collection its figures are part of
   // the set's own value, so they drop out of here and are never counted twice.
-  // list: one entry per figure id, { id, qty, name, from, value (each) }.
+  // list: one entry per figure id, { id, qty, name, from, parts (still needed), value (all copies) }.
   function lotFigs(lotId) {
     const lot = (LEGO_DATA.lots || {})[lotId] || {};
     if (!lot.countFigs) return { n: 0, value: 0, list: [] };
     const lists = typeof SET_MINIFIG_LISTS !== 'undefined' ? SET_MINIFIG_LISTS : {};
     const list = [];
-    const add = (id, qty, name, from) => list.push({ id, qty, name: name || id, from, value: figValue(id) || 0 });
+    const add = (id, name) => list.push({ id, qty: 1, name: name || id, from: null, parts: [], value: figValue(id) || 0 });
     possibleSets.filter(s => s.lot === lotId && !s.clue).forEach(s => {
-      (lists[s.setNumber] || []).filter(f => (s.figsFound || []).includes(f[0])).forEach(f => add(f[0], f[1], f[2], s));
-      (s.figsKept || []).forEach(id => add(id, 1, (s.figsKeptNames || {})[id], null));
+      figsWeHave(s).forEach(f => list.push({ id: f.id, qty: f.qty, name: f.name, from: s, parts: f.parts, value: f.worth }));
+      (s.figsKept || []).forEach(id => add(id, (s.figsKeptNames || {})[id]));
     });
     // looseFigs: figures from the lot whose set isn't on the list (e.g. the Dragon Knight from Outpost Attack)
     (lot.looseFigs || []).forEach(id => {
       const f = Object.values(lists).flat().find(x => x[0] === id);
-      add(id, 1, f && f[2], null);
+      add(id, f && f[2]);
     });
-    return { list, n: list.reduce((t, f) => t + f.qty, 0), value: list.reduce((t, f) => t + f.value * f.qty, 0) };
+    return { list, n: list.reduce((t, f) => t + f.qty, 0), value: list.reduce((t, f) => t + f.value, 0) };
+  }
+
+  // The figures from a set's list that we actually have: [{ id, qty, name, worth, parts }].
+  // worth is the used value of all copies, less any parts they still need (parts).
+  function figsWeHave(item) {
+    const figs = (typeof SET_MINIFIG_LISTS !== 'undefined' ? SET_MINIFIG_LISTS : {})[item.setNumber] || [];
+    const missing = item.missing || [];
+    return figs.map(([id, setQty, name]) => {
+      const gone = missing.filter(m => m.missingFig === id || (m.type === 'M' && m.part === id));
+      const found = item.figsFound ? item.figsFound.includes(id) : !item.possible;
+      const qty = found ? Math.max(0, Math.min(setQty, (item.figsHave || {})[id] || setQty) - gone.reduce((a, m) => a + (m.qty || 1), 0)) : 0;
+      const parts = missing.filter(m => m.fig === id && !gone.includes(m));
+      return { id, qty, name, parts, worth: Math.max(0, (figValue(id) || 0) * qty - missingCost(parts).total) };
+    }).filter(f => f.qty);
   }
 
   // A set's minifigures in numbers: how many we have and what they're worth. null if there's no list or none came with it.
   function figSummary(item) {
     const figs = (typeof SET_MINIFIG_LISTS !== 'undefined' ? SET_MINIFIG_LISTS : {})[item.setNumber];
     if (!figs || !figs.length) return null;
-    const valueOf = figValue;
-    const missing = item.missing || [];
     const total = figs.reduce((a, f) => a + f[1], 0);
-    // Total value of the set's figures, and of the ones we have when some are missing.
     // figsFound lists the figures we have so far (figsHave gives a count when it's fewer than the set's);
     // without it, an owned set has everything not logged as missing.
     const known = !item.possible || !!item.figsFound;
-    const goneQty = id => missing.filter(m => m.missingFig === id || (m.type === 'M' && m.part === id)).reduce((a, m) => a + (m.qty || 1), 0);
-    const haveQty = ([id, qty]) => {
-      if (item.figsFound ? !item.figsFound.includes(id) : item.possible) return 0;
-      return Math.max(0, Math.min(qty, (item.figsHave || {})[id] || qty) - goneQty(id));
-    };
-    // A figure that still needs parts is worth its price minus those parts
-    const haveValue = f => {
-      const n = haveQty(f);
-      const parts = missing.filter(m => m.fig === f[0] && !(m.missingFig === f[0] || m.type === 'M'));
-      return n ? Math.max(0, (valueOf(f[0]) || 0) * n - missingCost(parts).total) : 0;
-    };
-    const allWorth = figs.reduce((a, f) => a + (valueOf(f[0]) || 0) * f[1], 0);
-    const haveWorth = figs.reduce((a, f) => a + haveValue(f), 0);
-    const haveN = figs.reduce((a, f) => a + haveQty(f), 0);
+    const have = figsWeHave(item);
+    const allWorth = figs.reduce((a, f) => a + (figValue(f[0]) || 0) * f[1], 0);
+    const haveWorth = have.reduce((a, f) => a + f.worth, 0);
+    const haveN = have.reduce((a, f) => a + f.qty, 0);
     const showHave = known && allWorth - haveWorth > 0.005;
     return { total, allWorth, haveWorth, haveN, known, showHave };
   }

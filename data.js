@@ -366,7 +366,7 @@ const LEGO_DATA = {
   // we sold from the lot; the lot's card on Possible Buys > Bought adds them up against what we paid.
   lots: {
     "fb-2026-12-26": { countFigs: true, looseFigs: ["cas455"], label: "Dec 26 Shelton", name: "December 26th Shelton Facebook purchase", from: "Facebook Marketplace", bought: "2026-12-26", paid: 425, note: "Sets, minifigures, Harry Potter bowl, X-wing and Razor Crest lot from one seller. Not the Lord of the Rings, skeleton or castle bowls", sold: [] },
-    "fb-2026-11-25": { label: "Nov 25 FB Marketplace", name: "November 25th Facebook Marketplace purchase", from: "Facebook Marketplace", bought: "2026-11-25", paid: 200, note: "A whole bunch of bins of used LEGO", sold: [] }
+    "fb-2026-11-25": { countFigs: true, label: "Nov 25 FB Marketplace", name: "November 25th Facebook Marketplace purchase", from: "Facebook Marketplace", bought: "2026-11-25", paid: 200, note: "A whole bunch of bins of used LEGO", sold: [] }
   },
   categories: [
     { key: "STAR WARS", label: "Star Wars", icon: "⭐", color: "#FFE81F" },
