@@ -991,7 +991,9 @@
       <div class="tb-body">
         <div class="tb-name">${s.name}</div>
         <div class="tb-meta"><span class="tb-year">${s.year}</span> &middot; ${s.setNumber} &middot; ${(s.pieces || 0).toLocaleString()} pcs</div>
-        ${(v => v ? `<div class="tb-value">~${fmt(v)}${s.possible ? ' used' : ''}</div>` : '')(tbValue(s))}
+        ${((v, now) => !v ? '' : now === null
+          ? `<div class="tb-value">~${fmt(v)}${s.possible ? ' used' : ''}</div>`
+          : `<div class="tb-value">Used, complete: ~${fmt(v)}</div><div class="tb-value tb-now">${(s.possible && !s.figsFound) || !figSummary(s).haveN ? 'Without minifigs' : 'Now, minifigs missing'}: ~${fmt(now)}</div>`)(tbValue(s), valueWithFigs(s))}
         <div class="tb-tags">${tags}</div>
         ${s.fit ? `<div class="tb-fit">&#129513; ${s.fit}${s.valueUsed && !s.possible ? ` &middot; ~${fmt(s.valueUsed)} used` : ''}</div>` : ''}
         ${instr ? `<a class="tb-link" href="${instr}" target="_blank" rel="noopener">${s.pdfLabel || (s.instructionsPdf ? 'Instructions + parts (PDF)' : 'Instructions')} &#8599;</a>` : ''}
@@ -1758,6 +1760,45 @@
     }, (LEGO_DATA.lots[lotId].looseFigs || []).reduce((t, id) => ({ n: t.n + 1, value: t.value + (figValue(id) || 0) }), { n: 0, value: 0 }));
   }
 
+  // A set's minifigures in numbers: how many we have and what they're worth. null if there's no list or none came with it.
+  function figSummary(item) {
+    const figs = (typeof SET_MINIFIG_LISTS !== 'undefined' ? SET_MINIFIG_LISTS : {})[item.setNumber];
+    if (!figs || !figs.length) return null;
+    const valueOf = figValue;
+    const missing = item.missing || [];
+    const total = figs.reduce((a, f) => a + f[1], 0);
+    // Total value of the set's figures, and of the ones we have when some are missing.
+    // figsFound lists the figures we have so far (figsHave gives a count when it's fewer than the set's);
+    // without it, an owned set has everything not logged as missing.
+    const known = !item.possible || !!item.figsFound;
+    const goneQty = id => missing.filter(m => m.missingFig === id || (m.type === 'M' && m.part === id)).reduce((a, m) => a + (m.qty || 1), 0);
+    const haveQty = ([id, qty]) => {
+      if (item.figsFound ? !item.figsFound.includes(id) : item.possible) return 0;
+      return Math.max(0, Math.min(qty, (item.figsHave || {})[id] || qty) - goneQty(id));
+    };
+    // A figure that still needs parts is worth its price minus those parts
+    const haveValue = f => {
+      const n = haveQty(f);
+      const parts = missing.filter(m => m.fig === f[0] && !(m.missingFig === f[0] || m.type === 'M'));
+      return n ? Math.max(0, (valueOf(f[0]) || 0) * n - missingCost(parts).total) : 0;
+    };
+    const allWorth = figs.reduce((a, f) => a + (valueOf(f[0]) || 0) * f[1], 0);
+    const haveWorth = figs.reduce((a, f) => a + haveValue(f), 0);
+    const haveN = figs.reduce((a, f) => a + haveQty(f), 0);
+    const showHave = known && allWorth - haveWorth > 0.005;
+    return { total, allWorth, haveWorth, haveN, known, showHave };
+  }
+
+  // Used value of a bulk-purchase set with only the minifigures we have; null when none are missing.
+  // Uses the complete used price less the missing figures' share.
+  function valueWithFigs(item) {
+    const full = item.valueUsed || item.currentValue;
+    const f = item.lot && full ? figSummary(item) : null;
+    if (!f || !f.allWorth || (f.known && !f.showHave)) return null;
+    const bricks = Math.max(full - f.allWorth, full * 0.25);
+    return f.known ? bricks + (full - bricks) * (f.haveWorth / f.allWorth) : bricks;
+  }
+
   // Sets from a bulk purchase: used price if the set is complete, and with only the minifigs we have.
   // The missing figures' value comes off the complete price. Figures sold one by one can add up to more
   // than the set itself, so the bricks alone never go below a quarter of the complete price.
@@ -1766,9 +1807,8 @@
     if (!item.lot || !full) return '';
     const box = (label, value, sub) => `<div class="sp-box"><span>${label}</span><b>${fmt(value)}</b><small>${sub}</small></div>`;
     let boxes = box('Complete', full, f ? `with ${f.total === 1 ? 'its minifigure' : `all ${f.total} minifigures`}${f.known && !f.showHave ? (f.total === 1 ? ', which we have' : ', and we have them all') : ''}` : 'no minifigures in this set');
-    if (f && f.allWorth && (!f.known || f.showHave)) {
-      const bricks = Math.max(full - f.allWorth, full * 0.25);
-      const now = f.known ? bricks + (full - bricks) * (f.haveWorth / f.allWorth) : bricks;
+    const now = valueWithFigs(item);
+    if (now !== null) {
       boxes += !f.known || !f.haveN
         ? box('Without minifigures', now, f.known ? 'none found yet' : 'not sure which ones we have')
         : box('With the minifigures we have', now, `${f.haveN} of ${f.total}${f.haveN === f.total ? ', some need parts' : ''}`);
@@ -1815,32 +1855,14 @@
         ${found}${status}${extra}
       </div>`;
     }).join('');
-    // Total value of the set's figures, and of the ones we have when some are missing.
-    // figsFound lists the figures we have so far (figsHave gives a count when it's fewer than the set's);
-    // without it, an owned set has everything not logged as missing.
-    const known = !item.possible || !!item.figsFound;
-    const goneQty = id => missing.filter(m => m.missingFig === id || (m.type === 'M' && m.part === id)).reduce((a, m) => a + (m.qty || 1), 0);
-    const haveQty = ([id, qty]) => {
-      if (item.figsFound ? !item.figsFound.includes(id) : item.possible) return 0;
-      return Math.max(0, Math.min(qty, (item.figsHave || {})[id] || qty) - goneQty(id));
-    };
-    // A figure that still needs parts is worth its price minus those parts
-    const haveValue = f => {
-      const n = haveQty(f);
-      const parts = missing.filter(m => m.fig === f[0] && !(m.missingFig === f[0] || m.type === 'M'));
-      return n ? Math.max(0, (valueOf(f[0]) || 0) * n - missingCost(parts).total) : 0;
-    };
-    const allWorth = figs.reduce((a, f) => a + (valueOf(f[0]) || 0) * f[1], 0);
-    const haveWorth = figs.reduce((a, f) => a + haveValue(f), 0);
-    const haveN = figs.reduce((a, f) => a + haveQty(f), 0);
-    const showHave = known && allWorth - haveWorth > 0.005;
+    const { allWorth, haveWorth, haveN, known, showHave } = figSummary(item);
     const unpriced = figs.filter(f => !valueOf(f[0])).length;
     const totals = allWorth ? `<div class="sf-totals">
         <span>${total === 1 ? 'Minifigure' : `All ${total} minifigures`} <b>${fmtFull(allWorth)}${unpriced ? '+' : ''}</b></span>
         ${showHave ? `<span>We have ${haveN} of ${total} <b>${fmtFull(haveWorth)}</b></span><span>Missing <b>${fmtFull(allWorth - haveWorth)}</b></span>` : ''}
       </div>` : '';
     return `<div class="sf-wrap">
-      ${setPriceHtml(item, { total, allWorth, haveWorth, haveN, known, showHave })}
+      ${setPriceHtml(item, figSummary(item))}
       <div class="sf-title">Minifigures (${total})</div>
       ${totals}
       <div class="sf-grid">${cards}</div>
