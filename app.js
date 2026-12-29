@@ -1113,11 +1113,30 @@
           <div class="tb-grid">${byValue(f.list).map(toBuildCard).join('')}</div>
         </details>`).join('');
     };
-    document.getElementById('tbBoard').innerHTML = groups.filter(g => g.list.length).sort((a, b) => (b.done ? 1 : 0) - (a.done ? 1 : 0)).map(g => `
+    // Minifigs Only: the lot's figures counted on their own, shown right under Completed
+    const kept = tbLot === 'all' ? { n: 0 } : lotFigs(tbLot);
+    const figsHtml = !kept.n ? '' : `
+      <section class="tb-group">
+        <div class="tb-group-head"><h3>Minifigs Only <span>${kept.n}</span></h3><p>Minifigures we have from sets that aren't built. Their value counts. Worth about ${fmt(kept.value)} used.</p></div>
+        <div class="sf-grid tb-figs">${kept.list.slice().sort((a, b) => b.value * b.qty - a.value * a.qty).map(f => {
+          const [title, detail] = f.name.split(/ - (.+)/);
+          return `<div class="sf-card${f.from ? ' ph-clickable' : ''}"${f.from ? ` data-set="${f.from.setNumber}"` : ''}>
+            ${f.qty > 1 ? `<span class="mp-qty">${f.qty}&times;</span>` : ''}
+            ${imgTag(minifigImgUrls(f.id))}
+            <div class="sf-name">${title}</div>
+            ${detail ? `<div class="sf-detail">${detail}</div>` : ''}
+            <div class="sf-meta">${f.from ? f.from.name : 'Loose figure'}</div>
+            <div class="tb-value">${f.value ? `${fmtFull(f.value)}${f.qty > 1 ? ' each' : ''}` : 'No price yet'}</div>
+          </div>`;
+        }).join('')}</div>
+      </section>`;
+    const shown = groups.filter(g => g.list.length).sort((a, b) => (b.done ? 1 : 0) - (a.done ? 1 : 0));
+    const groupHtml = g => `
       <section class="tb-group">
         <div class="tb-group-head"><h3>${g.title} <span>${g.list.length}</span></h3><p>${g.note}${(v => v ? (g.done ? ` Worth about ${fmt(v)} used.` : g.lotOnly ? ` About ${fmt(v)} used if they were complete.` : g.extra ? ` About ${fmt(v)} used if we have them all.` : ` Worth about ${fmt(v)}.`) : '')(g.list.reduce((t, s) => t + (tbLot !== 'all' && !(g.extra && !g.done) ? nowValue(s) : tbValue(s)), 0))}</p></div>
         ${groupBody(g)}
-      </section>`).join('') || '<p class="tb-empty">Nothing to build right now.</p>';
+      </section>`;
+    document.getElementById('tbBoard').innerHTML = shown.filter(g => g.done).map(groupHtml).join('') + figsHtml + shown.filter(g => !g.done).map(groupHtml).join('') || '<p class="tb-empty">Nothing to build right now.</p>';
   }
 
   // ===================================================================
@@ -1760,15 +1779,23 @@
   // Minifigs we have (figsFound) from a lot's sets that aren't confirmed yet: { n, value }.
   // Only for lots marked countFigs. Once a set moves into the collection its figures are part of
   // the set's own value, so they drop out of here and are never counted twice.
+  // list: one entry per figure id, { id, qty, name, from, value (each) }.
   function lotFigs(lotId) {
-    if (!((LEGO_DATA.lots || {})[lotId] || {}).countFigs) return { n: 0, value: 0 };
+    const lot = (LEGO_DATA.lots || {})[lotId] || {};
+    if (!lot.countFigs) return { n: 0, value: 0, list: [] };
     const lists = typeof SET_MINIFIG_LISTS !== 'undefined' ? SET_MINIFIG_LISTS : {};
-    return possibleSets.filter(s => s.lot === lotId && !s.clue).reduce((t, s) => {
-      (lists[s.setNumber] || []).filter(f => (s.figsFound || []).includes(f[0])).forEach(f => { t.n += f[1]; t.value += (figValue(f[0]) || 0) * f[1]; });
-      (s.figsKept || []).forEach(id => { t.n += 1; t.value += figValue(id) || 0; });
-      return t;
+    const list = [];
+    const add = (id, qty, name, from) => list.push({ id, qty, name: name || id, from, value: figValue(id) || 0 });
+    possibleSets.filter(s => s.lot === lotId && !s.clue).forEach(s => {
+      (lists[s.setNumber] || []).filter(f => (s.figsFound || []).includes(f[0])).forEach(f => add(f[0], f[1], f[2], s));
+      (s.figsKept || []).forEach(id => add(id, 1, (s.figsKeptNames || {})[id], null));
+    });
     // looseFigs: figures from the lot whose set isn't on the list (e.g. the Dragon Knight from Outpost Attack)
-    }, (LEGO_DATA.lots[lotId].looseFigs || []).reduce((t, id) => ({ n: t.n + 1, value: t.value + (figValue(id) || 0) }), { n: 0, value: 0 }));
+    (lot.looseFigs || []).forEach(id => {
+      const f = Object.values(lists).flat().find(x => x[0] === id);
+      add(id, 1, f && f[2], null);
+    });
+    return { list, n: list.reduce((t, f) => t + f.qty, 0), value: list.reduce((t, f) => t + f.value * f.qty, 0) };
   }
 
   // A set's minifigures in numbers: how many we have and what they're worth. null if there's no list or none came with it.
