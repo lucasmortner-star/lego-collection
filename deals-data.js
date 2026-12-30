@@ -29,15 +29,15 @@ const DEALS = [
     "status": "Considering",
     "sellerSays": "This lot includes 3 totes full of LEGO. One full of builds/partial builds (Disney, Star Wars, Marvel etc). One full of sealed LEGO bags. And one full of loose LEGO parts. Over 40+ pounds and a small bag of minifigure parts weighing almost 1 pound. Pick up only.",
     "estimate": {
-      "low": 255,
-      "high": 445,
-      "complete": 695
+      "low": 280,
+      "high": 475,
+      "complete": 725
     },
     "verdict": "Fair",
-    "verdictNote": "Good variety, but $250 is about 70% of the likely value, so it's a deal only if the price comes down. No complete set is visible, and the expensive minifigures from the TIE Fighter and the Milano haven't been spotted. The sealed bags are the wild card: if a full set's worth of numbered bags is in there, the lot is worth more.",
+    "verdictNote": "Good variety, but $250 is about 66% of the likely value, so it's a deal only if the price comes down. The seller's photo of the minifigure bag shows mostly common parts, and no figures from the TIE Fighter or the Milano are visible. No complete set is visible either. The sealed bags are the wild card: if a full set's worth of numbered bags is in there, the lot is worth more.",
     "offer": 175,
     "maxPay": 200,
-    "message": "Hi! Would you take $175 for all three totes? I can pick up soon. Also, do you know which sets the sealed bags are from?",
+    "message": "Thanks, that's really helpful! Do you know which sets the sealed bags came from, or could you send a photo of the numbers on them? Also, does the Mario still turn on? I could do $175 for everything and pick up soon.",
     "photos": [
       {
         "src": "01.jpg",
@@ -62,6 +62,14 @@ const DEALS = [
       {
         "src": "06-matches.jpg",
         "caption": "Matched to official set pictures"
+      },
+      {
+        "src": "07.jpg",
+        "caption": "Minifigure bag tipped out, sent by the seller"
+      },
+      {
+        "src": "08-minifig-matches.jpg",
+        "caption": "Minifigure finds numbered, with official pictures"
       }
     ],
     "sets": [
@@ -141,16 +149,40 @@ const DEALS = [
     ],
     "otherFigs": [
       {
-        "name": "Wyldstyle",
-        "from": "The LEGO Movie, looks nearly whole"
+        "name": "Boba Fett (sw0711)",
+        "from": "Star Wars, plain arms; missing the cape, jetpack and rangefinder. About $12 complete, $7–10 as shown"
       },
       {
-        "name": "Spider-Man parts",
-        "from": "head and torso"
+        "name": "First Order Stormtrooper",
+        "from": "Star Wars, about $3"
+      },
+      {
+        "name": "Electronic Mario",
+        "from": "Super Mario, about $12 if he works"
+      },
+      {
+        "name": "Spider-Man",
+        "from": "Marvel, looks whole"
+      },
+      {
+        "name": "Emmet",
+        "from": "The LEGO Movie, looks whole"
+      },
+      {
+        "name": "Harry Potter",
+        "from": "probably; round glasses and a blue jacket"
+      },
+      {
+        "name": "Wyldstyle",
+        "from": "The LEGO Movie, seen in the listing photo"
       },
       {
         "name": "Two prisoners",
         "from": "City"
+      },
+      {
+        "name": "Shark, crocodile and a bag of animals",
+        "from": "dolphins, a panda and others"
       },
       {
         "name": "Friends-style mini-dolls",
@@ -158,19 +190,19 @@ const DEALS = [
       },
       {
         "name": "Mixed heads, legs, torsos and weapons",
-        "from": "almost 1 lb"
+        "from": "mostly City"
       }
     ],
     "minifigValue": [
-      40,
-      75
+      65,
+      105
     ],
     "unidentified": [
       {
-        "what": "Minifigure parts bag, almost 1 lb",
+        "what": "Minifigure bag, almost 1 lb, with Mario and the animals",
         "value": [
-          40,
-          75
+          65,
+          105
         ]
       },
       {
@@ -197,7 +229,8 @@ const DEALS = [
     ],
     "checklist": [
       "Sealed bags: look for matching numbers and one set number, and ask which sets they came from",
-      "TIE Fighter and Milano minifigures: check the parts bag and the bottom of the builds tote",
+      "TIE Fighter and Milano minifigures: none visible in the seller's minifigure photo, so check the bottom of the bag and the builds tote",
+      "Mario: check that he turns on, and look for battery corrosion",
       "Mickey's ears and the small Disney scenes",
       "Ask about anything else nearby: a tub with a LEGO Pirates box panel is in the background but not in the listing"
     ]
