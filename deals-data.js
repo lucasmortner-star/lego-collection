@@ -15,6 +15,194 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1187786607503139",
+    "added": "2026-12-30",
+    "url": "https://www.facebook.com/marketplace/item/1187786607503139/",
+    "source": "Facebook Marketplace",
+    "title": "Huge Lego lot (3 totes full)",
+    "location": "Naugatuck, CT",
+    "miles": 18,
+    "condition": "Used - Good",
+    "listed": "Listed about an hour before we looked",
+    "asking": 250,
+    "checked": "2026-12-30",
+    "status": "Considering",
+    "sellerSays": "This lot includes 3 totes full of LEGO. One full of builds/partial builds (Disney, Star Wars, Marvel etc). One full of sealed LEGO bags. And one full of loose LEGO parts. Over 40+ pounds and a small bag of minifigure parts weighing almost 1 pound. Pick up only.",
+    "estimate": {
+      "low": 255,
+      "high": 445,
+      "complete": 695
+    },
+    "verdict": "Fair",
+    "verdictNote": "Good variety, but $250 is about 70% of the likely value, so it's a deal only if the price comes down. No complete set is visible, and the expensive minifigures from the TIE Fighter and the Milano haven't been spotted. The sealed bags are the wild card: if a full set's worth of numbered bags is in there, the lot is worth more.",
+    "offer": 175,
+    "maxPay": 200,
+    "message": "Hi! Would you take $175 for all three totes? I can pick up soon. Also, do you know which sets the sealed bags are from?",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All three totes"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Loose parts and the minifigure bag"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Sealed bags"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "Builds and partial builds"
+      },
+      {
+        "src": "05.jpg",
+        "caption": "Minifigure parts bag"
+      },
+      {
+        "src": "06-matches.jpg",
+        "caption": "Matched to official set pictures"
+      }
+    ],
+    "sets": [
+      {
+        "setNumber": "75211",
+        "name": "Imperial TIE Fighter",
+        "theme": "Star Wars",
+        "year": 2018,
+        "used": 169,
+        "asShown": [
+          25,
+          40
+        ],
+        "sure": true,
+        "note": "Both wings and the cockpit are here and it looks mostly built. Its 4 minifigures are worth about $144 of the $169, and none are visible.",
+        "figs": []
+      },
+      {
+        "setNumber": "76021",
+        "name": "The Milano Spaceship Rescue",
+        "theme": "Marvel",
+        "year": 2014,
+        "used": 115,
+        "asShown": [
+          20,
+          35
+        ],
+        "sure": true,
+        "note": "Blue and yellow-orange front section and some gray wings. Its 5 minifigures are worth about $100 of the $115, and none are visible.",
+        "figs": []
+      },
+      {
+        "setNumber": "21352",
+        "name": "Magic of Disney",
+        "theme": "Disney",
+        "year": 2024,
+        "used": 35,
+        "asShown": [
+          20,
+          35
+        ],
+        "sure": true,
+        "note": "Mickey and the waves. His ears and most of the small scenes aren't visible. New ones sell for about $95.",
+        "figs": [],
+        "usedNote": "only 4 sales, some probably incomplete"
+      },
+      {
+        "setNumber": "60014",
+        "name": "Coast Guard Patrol",
+        "theme": "City",
+        "year": 2013,
+        "used": 56,
+        "asShown": [
+          10,
+          15
+        ],
+        "sure": true,
+        "note": "White and dark gray boat hull with the set number on the back. The cabin is not visible.",
+        "figs": [],
+        "usedNote": "only 5 sales"
+      },
+      {
+        "setNumber": "10328",
+        "name": "Bouquet of Roses",
+        "theme": "Botanicals",
+        "year": 2024,
+        "used": 25,
+        "asShown": [
+          15,
+          25
+        ],
+        "sure": false,
+        "note": "Bags of large red petals and dark green stems. New ones sell for about $37.",
+        "figs": [],
+        "usedNote": "only 2 sales"
+      }
+    ],
+    "otherFigs": [
+      {
+        "name": "Wyldstyle",
+        "from": "The LEGO Movie, looks nearly whole"
+      },
+      {
+        "name": "Spider-Man parts",
+        "from": "head and torso"
+      },
+      {
+        "name": "Two prisoners",
+        "from": "City"
+      },
+      {
+        "name": "Friends-style mini-dolls",
+        "from": "a few"
+      },
+      {
+        "name": "Mixed heads, legs, torsos and weapons",
+        "from": "almost 1 lb"
+      }
+    ],
+    "minifigValue": [
+      40,
+      75
+    ],
+    "unidentified": [
+      {
+        "what": "Minifigure parts bag, almost 1 lb",
+        "value": [
+          40,
+          75
+        ]
+      },
+      {
+        "what": "Other sealed bags, some numbered 3, 4 and 5 (sets unknown)",
+        "value": [
+          40,
+          90
+        ]
+      },
+      {
+        "what": "Tote of loose parts, weight guessed at about 20 lb",
+        "value": [
+          80,
+          115
+        ]
+      },
+      {
+        "what": "Light gray, white and dark red section, maybe from an X-wing",
+        "value": [
+          5,
+          15
+        ]
+      }
+    ],
+    "checklist": [
+      "Sealed bags: look for matching numbers and one set number, and ask which sets they came from",
+      "TIE Fighter and Milano minifigures: check the parts bag and the bottom of the builds tote",
+      "Mickey's ears and the small Disney scenes",
+      "Ask about anything else nearby: a tub with a LEGO Pirates box panel is in the background but not in the listing"
+    ]
+  },
+  {
     "id": "fb-2641389249698671",
     "added": "2026-12-29",
     "url": "https://www.facebook.com/marketplace/item/2641389249698671/",
