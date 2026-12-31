@@ -15,6 +15,576 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-1132369943151064",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/1132369943151064/",
+    "source": "Facebook Marketplace",
+    "title": "Miscellaneous LEGO: several containers, with a Pirate Ship 31109 instruction book",
+    "location": "Pound Ridge, NY",
+    "miles": 30,
+    "listed": "Listed 21 hours ago",
+    "asking": 30,
+    "checked": "2026-12-31",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Two tubs and a storage box on the shelf"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Fabric bin with the 31109 Pirate Ship book and bagged parts"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Clear storage box, with a Minions instruction book"
+      }
+    ],
+    "estimate": {
+      "low": 50,
+      "high": 95
+    },
+    "verdict": "Deal",
+    "offer": 25,
+    "summary": "Four containers of loose LEGO: two small tubs, a fabric bin and a flat storage box. The bin holds the instruction book for the Creator Pirate Ship (31109) on top of brown, tan, black and white parts that could be from it, but we can't tell how much of the ship is there. A complete used one averages $70 on BrickLink. The flat box has a Minions: Rise of Gru book. Good mix of colours, only a little pink. The seller said pickup was in North Salem on the day it was listed, so ask whether it is still available and whether the pirate ship is all there.",
+    "items": [
+      {
+        "what": "31109 Pirate Ship (parts and book, completeness unknown)",
+        "value": [
+          20,
+          50
+        ],
+        "note": "complete used average is $70"
+      },
+      {
+        "what": "Loose LEGO, roughly 8 to 12 lb",
+        "value": [
+          30,
+          45
+        ],
+        "note": "weight guessed from the photos"
+      }
+    ]
+  },
+  {
+    "id": "fb-2547556022431216",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/2547556022431216/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Dino and Western mixed set lot (no figures)",
+    "location": "Ridgefield, CT",
+    "miles": 17,
+    "listed": "Listed 9 weeks ago (first time we have seen it)",
+    "asking": 36,
+    "checked": "2026-12-31",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built models"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Sheriff's office and the Naboo Starfighter engine"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Off-road vehicle, Naboo Starfighter nose and Dino helicopter"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "Bag of loose red, black and grey pieces"
+      }
+    ],
+    "estimate": {
+      "low": 52,
+      "high": 85
+    },
+    "verdict": "Deal",
+    "offer": 25,
+    "summary": "An older listing we had not logged before. The \"yellow jet\" looks like a Star Wars Naboo Starfighter (probably 7877), which the seller does not mention. There is also the sheriff's office from the Lone Ranger set Colby City Showdown (79109) and a partly built helicopter from Dino T-Rex Hunter (5886), plus a purple and orange truck and a bag of bricks. There are no figures and no T-Rex, and the models are only partly complete, so each is worth well under its complete price ($57 to $63 used). After 9 weeks the seller may take less.",
+    "items": [
+      {
+        "what": "7877 Naboo Starfighter (mostly built, no figures)",
+        "value": [
+          20,
+          30
+        ],
+        "note": "probably; complete used average is $57"
+      },
+      {
+        "what": "79109 Colby City Showdown (sheriff's office only, no figures)",
+        "value": [
+          12,
+          20
+        ],
+        "note": "complete used average is $60"
+      },
+      {
+        "what": "5886 T-Rex Hunter (part of the helicopter, no T-Rex or figures)",
+        "value": [
+          12,
+          20
+        ],
+        "note": "complete used average is $63"
+      },
+      {
+        "what": "Purple and orange truck",
+        "value": [
+          3,
+          5
+        ],
+        "note": "set not identified"
+      },
+      {
+        "what": "Bag of loose bricks",
+        "value": [
+          5,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1142979738565366",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/1142979738565366/",
+    "source": "Facebook Marketplace",
+    "title": "Various LEGO sets, mostly Ninjago (bagged, with instructions)",
+    "location": "Southbury, CT",
+    "miles": 9,
+    "listed": "Listed 11 hours ago",
+    "asking": 40,
+    "checked": "2026-12-31",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Everything in the lot"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Battle pack and polybag"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Ninja Spinjitzu Temple, Cole's mech and the green car"
+      },
+      {
+        "src": "04.jpg",
+        "caption": "Kai's set, the Mario set and the tan bag"
+      }
+    ],
+    "estimate": {
+      "low": 70,
+      "high": 110
+    },
+    "verdict": "Deal",
+    "offer": 30,
+    "summary": "About ten bags of recent sets, most with their instruction books: Ninja Spinjitzu Temple (71831), Cole's Elemental Earth Mech (71806), a Dragon Spinjitzu battle pack, a red Kai vehicle set, a Super Mario Toad's shop set, a green Speed Champions car, a bag of tan parts and a few small extras. The seller thinks most sets are intact but can't guarantee it. Ninjago is resale-only for us and nothing here stands out, but it is close by and the asking price is under half the value.",
+    "items": [
+      {
+        "what": "71831 Ninja Spinjitzu Temple (bagged, with book 1)",
+        "value": [
+          18,
+          28
+        ],
+        "note": "new average is $34; no used sales"
+      },
+      {
+        "what": "71806 Cole's Elemental Earth Mech",
+        "value": [
+          10,
+          16
+        ],
+        "note": "used average is $16"
+      },
+      {
+        "what": "Dragon Spinjitzu battle pack",
+        "value": [
+          8,
+          12
+        ],
+        "note": "exact number not readable"
+      },
+      {
+        "what": "Red Kai vehicle set",
+        "value": [
+          10,
+          16
+        ],
+        "note": "exact set not confirmed"
+      },
+      {
+        "what": "71429 Nabbit at Toad's Shop",
+        "value": [
+          7,
+          10
+        ],
+        "note": "probably"
+      },
+      {
+        "what": "Green Speed Champions car",
+        "value": [
+          8,
+          13
+        ],
+        "note": "exact set not confirmed"
+      },
+      {
+        "what": "Tan bag, yellow build and polybag",
+        "value": [
+          9,
+          15
+        ],
+        "note": "contents not identified"
+      }
+    ]
+  },
+  {
+    "id": "fb-29033528362988972",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/29033528362988972/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Mos Espa Podrace 75380 (box opened, bags sealed)",
+    "location": "New Milford, CT",
+    "miles": 14,
+    "listed": "Listed 12 hours ago",
+    "asking": 30,
+    "checked": "2026-12-31",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box"
+      }
+    ],
+    "estimate": {
+      "low": 35,
+      "high": 50
+    },
+    "verdict": "Fair",
+    "offer": 22,
+    "summary": "The Mos Espa Podrace diorama (75380), 718 pieces. The seller says the box has been opened but the contents are still sealed and it was never built. BrickLink sales in the last six months average $34 used and $49 new. The set has no minifigures. At $30 it is under the going price but not far enough for a deal, though the seller says \"or best offer\". It would be a good buy at $20 to $25. There is only one photo, so ask to see the sealed bags.",
+    "items": [
+      {
+        "what": "75380 Mos Espa Podrace (unbuilt, open box)",
+        "value": [
+          35,
+          50
+        ],
+        "note": "BrickLink used average to new average"
+      }
+    ]
+  },
+  {
+    "id": "fb-1938580040898196",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/1938580040898196/",
+    "source": "Facebook Marketplace",
+    "title": "Loose LEGO and misc toys (motorcycles, a few figures, toy Jeep)",
+    "location": "Monroe, CT",
+    "miles": 10,
+    "listed": "Listed about an hour before we looked",
+    "asking": 40,
+    "checked": "2026-12-31",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 110% of the estimated value. It is a small amount of LEGO, and the largest item is a non-LEGO Jeep.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Loose pieces, motorcycles and figure parts"
+      }
+    ],
+    "estimate": {
+      "low": 28,
+      "high": 45
+    },
+    "verdict": "Pass",
+    "summary": "One or two zip bags of mixed pieces, seven motorcycles, a Power Miners rock monster, a barmaid figure, a few figure parts and a trophy stand. The big red Jeep is a Carter's toy, not LEGO.",
+    "items": [
+      {
+        "what": "Loose LEGO, about 3 lb",
+        "value": [
+          10,
+          15
+        ],
+        "note": "weight guessed"
+      },
+      {
+        "what": "Seven motorcycles",
+        "value": [
+          9,
+          14
+        ]
+      },
+      {
+        "what": "Rock monster, barmaid and figure parts",
+        "value": [
+          8,
+          13
+        ]
+      },
+      {
+        "what": "Carter's Jeep (not LEGO)",
+        "value": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1544356737565635",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/1544356737565635/",
+    "source": "Facebook Marketplace",
+    "title": "Vintage LEGO with 693 Fire Engine box",
+    "location": "Ansonia, CT",
+    "miles": 20,
+    "listed": "Listed a day ago",
+    "asking": 35,
+    "checked": "2026-12-31",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 100% of the estimated value. The sets are incomplete and this fire engine sells for little even when used and whole.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The whole lot"
+      }
+    ],
+    "estimate": {
+      "low": 25,
+      "high": 45
+    },
+    "verdict": "Pass",
+    "summary": "1970s LEGO: a worn box for the Fire Engine with Firemen (693), a second small box, a few built vehicles, two early figures and a bag of mostly blue and red pieces. The seller says the sets are not complete. The one used 693 sold on BrickLink in the last six months went for $12.",
+    "items": [
+      {
+        "what": "693 Fire Engine with Firemen (box, incomplete)",
+        "value": [
+          10,
+          18
+        ]
+      },
+      {
+        "what": "Second small vintage box and builds",
+        "value": [
+          7,
+          12
+        ],
+        "note": "set not identified"
+      },
+      {
+        "what": "Bag of vintage pieces",
+        "value": [
+          8,
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1668115014223676",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/1668115014223676/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Barad-dur 10333 minifigures (9 figures plus Mount Doom)",
+    "location": "Bethany, CT",
+    "miles": 25,
+    "listed": "Listed a day ago (reduced from $300)",
+    "asking": 250,
+    "checked": "2026-12-31",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 143% of the estimated value. The same figures bought one by one on BrickLink cost about $175 used.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All the figures and the Mount Doom build"
+      }
+    ],
+    "estimate": {
+      "low": 155,
+      "high": 195
+    },
+    "verdict": "Pass",
+    "summary": "The minifigures from Barad-dur (10333) without the orc chef: Sauron, Mouth of Sauron, Gothmog, Frodo, Sam, Gollum and three orcs, plus the small Mount Doom build. A great group and exactly the right theme, but BrickLink used averages add up to about $175.",
+    "items": [
+      {
+        "what": "Sauron",
+        "value": [
+          30,
+          35
+        ]
+      },
+      {
+        "what": "Mouth of Sauron",
+        "value": [
+          28,
+          33
+        ]
+      },
+      {
+        "what": "Gothmog",
+        "value": [
+          25,
+          29
+        ]
+      },
+      {
+        "what": "Three orcs",
+        "value": [
+          45,
+          60
+        ],
+        "note": "the one we priced averages $17 used"
+      },
+      {
+        "what": "Frodo, Sam and Gollum",
+        "value": [
+          22,
+          28
+        ]
+      },
+      {
+        "what": "Mount Doom build and rings",
+        "value": [
+          5,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb-1560161010520658",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/1560161010520658/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Jedi Vader minifigure (from 75389)",
+    "location": "Bethany, CT",
+    "miles": 25,
+    "listed": "Listed a day ago",
+    "asking": 50,
+    "checked": "2026-12-31",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 132% of the estimated value. It sells for about $38 on BrickLink.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Figure with helmet, cape and lightsaber"
+      }
+    ],
+    "estimate": {
+      "low": 33,
+      "high": 43
+    },
+    "verdict": "Pass",
+    "summary": "The white Jedi Vader from The Dark Falcon (75389), complete with helmet, cape and blue lightsaber and in very good shape. It averages $38 used and $39 new on BrickLink.",
+    "items": [
+      {
+        "what": "Jedi Vader (sw1363)",
+        "value": [
+          33,
+          43
+        ],
+        "note": "BrickLink used average is $38"
+      }
+    ]
+  },
+  {
+    "id": "fb-1909460467166581",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/1909460467166581/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Republic Frigate 7964 (disassembled, 2 of 5 figures)",
+    "location": "Wilton, CT",
+    "miles": 22,
+    "listed": "Listed 2 weeks ago (reduced from $175)",
+    "asking": 150,
+    "checked": "2026-12-31",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 140% of the estimated value. The two clones that carry most of this set's value are missing, along with Yoda.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Four bags of parts with Quinlan Vos and Eeth Koth"
+      }
+    ],
+    "estimate": {
+      "low": 85,
+      "high": 130
+    },
+    "verdict": "Pass",
+    "summary": "The Republic Frigate (7964) in four bags, described as mostly complete, with no box or instructions. Quinlan Vos and Eeth Koth are included. Used sets average $302, but most of that is in the missing figures: Commander Wolffe averages $162 and the Wolfpack clone $80.",
+    "items": [
+      {
+        "what": "7964 Republic Frigate (parts, completeness unknown)",
+        "value": [
+          45,
+          75
+        ]
+      },
+      {
+        "what": "Eeth Koth",
+        "value": [
+          28,
+          36
+        ],
+        "note": "used average is $34"
+      },
+      {
+        "what": "Quinlan Vos",
+        "value": [
+          12,
+          19
+        ],
+        "note": "used average is $15"
+      }
+    ]
+  },
+  {
+    "id": "fb-2100207107371721",
+    "added": "2026-12-31",
+    "url": "https://www.facebook.com/marketplace/item/2100207107371721/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars bulk bin (no minifigures)",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed 19 weeks ago (reduced from $400)",
+    "asking": 300,
+    "checked": "2026-12-31",
+    "status": "Passed",
+    "passedBy": "auto",
+    "passReason": "Asking is about 107% of the estimated value. There are no minifigures and nothing is confirmed complete. It has sat for 19 weeks, so it could be worth another look near $150.",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The full bin from above"
+      }
+    ],
+    "estimate": {
+      "low": 220,
+      "high": 340
+    },
+    "verdict": "Pass",
+    "summary": "A large latching tote full of partly built Star Wars ships and loose parts, mostly grey, white and dark red. The seller says there are no minifigures and does not know if anything is complete. We guess 35 to 45 lb, valued above ordinary bulk because it is all Star Wars.",
+    "items": [
+      {
+        "what": "Star Wars parts and partial builds, about 35 to 45 lb",
+        "value": [
+          220,
+          340
+        ],
+        "note": "weight guessed from the photos"
+      }
+    ]
+  },
+  {
     "id": "fb-1187786607503139",
     "added": "2026-12-30",
     "url": "https://www.facebook.com/marketplace/item/1187786607503139/",
