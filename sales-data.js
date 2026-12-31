@@ -7,6 +7,25 @@
 //   worthTrip: true/false, note: "why it's worth a trip, or not", checked: "2026-11-27" }
 const SALES = [
   {
+    id: "stratford-lego-boost-17101",
+    type: "Auction",
+    name: "Vintage Audio, Model Trains, Toys & Tools (Revivals online auction, 262 lots)",
+    source: "estatesales.net",
+    url: "https://www.estatesales.net/CT/Stratford/06614/5199870",
+    miles: 18,
+    town: "Stratford, CT",
+    address: "283b Agawam Dr, Stratford, CT 06614",
+    days: [
+      { date: "2027-01-13", hours: "bidding starts closing at 7pm" },
+      { date: "2027-01-15", hours: "pickup 12–3pm" }
+    ],
+    lego: "Lot 151 (photo 150): LEGO BOOST Creative Toolbox 17101, the 847-piece coding robot set, in its original box. It's the only LEGO lot. The listing doesn't say whether it is sealed, complete, or includes the motors and hub.",
+    photo: "sales/stratford-lego-boost-17101/01.jpg",
+    worthTrip: true,
+    note: "$0 with no bids on Dec 31. BrickLink sales over the last 6 months average $87 used and $222 new. The seller won't confirm boxed items are sealed, so ask about the hub, motors and missing pieces before bidding; without an answer, about $35 is a sensible limit. Online only on AuctionNinja (search lot 151), 18% buyer's premium plus tax, no shipping. EstateSales.net says it ends Jan 7, but AuctionNinja, where the bidding happens, says Wed Jan 13. The only pickup is Fri Jan 15, 12–3pm.",
+    checked: "2026-12-31"
+  },
+  {
     id: "wilton-estate-lego-shelves",
     type: "Auction",
     name: "Wine, Comfort & Wilton Charm (Executive Estate Auctions online auction, 165 lots)",
