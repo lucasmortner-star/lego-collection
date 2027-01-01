@@ -15,6 +15,502 @@ const AUTO_PASS_PCT = 85;
 
 const DEALS = [
   {
+    "id": "fb-2681130072333196",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/2681130072333196/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO BrickHeadz lot (Star Wars, Simpsons, Marvel) with a new One Piece Luffy",
+    "location": "Southbury, CT",
+    "miles": 9,
+    "listed": "Listed 2 days ago",
+    "asking": 50,
+    "checked": "2027-01-01",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Whole lot, with the boxed Luffy on the left"
+      },
+      {
+        "src": "02.jpg",
+        "caption": "Close-up of the loose figures and parts"
+      },
+      {
+        "src": "03.jpg",
+        "caption": "Krusty, Kylo Ren, Sith Trooper, The Child and the Mandalorian"
+      }
+    ],
+    "estimate": {
+      "low": 140,
+      "high": 230
+    },
+    "verdict": "Deal",
+    "offer": 45,
+    "summary": "About a dozen BrickHeadz figures plus one still in its box (40799 Monkey D. Luffy). Several are retired ones that sell well: Homer and Krusty (41632), Boba Fett (41629), and Luke and Yoda (41627). The grey round build matches the base of 75183 Darth Vader Transformation, with no minifigures. The seller says some are complete and some are not: Boba Fett and Darth Vader are clearly missing parts, and a few look loose. Even valued well below complete prices, $50 is a strong price and it's close by. Ask for any leftover loose parts.",
+    "items": [
+      {
+        "what": "41632 Homer Simpson & Krusty the Clown",
+        "value": [
+          40,
+          60
+        ],
+        "note": "used average $63 complete"
+      },
+      {
+        "what": "41627 Luke Skywalker & Yoda",
+        "value": [
+          22,
+          35
+        ],
+        "note": "used average $37; no base seen on Yoda"
+      },
+      {
+        "what": "41629 Boba Fett (incomplete)",
+        "value": [
+          12,
+          28
+        ],
+        "note": "used average $50 complete"
+      },
+      {
+        "what": "75232 Kylo Ren & Sith Trooper",
+        "value": [
+          18,
+          28
+        ],
+        "note": "used average $29"
+      },
+      {
+        "what": "40799 Monkey D. Luffy (in box)",
+        "value": [
+          20,
+          30
+        ],
+        "note": "new average $31; sticker damage on the box front"
+      },
+      {
+        "what": "41607 Gamora and 41606 Star-Lord",
+        "value": [
+          15,
+          25
+        ],
+        "note": "used averages $14 and $13"
+      },
+      {
+        "what": "41608 Han Solo (probably) and 41619 Darth Vader (incomplete)",
+        "value": [
+          8,
+          20
+        ],
+        "note": "used averages $14 and $20 complete"
+      },
+      {
+        "what": "75317 The Mandalorian & The Child",
+        "value": [
+          5,
+          8
+        ],
+        "note": "used average $8"
+      },
+      {
+        "what": "75183 Darth Vader Transformation (base only, no minifigures)",
+        "value": [
+          6,
+          15
+        ],
+        "note": "used average $34 complete"
+      },
+      {
+        "what": "Han in Carbonite block, dark grey plate with lights, other parts",
+        "value": [
+          4,
+          8
+        ],
+        "note": "set not identified"
+      }
+    ]
+  },
+  {
+    "id": "fb-1894829331698089",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/1894829331698089/",
+    "source": "Facebook Marketplace",
+    "title": "Built LEGO display sets: Grogu, ukulele, retro telephone, Tomatohead",
+    "location": "Ansonia, CT",
+    "miles": 20,
+    "listed": "Listed 2 days ago",
+    "asking": 40,
+    "checked": "2027-01-01",
+    "status": "New",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "All the sets on a table (the only photo)"
+      }
+    ],
+    "estimate": {
+      "low": 55,
+      "high": 80
+    },
+    "verdict": "Deal",
+    "offer": 30,
+    "summary": "Four built sets plus a small cake and a small blue truck: The Child (75318), Tropical Ukulele (31156), Retro Telephone (31174) and Fortnite Tomatohead (77079). Titled complete, but in the one photo the ukulele has no flowers and the phone has no cord. Used prices on these are low, so this is a small deal rather than a big one, and only Grogu is one of our themes. Ask about the missing parts, Grogu's sign and minifigure, and the instruction books.",
+    "items": [
+      {
+        "what": "75318 The Child (Grogu)",
+        "value": [
+          20,
+          27
+        ],
+        "note": "used average $27; sign and minifigure not seen"
+      },
+      {
+        "what": "31156 Tropical Ukulele (no flowers seen)",
+        "value": [
+          10,
+          17
+        ],
+        "note": "only 1 used sale, $18"
+      },
+      {
+        "what": "31174 Retro Telephone (no cord seen)",
+        "value": [
+          11,
+          16
+        ],
+        "note": "used average $17"
+      },
+      {
+        "what": "77079 Fortnite Tomatohead",
+        "value": [
+          10,
+          13
+        ],
+        "note": "new average $13; no used sales"
+      },
+      {
+        "what": "Small cake and blue truck",
+        "value": [
+          4,
+          7
+        ],
+        "note": "sets not identified"
+      }
+    ]
+  },
+  {
+    "id": "fb-30406526122369135",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/30406526122369135/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Millennium Falcon 75375 and AT-AT Driver Helmet 75429 (new)",
+    "location": "Trumbull, CT",
+    "miles": 17,
+    "listed": "Listed 19 hours ago",
+    "asking": 110,
+    "checked": "2027-01-01",
+    "status": "Passed",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Both boxes"
+      }
+    ],
+    "estimate": {
+      "low": 115,
+      "high": 135
+    },
+    "verdict": "Fair",
+    "passedBy": "auto",
+    "passReason": "Asking is about 88% of the estimated value. Both are new and only a little under what they sell for.",
+    "summary": "Two new Star Wars display sets in their boxes: $50 for the 75375 Millennium Falcon and $60 for the 75429 AT-AT Driver Helmet. New ones sell on BrickLink for about $54 and $71, so the pair is only a little under market. The seller will consider reasonable offers, so it would take about $75 for the pair to be a deal.",
+    "items": [
+      {
+        "what": "75375 Millennium Falcon (new)",
+        "value": [
+          50,
+          58
+        ],
+        "note": "new average $54"
+      },
+      {
+        "what": "75429 AT-AT Driver Helmet (new)",
+        "value": [
+          65,
+          77
+        ],
+        "note": "new average $71"
+      }
+    ]
+  },
+  {
+    "id": "fb-1204938645245832",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/1204938645245832/",
+    "source": "Facebook Marketplace",
+    "title": "2 bins of LEGO and other building blocks, with a half-built aircraft carrier",
+    "location": "Cheshire, CT",
+    "miles": 30,
+    "listed": "Listed a day ago",
+    "asking": 20,
+    "checked": "2027-01-01",
+    "status": "Passed",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Two bins with the half-built carrier"
+      }
+    ],
+    "estimate": {
+      "low": 5,
+      "high": 20
+    },
+    "verdict": "Pass",
+    "passedBy": "auto",
+    "passReason": "Asking is about 160% of the estimated value. The main build is a non-LEGO aircraft carrier, and it is a 30-mile drive.",
+    "summary": "The main item is a half-built USS Enterprise aircraft carrier, model FC4206, which is not LEGO. The second bin has a shallow layer of mixed grey, black and brown pieces, and we can't tell how much of it is LEGO. Not worth the drive.",
+    "items": [
+      {
+        "what": "Possible LEGO pieces in the blue bin",
+        "value": [
+          5,
+          20
+        ],
+        "note": "can't tell how much is real LEGO"
+      },
+      {
+        "what": "FC4206 USS Enterprise carrier (not LEGO)",
+        "value": [
+          0,
+          0
+        ],
+        "note": "not counted"
+      }
+    ]
+  },
+  {
+    "id": "fb-2216466252332585",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/2216466252332585/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Adventurers Pharaoh's Forbidden Ruins 5988 (built, complete, with instructions)",
+    "location": "Bridgeport, CT",
+    "miles": 20,
+    "listed": "Listed 2 days ago",
+    "asking": 300,
+    "checked": "2027-01-01",
+    "status": "Passed",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built set with its minifigures"
+      }
+    ],
+    "estimate": {
+      "low": 235,
+      "high": 285
+    },
+    "verdict": "Pass",
+    "passedBy": "auto",
+    "passReason": "Asking is about 115% of the estimated value. Used ones average $259, so this is over market even in great condition.",
+    "summary": "The 1998 Johnny Thunder set, built, with its minifigures, mummy and sarcophagus, printed panels, truck, balloon and original instructions. It looks very clean and the seller says it is complete. Used ones average $259 on BrickLink (25 sales in 6 months), so $300 is over market. A lovely older set, and worth another look if the price drops to about $160.",
+    "items": [
+      {
+        "what": "5988 Pharaoh's Forbidden Ruins (used, with instructions)",
+        "value": [
+          235,
+          285
+        ],
+        "note": "used average $259"
+      }
+    ]
+  },
+  {
+    "id": "fb-1667139511856337",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/1667139511856337/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Pokémon Pikachu and Poké Ball 72152 (new)",
+    "location": "Bridgeport, CT",
+    "miles": 20,
+    "listed": "Listed about an hour ago",
+    "asking": 120,
+    "checked": "2027-01-01",
+    "status": "Passed",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Back of the box (the only photo)"
+      }
+    ],
+    "estimate": {
+      "low": 125,
+      "high": 150
+    },
+    "verdict": "Fair",
+    "passedBy": "auto",
+    "passReason": "Asking is about 87% of the estimated value. Only a little under market, not one of our themes, and the single photo does not show the seals.",
+    "summary": "The large 72152 Pikachu set, listed as new. New ones average $147 on BrickLink, so $120 is a little under market. The only photo is the back of the box, so the seals can't be checked. Not one of our themes.",
+    "items": [
+      {
+        "what": "72152 Pikachu and Poké Ball (new)",
+        "value": [
+          125,
+          150
+        ],
+        "note": "new average $147"
+      }
+    ]
+  },
+  {
+    "id": "fb-1505405491080630",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/1505405491080630/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Marvel Ravager Jumpsuit Groot 76341 (sealed, worn box)",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed a day ago",
+    "asking": 45,
+    "checked": "2027-01-01",
+    "status": "Passed",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box"
+      }
+    ],
+    "estimate": {
+      "low": 28,
+      "high": 45
+    },
+    "verdict": "Pass",
+    "passedBy": "auto",
+    "passReason": "Asking is about 123% of the estimated value. The one recent new sale was $28, and the box is worn.",
+    "summary": "A sealed 76341 Groot with creased and crushed box corners. It retails for $59.99 according to the seller, but the only new sale on BrickLink in the last 6 months was $28, so the value is uncertain and the worn box hurts resale.",
+    "items": [
+      {
+        "what": "76341 Ravager Jumpsuit Groot (sealed, box wear)",
+        "value": [
+          28,
+          45
+        ],
+        "note": "one new sale at $28"
+      }
+    ]
+  },
+  {
+    "id": "fb-1011560411724456",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/1011560411724456/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Batman The Batcave 6860 (sealed)",
+    "location": "Danbury, CT",
+    "miles": 10,
+    "listed": "Listed 2 days ago",
+    "asking": 225,
+    "checked": "2027-01-01",
+    "status": "Passed",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box"
+      }
+    ],
+    "estimate": {
+      "low": 200,
+      "high": 235
+    },
+    "verdict": "Pass",
+    "passedBy": "auto",
+    "passReason": "Asking is about 103% of the estimated value. New ones average $217, so this is full price.",
+    "summary": "A factory-sealed 2012 Batcave with Batman, Bruce Wayne, Robin, Bane and Poison Ivy, marked down from $250 and negotiable. New ones average $217 on BrickLink and used ones $144, so this is full market price for a sealed set.",
+    "items": [
+      {
+        "what": "6860 The Batcave (sealed)",
+        "value": [
+          200,
+          235
+        ],
+        "note": "new average $217, used average $144"
+      }
+    ]
+  },
+  {
+    "id": "fb-1053413267098669",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/1053413267098669/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Star Wars Yoda 75255 (built, with instructions, no minifigure)",
+    "location": "Hamden, CT",
+    "miles": 28,
+    "listed": "Listed 2 days ago",
+    "asking": 75,
+    "checked": "2027-01-01",
+    "status": "Passed",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "The built Yoda with its plaque and instructions"
+      }
+    ],
+    "estimate": {
+      "low": 48,
+      "high": 62
+    },
+    "verdict": "Pass",
+    "passedBy": "auto",
+    "passReason": "Asking is about 136% of the estimated value. Used ones average $60, and this one has no minifigure.",
+    "summary": "The big buildable Yoda, assembled, with lightsaber, plaque and instruction book, but no box and no Yoda minifigure. Used ones average $60 on BrickLink, so $75 is over market.",
+    "items": [
+      {
+        "what": "75255 Yoda (used, no minifigure or box)",
+        "value": [
+          48,
+          62
+        ],
+        "note": "used average $60"
+      }
+    ]
+  },
+  {
+    "id": "fb-1764438231917454",
+    "added": "2027-01-01",
+    "url": "https://www.facebook.com/marketplace/item/1764438231917454/",
+    "source": "Facebook Marketplace",
+    "title": "LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn 77262 (new, sealed)",
+    "location": "Shelton, CT",
+    "miles": 12,
+    "listed": "Listed 14 hours ago",
+    "asking": 20,
+    "checked": "2027-01-01",
+    "status": "Passed",
+    "photos": [
+      {
+        "src": "01.jpg",
+        "caption": "Front of the box"
+      }
+    ],
+    "estimate": {
+      "low": 19,
+      "high": 24
+    },
+    "verdict": "Fair",
+    "passedBy": "auto",
+    "passReason": "Asking is about 93% of the estimated value. New ones sell for about the same price.",
+    "summary": "A sealed Speed Champions car with the Ken Block driver minifigure. New ones average about $21 to $22 on BrickLink, so $20 is the going rate.",
+    "items": [
+      {
+        "what": "77262 Ken Block's '65 Ford Mustang Hoonicorn V1 (new)",
+        "value": [
+          19,
+          24
+        ],
+        "note": "new average about $21"
+      }
+    ]
+  },
+  {
     "id": "fb-1132369943151064",
     "added": "2026-12-31",
     "url": "https://www.facebook.com/marketplace/item/1132369943151064/",
